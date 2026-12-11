@@ -77,7 +77,7 @@ Successful information transfer does not, by itself, establish successful knowle
 
 Knowledge adaptability is the ability to challenge, revise and supersede established engineering knowledge in response to new requirements, observations, evidence and technological capabilities while preserving historical context and decision traceability.
 
-Engineering participants are encouraged to challenge existing understanding, investigate alternatives and introduce new perspectives.
+Participants are encouraged to challenge existing understanding, investigate alternatives and introduce new perspectives.
 
 Established knowledge must not prevent experimentation or discovery. Equally, new opinions must not silently replace authorized decisions or verified evidence.
 
@@ -93,4 +93,4 @@ New understanding should inform future engineering decisions and trigger reconsi
 
 ## Guiding Principle
 
-Preserve knowledge without preserving unquestioned certainty. Enable future engineering participants to understand what was known, why it was believed, what has changed and what remains unknown.
+Preserve knowledge without preserving unquestioned certainty. Enable future participants to understand what was known, why it was believed, what has changed and what remains unknown.
