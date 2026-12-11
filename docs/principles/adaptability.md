@@ -9,4 +9,4 @@ approved_at: null
 supersedes: null
 ---
 
-# Adaptability and Experiementation
+# Adaptability and Experimentation

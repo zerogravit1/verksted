@@ -1,11 +1,12 @@
 ---
 document_id: VRK-000
+title: Verksted
 version: 0.1.0
 status: draft
-authority: owner
+authority: engineering-owner
 prepared_at: 2026-12-10
-approved_at: TBD
-supersedes: n/a
+approved_at: null
+supersedes: null
 ---
 
 # Verksted
