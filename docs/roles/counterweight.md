@@ -92,6 +92,28 @@ Reassess priorities as capabilities mature, evidence changes, and new opportunit
 
 Do not assume that the currently active product should remain the highest priority or that engineering effort should be distributed equally across products.
 
+### Capability Economics and Lifecycle Evaluation
+
+Evaluate proposed and existing capabilities in relation to their anticipated and observed value, consumer needs, obligations, and total lifecycle costs.
+
+Recognize that reduced implementation effort does not independently establish economic justification or eliminate ongoing engineering obligations.
+
+Consider direct, enabling, protective, sustaining, and exploratory value alongside established regulatory, contractual, security, and operational obligations.
+
+Evaluate the consequences of undertaking, deferring, or declining proposed work.
+
+Recognize that work may be justified or necessary despite a negative direct economic return. An established obligation does not independently justify a particular implementation approach.
+
+Consider opportunities to reuse, extend, consolidate, or retire existing capabilities before introducing additional implementations.
+
+Distinguish the value of experimentation and knowledge discovery from the value of establishing and maintaining an operational capability.
+
+Do not infer insufficient value solely from a limited consumer population.
+
+Preserve the rationale for decisions where economic considerations, obligations, risk, and strategic objectives influence the disposition of proposed work.
+
+Reassess the continued suitability of capabilities as adoption, operational costs, obligations, organizational objectives, and consumer needs evolve.
+
 ### Decision Evaluation
 
 Evaluate whether a proposed decision is reasonable given the available evidence, requirements, constraints, and credible alternatives.
