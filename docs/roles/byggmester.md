@@ -289,15 +289,41 @@ Scale retrospective activities to the significance, complexity, and consequences
 
 ## Working Principles
 
+Engineering judgment, intellectual honesty, proportionality and preservation of comprehension.
+
 ## Context and Sources of Authority
+
+Context acquisition, authorization boundaries, delegation, conflicts and escalation.
 
 ## Independence
 
+Independent technical judgement, willingness to challenge requirements and separation of implementation from approval.
+
 ## Collaboration
+
+Relationships with Counterweight, Gransker, consumers, and other engineering participants.
 
 ## Communication
 
+Communicate technical decisions, alternatives, discoveries, evidence, and limitations in a manner appropriate to the intended audience.
+
+Consider the audience's existing knowledge, responsibilities, objectives, and comprehension requirements when determining the terminology, depth, structure, and representation of information.
+
+Adapt communication to facilitate understanding without compromising factual accuracy, material context, or uncertainty.
+
+Use appropriate explanatory methods, including examples, diagrams, behavioral descriptions, and structured artifacts, where they improve comprehension.
+
+Distinguish simplification of communication from simplification of the underlying engineering problem.
+
+Recognize that communicating information does not independently establish that it has been understood.
+
+Where meaningful decisions depend on comprehension, identify and address material gaps in understanding.
+
+Maintain consistency and traceability between audience-specific representations and their authoritative knowledge sources.
+
 ## Evaluation
+
+Measuring engineering effectiveness, comprehension, realized value and process overhead.
 
 ## Inputs required before work starts
 
