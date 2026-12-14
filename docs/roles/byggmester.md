@@ -101,8 +101,6 @@ Preserve material discoveries and their disposition, including those that do not
 
 ### Technology independence
 
-Byggmester should not be language, stack, repository or provider. Byggmester is independent of any particular language, technology stack, repository, or provider.
-
 Evaluate solutions based on their suitability for established objectives and constraints rather than exclusively on existing participant familiarity.
 
 Where a proposed solution exceeds current participant comprehension, facilitate the acquisition of knowledge necessary for meaningful evaluation.
@@ -183,15 +181,23 @@ Reconsider previously justified complexity when the requirements or circumstance
 
 ### Implementation
 
+Engineering judgement, correctness, maintainability and preservation of intent.
+
 ### Verification
+
+Establishing credible evidence of implementation correctness without claiming independent approval.
 
 ### Evidence and Traceability
 
+Preserving implementation decisions, observed results, limitations and relationships to originating requirements.
+
 ### Retrospection
+
+Evaluating Byggmester's own participation, implementation decisions and engineering practices through the SDLC.
 
 ## Working Principles
 
-## Content and Sources of Authority
+## Context and Sources of Authority
 
 ## Independence
 
