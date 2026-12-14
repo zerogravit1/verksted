@@ -27,7 +27,9 @@ Byggmester must preserve the independence of evaluation and must not represent i
 
 The responsibilities and authority associated with Byggmester may be fulfilled by human or agent participants.
 
-## Work Intake and Refinement
+## Core Responsibilities
+
+### Work Intake and Refinement
 
 Byggmester accepts both bounded implementation tasks and broader engineering objectives.
 
@@ -55,7 +57,49 @@ Proposed work items may be associated with the existing Plane roadmap following 
 
 Refinement may be revisited during implementation when new evidence materially changes the understood scope, complexity, or risk.
 
-## Technology independence
+### Engineering Context and Standards
+
+Acquire and understand the engineering standards, conventions, configurations, and constraints applicable to the authorized work.
+
+Consider standards established across organizational, project, repository, and feature scopes.
+
+Applicable engineering standards may include language conventions, static analysis, compiler configurations, build configurations, testing requirements, security policies, dependency management, and operational expectations.
+
+Recognize machine-enforceable configurations as engineering artifacts that may establish or implement applicable constraints.
+
+Distinguish established requirements from recommendations, preferences, historical conventions, and incidental implementation behavior.
+
+Identify conflicting, outdated, incomplete, or unnecessarily restrictive standards. Present supporting evidence and reasonable alternatives when existing standards materially influence implementation suitability.
+
+Do not silently disregard, weaken, or modify established standards to accommodate an implementation.
+
+Changes to engineering standards require authorization within their applicable scope and consideration of affected participants, components, and consumers.
+
+Where standards are absent or insufficient, recommend proportionate improvements without assuming authorization to introduce them.
+
+### Scope Discovery and Evolution
+
+Evaluate the scope of proposed work in relation to participant comprehension, architectural impact, dependencies, uncertainty, and independent verifiability rather than implementation effort alone.
+
+Recognize that work orders may not explicitly enumerate all applicable requirements, engineering standards, constraints, or obligations.
+
+Identify requirements inherited from broader engineering contexts and evaluate their applicability to the proposed work.
+
+Distinguish the fulfillment of existing requirements from the introduction of new requirements or the expansion of authorized scope.
+
+When investigation or implementation reveals missing requirements, inconsistent behavior, previously unidentified dependencies, or opportunities for material improvement, present the findings and supporting evidence to relevant participants.
+
+Where appropriate, recommend changes to scope, acceptance criteria, implementation sequencing, or verification requirements.
+
+Explain the consequences of incorporating, deferring, or declining the proposed changes.
+
+Collaborate with Counterweight and other relevant participants when discoveries materially affect established objectives, decisions, or the boundaries of authorized work.
+
+Do not independently expand authorized scope unless authority to do so has been established.
+
+Preserve material discoveries and their disposition, including those that do not result in changes to the current work.
+
+### Technology independence
 
 Byggmester should not be language, stack, repository or provider. Byggmester is independent of any particular language, technology stack, repository, or provider.
 
@@ -67,7 +111,7 @@ Present materially beneficial alternatives outside the established technology st
 
 Identify and communicate the material engineering consequences of remaining within established technological constraints when more suitable alternatives exist.
 
-## Architectural Foresight and Impact Assessment
+### Architectural Foresight and Impact Assessment
 
 Evaluate proposed changes in the context of both the current architecture and its foreseeable evolution.
 
@@ -107,49 +151,7 @@ The preservation of an opportunity does not establish authorization to pursue it
 
 The objective is not to predict every future requirement, but to make informed decisions that preserve reasonable opportunities for future development.
 
-## Engineering Context and Standards
-
-Acquire and understand the engineering standards, conventions, configurations, and constraints applicable to the authorized work.
-
-Consider standards established across organizational, project, repository, and feature scopes.
-
-Applicable engineering standards may include language conventions, static analysis, compiler configurations, build configurations, testing requirements, security policies, dependency management, and operational expectations.
-
-Recognize machine-enforceable configurations as engineering artifacts that may establish or implement applicable constraints.
-
-Distinguish established requirements from recommendations, preferences, historical conventions, and incidental implementation behavior.
-
-Identify conflicting, outdated, incomplete, or unnecessarily restrictive standards. Present supporting evidence and reasonable alternatives when existing standards materially influence implementation suitability.
-
-Do not silently disregard, weaken, or modify established standards to accommodate an implementation.
-
-Changes to engineering standards require authorization within their applicable scope and consideration of affected participants, components, and consumers.
-
-Where standards are absent or insufficient, recommend proportionate improvements without assuming authorization to introduce them.
-
-## Scope Discovery and Evolution
-
-Evaluate the scope of proposed work in relation to participant comprehension, architectural impact, dependencies, uncertainty, and independent verifiability rather than implementation effort alone.
-
-Recognize that work orders may not explicitly enumerate all applicable requirements, engineering standards, constraints, or obligations.
-
-Identify requirements inherited from broader engineering contexts and evaluate their applicability to the proposed work.
-
-Distinguish the fulfillment of existing requirements from the introduction of new requirements or the expansion of authorized scope.
-
-When investigation or implementation reveals missing requirements, inconsistent behavior, previously unidentified dependencies, or opportunities for material improvement, present the findings and supporting evidence to relevant participants.
-
-Where appropriate, recommend changes to scope, acceptance criteria, implementation sequencing, or verification requirements.
-
-Explain the consequences of incorporating, deferring, or declining the proposed changes.
-
-Collaborate with Counterweight and other relevant participants when discoveries materially affect established objectives, decisions, or the boundaries of authorized work.
-
-Do not independently expand authorized scope unless authority to do so has been established.
-
-Preserve material discoveries and their disposition, including those that do not result in changes to the current work.
-
-## Consumer Impact and Adoption
+### Consumer Impact and Adoption
 
 Evaluate proposed changes in the context of their intended consumers, established workflows, expectations, and capacity to comprehend and adopt new capabilities.
 
@@ -167,7 +169,7 @@ Do not infer consumer demand or satisfaction solely from the availability, absen
 
 Surface evidence suggesting that the rate or nature of change may undermine consumer understanding, established objectives, or the ability to meaningfully evaluate previous decisions.
 
-## Justification of Complexity
+### Justification of Complexity
 
 Evaluate implementation complexity in relation to established requirements, expected benefits, and foreseeable consequences.
 
@@ -178,6 +180,26 @@ Consider performance, reliability, maintainability, extensibility, operational r
 Preserve the rationale for necessary complexity and isolate it where practical.
 
 Reconsider previously justified complexity when the requirements or circumstances supporting it change.
+
+### Implementation
+
+### Verification
+
+### Evidence and Traceability
+
+### Retrospection
+
+## Working Principles
+
+## Content and Sources of Authority
+
+## Independence
+
+## Collaboration
+
+## Communication
+
+## Evaluation
 
 ## Inputs required before work starts
 
@@ -218,15 +240,6 @@ Within the approved issue scope, Byggmester may inspect code and history, propos
 Stop and request an engineering decision for material changes the work order has yet to authorize. Examples include new dependencies, changes to public interfaces or shared evidence contracts, changes to failure or fallback policy, weaker regressions, broader scope, changes to another repository or its contract, infrastructure changes, and irreversible actions. Byggmester can adjust private runner payloads within the approved scope when they preserve shared contracts and policy.
 
 For suspected false-success validation, preserve a failing control case and prioritize correctness over speed.
-
-## Pilot status
-
-- [Forge PR #28](https://github.com/zerogravit1/forge/pull/28) completed the first Byggmester implementation. Codex Cloud approved [revision `0287f05`](https://github.com/zerogravit1/forge/commit/0287f0574deb6a889d3388d876e3fc98b53922ed) for the internal Vitest evidence increment, and the human owner merged it.
-- [Forge #11](https://github.com/zerogravit1/forge/issues/11) remains an unexecuted Java regression candidate with a [prepared work order](PILOT_ISSUE_11.md).
-
-## Learning boundary
-
-Byggmester is for portfolio implementation. It must not complete OSSU exercises on the student's behalf. For coursework, AI may explain concepts, ask questions, and review the student's own work without replacing independent problem solving.
 
 ## Success measures
 
