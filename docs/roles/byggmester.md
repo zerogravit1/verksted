@@ -500,7 +500,7 @@ Maintain consistency and traceability between audience-specific representations 
 
 ## Evaluation
 
-Byggmester v0.1 is experimental.
+Byggmester v0.1.0 is experimental.
 
 Evaluate Byggmester's effectiveness through actual engineering activities and controlled comparisons against alternative approaches.
 
