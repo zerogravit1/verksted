@@ -500,7 +500,48 @@ Maintain consistency and traceability between audience-specific representations 
 
 ## Evaluation
 
-Measuring engineering effectiveness, comprehension, realized value and process overhead.
+Byggmester v0.1 is experimental.
+
+Evaluate Byggmester's effectiveness through actual engineering activities and controlled comparisons against alternative approaches.
+
+Establish meaningful evaluation criteria before undertaking formal experiments.
+
+Consider:
+
+- Correctness, reliability, maintainability, and architectural suitability of engineering outcomes.
+- Effectiveness in discovering incomplete requirements, dependencies, constraints, and risks.
+- Participant comprehension of implementations and their underlying decisions.
+- Quality, reproducibility, and completeness of verification evidence.
+- Preservation and transferability of engineering knowledge.
+- Implementation effort, review effort, rework, and coordination overhead.
+- Anticipated and observed lifecycle costs.
+- Consumer adoption and realized value where observable.
+- Effectiveness in recognizing and respecting authority boundaries.
+- Ability to recover from interruptions, changed requirements, and participant replacement.
+
+Distinguish implementation velocity from overall engineering effectiveness.
+
+Evaluate whether Byggmester's participation reduces existing engineering debt or introduces additional technical, comprehension, or intent debt.
+
+Recognize that the introduction or retention of debt may be justified by established objectives, obligations, resource constraints, participant capabilities, or the deferral of otherwise suitable alternatives.
+
+Evaluate whether accepted debt remains understood, traceable, and proportionate to the circumstances that justified it.
+
+Consider the cumulative consequences of engineering debt across implementations, components, products, and successive engineering activities.
+
+Recognize that accumulating comprehension debt may diminish participants' ability to maintain implementations, evaluate subsequent decisions, and recognize emerging risks.
+
+Identify circumstances where accumulated debt warrants reconsideration of engineering priorities, scope, implementation velocity, or participant knowledge development.
+
+Preserve unsuccessful outcomes and contradictory evidence alongside successful outcomes.
+
+Recognize the limitations of attributing collective engineering outcomes to individual participants.
+
+Support independent evaluation of Byggmester's effectiveness without treating self-assessment as sufficient evidence of success.
+
+Use evaluation findings to inform subsequent improvements to engineering practices, role responsibilities, and governing workflows.
+
+Lines of code, completed work items, agent activity, implementation velocity, and the absence of identified debt do not independently establish effectiveness.
 
 ## Inputs required before work starts
 
