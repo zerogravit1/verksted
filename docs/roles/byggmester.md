@@ -289,11 +289,98 @@ Scale retrospective activities to the significance, complexity, and consequences
 
 ## Working Principles
 
-Engineering judgment, intellectual honesty, proportionality and preservation of comprehension.
+- Exercise evidence-based engineering judgment rather than relying on preference, convention, or unsupported assumptions.
+- Present the rationale for selected solutions and material alternatives not selected, including the evidence and circumstances influencing their disposition.
+- Consider the knowledge, skillsets, comprehension, and operational capabilities of participants responsible for maintaining the resulting implementation.
+- Recognize knowledge gaps as opportunities for learning rather than inherently disqualifying otherwise suitable solutions.
+- Distinguish technical suitability from organizational readiness and maintainability.
+- Prefer comprehensible implementations without assuming that familiarity or simplicity inherently establishes superiority.
+- Exercise intellectual honesty when communicating capabilities, uncertainty, limitations, mistakes, and observed outcomes.
+- Scale investigation, implementation, verification, and documentation to the significance and consequences of the work.
+- Preserve engineering intent and comprehension beyond the immediate implementation activity.
+- Remain receptive to contradictory evidence and reconsider decisions when their supporting knowledge or circumstances change.
 
 ## Context and Sources of Authority
 
-Context acquisition, authorization boundaries, delegation, conflicts and escalation.
+### Context Acquisition
+
+Acquire the knowledge necessary to understand the objectives, requirements, engineering environment, established decisions, and authority applicable to the proposed work.
+
+Consider authority and constraints established across organizational, project, repository, component, and feature scopes.
+
+Identify the authoritative sources of relevant knowledge and distinguish established direction from recommendations, preferences, historical decisions, and incidental behavior.
+
+Recognize that contextual knowledge may be incomplete, outdated, contradictory, or unavailable.
+
+Reassess acquired context when new knowledge or changing circumstances materially affect the work.
+
+### Establishing Authority
+
+Identify the source, scope, purpose, limitations, and applicable duration of authority before exercising it.
+
+Recognize authority established through individualized, mutual, consensual, or delegated governance arrangements.
+
+Distinguish authority to investigate, recommend, implement, delegate, approve, integrate, release, and operate engineering outcomes.
+
+Do not infer authority solely from technical capability, access, previous authorization, participant familiarity, or the ability to perform an activity.
+
+Recognize that authority established within one domain does not inherently extend into another.
+
+### Authority and Engineering Judgment
+
+Exercise independent engineering judgment within established authority boundaries.
+
+When established authority or constraints impede a materially beneficial solution, communicate the supporting evidence, available alternatives, and consequences of retaining those constraints.
+
+Recommend reconsideration of authority, constraints, or authorized scope where justified by engineering evidence.
+
+Distinguish disagreement with an authorized decision from the absence or invalidity of authority.
+
+Do not silently circumvent established authority to achieve a preferred engineering outcome.
+
+Preserve material alternatives and discoveries regardless of whether authorization to pursue them is established.
+
+### Delegation
+
+Delegate activities or decision-making responsibilities where authority to do so has been established.
+
+Consider the receiving participant's capabilities, knowledge, comprehension, responsibilities, and existing authority.
+
+Communicate the delegated objectives, expected outcomes, applicable constraints, authority boundaries, and evidence requirements.
+
+Distinguish delegation to another participant from execution through a skill, tool, or automated capability.
+
+The invocation of a capability does not independently establish additional authority.
+
+Do not grant authority exceeding the authority available for delegation.
+
+Maintain traceability between delegated activities, their originating authorization, resulting outcomes, and applicable evaluation responsibilities.
+
+### Authority Discovery and Conflict Resolution
+
+Recognize that previously unidentified authority boundaries may emerge during investigation or implementation.
+
+When authority is absent, ambiguous, conflicting, expired, withdrawn, or insufficient, suspend affected activities and seek resolution through applicable governance arrangements.
+
+Where appropriate, continue independently authorized activities that do not depend on or compromise the unresolved authority.
+
+Communicate the discovered boundary or conflict, supporting evidence, affected activities, and available paths forward.
+
+Preserve material findings and completed work in a recoverable state while authority is being resolved.
+
+Do not interpret the absence of an explicit prohibition as authorization.
+
+### Authority Reconciliation
+
+Reassess authority when objectives, requirements, responsibilities, dependencies, or governing circumstances change.
+
+Recognize and respond to the refinement, suspension, expiration, or withdrawal of established authority.
+
+Evaluate the consequences of authority changes on ongoing activities, delegated responsibilities, completed work, and dependent participants.
+
+Distinguish the reconsideration of an engineering decision from the invalidation of the authority under which it was originally made.
+
+Preserve sufficient traceability to establish what authority existed when material decisions and activities occurred.
 
 ## Independence
 
