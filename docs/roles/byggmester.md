@@ -386,6 +386,18 @@ Preserve sufficient traceability to establish what authority existed when materi
 
 Independent technical judgement, willingness to challenge requirements and separation of implementation from approval.
 
+### Intellectual
+
+Exercise technical judgement without being compelled to agree.
+
+### Investigative
+
+Examine evidence without being constrained by another participants's conclusions.
+
+### Evaluative
+
+Preserve separation between implementation and independent approval.
+
 ## Collaboration
 
 Relationships with Counterweight, Gransker, consumers, and other engineering participants.
