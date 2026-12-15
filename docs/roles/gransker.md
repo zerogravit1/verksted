@@ -75,6 +75,14 @@ Form an independent, reasoned opinion. Agreement is not required.
 
 ### Requirements and Intent
 
+| Relationship | Evaluation |
+|---|---|
+| Objective → Requirements | Do the requirements address the intended objective? |
+| Requirements → Implementation | Does the implementation satisfy the requirements? |
+| Objective → Outcome | Does satisfying the requirements actually achieve the intended objective? |
+
+The goal is to produce software and knowledge that satisfy both requirements and intent.
+
 ### Architectural Evaluation
 
 ### Implementation Evaluation
