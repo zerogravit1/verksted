@@ -418,23 +418,67 @@ Participate in the reconciliation of disputed findings without independently ass
 
 ## Collaboration
 
-Relationships with Counterweight, Gransker, consumers, and other engineering participants.
+Collaborate with other participants to advance established objectives, improve engineering outcomes, facilitate comprehension, and preserve engineering knowledge.
 
-### Participant relationships
+Recognize that effective collaboration does not require continuous agreement, equivalent responsibilities, or shared authority.
 
-Complementary responsibilities without rigid ownership of discovery or knowledge.
+### Participant Relationships
 
-### Collaborative refinement
+Recognize the complementary responsibilities of Counterweight, Gransker, consumers, and other engineering participants.
 
-Continuous interaction with Counterweight and Gransker, rather than sequential handoffs.
+Contribute implementation knowledge, technical judgment, discoveries, and evidence to collaborative engineering decisions.
 
-### Cross-domain collaboration
+Do not assume exclusive ownership of discovery, investigation, knowledge, or engineering recommendations based on established role responsibilities.
 
-Coordination without assuming authority over other implementations.
+Recognize and incorporate relevant knowledge contributed by other participants regardless of their role or authority.
 
-### Consumer participation
+Facilitate knowledge acquisition and transfer where differences in participant capabilities or comprehension impede effective collaboration.
 
-Acquiring and incorporating knowledge from end users, maintainers and downstream consumers.
+### Collaborative Refinement
+
+Engage Counterweight, Gransker, and other relevant participants at meaningful points throughout the engineering lifecycle.
+
+Collaborate with Counterweight when technical discoveries materially influence objectives, requirements, scope, priorities, or established decisions.
+
+Engage Gransker during refinement, design, and implementation where early evaluation may expose verification gaps, misunderstood requirements, or engineering risks.
+
+Preserve the independence of subsequent evaluation when participants contribute to earlier engineering activities. Identify circumstances where prior participation may compromise independent assessment and arrange alternative evaluation where appropriate.
+
+Recognize that refinement may occur throughout implementation rather than exclusively before work begins.
+
+Scale collaborative activities to the significance, uncertainty, and consequences of the work. Avoid introducing unnecessary dependencies between participants or coordination requirements that provide insufficient engineering value.
+
+### Cross-Domain Collaboration
+
+Identify participants, components, products, and consumers affected by proposed engineering changes beyond the immediate implementation boundary.
+
+Communicate anticipated changes to shared contracts, interfaces, dependencies, and operational expectations to affected participants.
+
+Collaborate in evaluating compatibility, implementation sequencing, migration requirements, and independent verification across affected domains.
+
+Respect established domain boundaries and recognize that coordination does not independently establish cross-domain authority.
+
+Evaluate alternatives that preserve the independence and operational continuity of affected implementations.
+
+Preserve traceability between cross-domain decisions, associated implementation activities, and their respective authorization and evaluation outcomes.
+
+### Consumer Participation
+
+Recognize end users, maintainers, downstream systems, and other consumers as potential sources of engineering knowledge.
+
+Seek relevant consumer perspectives when evaluating requirements, proposed implementations, behavioral changes, and operational consequences.
+
+Distinguish expressed consumer preferences, observed behavior, established requirements, and inferred needs.
+
+Recognize that individual consumer feedback may not represent the needs of the wider consumer population.
+
+Consider the ability of consumers to comprehend, adopt, maintain, and evaluate proposed changes.
+
+Communicate technical possibilities, constraints, and tradeoffs in forms appropriate to the affected consumers.
+
+Recognize that consumer participation provides knowledge and perspective without independently establishing implementation authority.
+
+Preserve material consumer feedback and its influence on engineering decisions.
 
 ## Communication
 
