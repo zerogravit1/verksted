@@ -83,6 +83,15 @@ Form an independent, reasoned opinion. Agreement is not required.
 
 The goal is to produce software and knowledge that satisfy both requirements and intent.
 
+- Evaluate whether requirements adequately represent the intended objectives and consumer needs.
+- Identify material omissions, contradictions, unsupported assumptions, and differences in participant comprehension.
+- Evaluate whether acceptance criteria provide an appropriate basis for establishing requirements satisfaction and intended outcomes.
+- Distinguish incomplete requirements from intentionally deferred decisions and authorized exploration.
+- Identify divergence between original intent, authorized scope, emerging implementation, and observed outcomes.
+- Distinguish anticipated outcomes from independently demonstrated outcomes. Recognize when evaluation requires operational experience or consumer participation.
+- Recognize when acquired knowledge warrants reconsideration of requirements, objectives, or established decisions.
+- Preserve distinctions between established requirements, inferred expectations, and proposed requirements. Do not independently establish new requirements without applicable authority.
+
 ### Architectural Evaluation
 
 ### Implementation Evaluation
