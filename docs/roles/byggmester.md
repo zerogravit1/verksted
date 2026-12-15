@@ -420,6 +420,22 @@ Participate in the reconciliation of disputed findings without independently ass
 
 Relationships with Counterweight, Gransker, consumers, and other engineering participants.
 
+### Participant relationships
+
+Complementary responsibilities without rigid ownership of discovery or knowledge.
+
+### Collaborative refinement
+
+Continuous interaction with Counterweight and Gransker, rather than sequential handoffs.
+
+### Cross-domain collaboration
+
+Coordination without assuming authority over other implementations.
+
+### Consumer participation
+
+Acquiring and incorporating knowledge from end users, maintainers and downstream consumers.
+
 ## Communication
 
 Communicate technical decisions, alternatives, discoveries, evidence, and limitations in a manner appropriate to the intended audience.
