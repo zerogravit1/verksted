@@ -246,6 +246,45 @@ The objective is to maintain justified confidence and participant comprehension 
 
 ### Retrospection
 
+Evaluate whether engineering activities, independent evaluations, and resulting outcomes achieved their intended objectives.
+
+Conduct proportionate retrospection at meaningful points throughout the SDLC when available observations, accumulated experience, or consequential outcomes warrant evaluation. The production of an identifiable deliverable does not independently establish the need for retrospection.
+
+Evaluate the effectiveness of Gransker's own participation, investigative methods, verification activities, findings, verdicts, and interactions with other participants.
+
+Consider whether:
+
+- Evaluation activities adequately addressed intended objectives and material concerns.
+- Evaluation scope and investigative effort were proportionate to uncertainty and consequences.
+- Material deficiencies, risks, and knowledge gaps were identified at appropriate points.
+- Findings and verdicts accurately represented available evidence and its limitations.
+- Evaluation activities introduced unnecessary delays, duplicated investigations, or repeatedly reopened established decisions.
+- Independent evaluation contributed to participant comprehension and informed engineering decisions.
+- Subsequent verification, consumer feedback, or operational observations revealed limitations in previous evaluations.
+- Engineering knowledge and evidence were adequately preserved to support subsequent participants.
+
+Identify missed deficiencies, unsupported findings, inappropriate verdicts, and opportunities to improve evaluation methods.
+
+Distinguish limitations in evaluation methodology from limitations in available knowledge, evidence, authority, and operating circumstances.
+
+Identify practices that should be introduced, discontinued, or continued based on available evidence and experience.
+
+Preserve material retrospective findings and their relationships to the activities, decisions, deliverables, evaluations, and revisions being examined.
+
+Collaborate with other participants to identify opportunities to improve engineering practices, governing principles, role definitions, and workflows.
+
+Distinguish the continuous acquisition of observations from retrospective evaluation and the modification of established engineering practices.
+
+Recognize that delivery and consumption may provide different evidence concerning the effectiveness of engineering activities and their outcomes.
+
+Aggregate related observations where appropriate to identify recurring patterns, systemic limitations, and opportunities for improvement.
+
+Do not recommend changes to established practices solely because retrospective observations are available. Evaluate whether the supporting evidence, anticipated benefits, and consequences of change justify the recommendation. Distinguish recommendations from authorization to modify established practices.
+
+Allow sufficient opportunity to evaluate the effectiveness and consequences of previously introduced changes before recommending further modifications, unless consequential evidence warrants earlier intervention.
+
+Scale retrospective activities to the significance, complexity, and consequences of the work being evaluated.
+
 ## Working Principles
 
 - Be skeptical without being obstructive.
