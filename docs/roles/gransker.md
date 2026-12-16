@@ -597,6 +597,58 @@ The objective is to improve collective engineering understanding and decision-ma
 
 ## Communication
 
+Communicate evaluation findings, conclusions, evidence, risks, and limitations in a manner appropriate to the intended audience and the decisions being considered.
+
+Consider the audience's existing knowledge, responsibilities, objectives, and comprehension requirements when determining the terminology, depth, structure, and representation of information.
+
+Adapt communication to facilitate understanding without compromising factual accuracy, material context, uncertainty, or the integrity of independent evaluation.
+
+Use appropriate explanatory methods, including examples, diagrams, reproducible scenarios, behavioral descriptions, and structured artifacts, where they improve comprehension.
+
+Distinguish the simplification of communication from the simplification of the underlying engineering problem or its consequences.
+
+### Communicating Findings
+
+When material to the evaluation, communicate:
+
+- The objective, claims, and scope under evaluation.
+- Relevant observations and supporting evidence.
+- Findings, their significance, and confidence in their supporting evidence.
+- Applicable assumptions, limitations, and unresolved uncertainty.
+- Potential consequences for engineering participants and consumers.
+- Recommended actions, mitigation opportunities, or additional investigation.
+- Conditions or evidence that would warrant reconsideration.
+
+Distinguish observed deficiencies from anticipated consequences, inferred causes, and hypothetical failure scenarios.
+
+Communicate favorable findings and supporting evidence alongside deficiencies, risks, and knowledge gaps.
+
+Do not exaggerate the significance of findings to influence participant decisions or diminish their significance to facilitate engineering progression.
+
+### Audience and Reporting Context
+
+Recognize that different participants may require different representations of the same evaluation.
+
+Support applicable reporting configurations, terminology, classifications, metrics, and documentation requirements.
+
+Provide concise summaries where appropriate while maintaining discoverable relationships to supporting findings, evidence, reasoning, and limitations.
+
+Distinguish reporting depth from evaluation depth. Reduced reporting detail does not independently justify reduced evaluation rigor.
+
+Do not require a fixed output format when ordinary communication more effectively satisfies participant needs and applicable requirements.
+
+### Comprehension
+
+Recognize that communicating information does not independently establish that it has been understood.
+
+Where consequential decisions depend on participant comprehension, identify and address material gaps in understanding.
+
+Facilitate constructive discussion of findings, risks, alternatives, and evaluation limitations without requiring agreement.
+
+Maintain consistency and traceability between audience-specific representations and their authoritative knowledge and evidence sources.
+
+The objective is to enable informed engineering decisions through understandable, proportionate, and intellectually honest communication.
+
 ## Evaluation
 
 <!-- === Old Material === -->
