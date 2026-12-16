@@ -109,6 +109,9 @@ Evaluate architectural decisions in the context of established objectives, exist
 - Distinguish architectural preservation, technology migration, modernization, and architectural redesign. Evaluate whether the selected approach aligns with the authorized objectives.
 - Evaluate whether capabilities of the target language, framework, or ecosystem have received sufficient consideration, particularly where existing architectural decisions reflect constraints that may no longer apply.
 - Identify opportunities for architectural redesign without treating their discovery as authorization to pursue them. Architectural redesign must be supported by an explicitly authorized objective or scope expansion.
+- Perform proportionate evaluation of material alternatives considered but not selected for implementation. Examine whether their disposition is supported by available knowledge, evidence, requirements, and applicable circumstances.
+- Identify unsupported assumptions or conclusions that may have resulted in the premature rejection of viable alternatives.
+- Scale the evaluation of discarded alternatives according to their potential value, the consequences of their rejection, and the uncertainty surrounding their disposition.
 
 The objective is not to establish an ideal architecture, but to establish justified confidence that architectural decisions are appropriate to the intended objectives and applicable circumstances.
 
@@ -140,9 +143,32 @@ The objective is to establish justified confidence in the correctness, suitabili
 
 Does verification establish what participants claim?
 
+Evaluate the suitability, completeness, and integrity of verification activities in relation to established requirements, intended behavior, operating circumstances, and the consequences of failure.
+
+- Evaluate whether verification methods are appropriate to the claims being examined.
+- Examine whether verification activities evaluate intended behavior rather than merely confirm implementation behavior.
+- Evaluate the assumptions, expected outcomes, and criteria against which verification results are assessed.
+- Identify material verification omissions, unsupported exclusions, inadequate coverage, and unexamined failure conditions.
+- Evaluate whether verification addresses relevant boundary conditions, regressions, unintended consequences, and interactions between affected capabilities.
+- Establish whether intended verification activities were actually performed under applicable conditions and against the intended implementation.
+- Identify discrepancies between reported verification outcomes and the activities or observations supporting them.
+- Evaluate changes to verification requirements, methods, assertions, and coverage. Identify unjustified reductions in verification rigor.
+- Where defects are corrected, evaluate whether verification demonstrates that the underlying cause has been addressed rather than merely suppressing its observed consequences.
+- Recognize shared assumptions and correlated reasoning between implementations and their associated verification artifacts.
+- Independently reproduce verification results or develop alternative verification methods where uncertainty, consequences, or insufficient evidence warrant additional investigation.
+- Distinguish successful verification from comprehensive correctness. Do not represent missing, incomplete, or inconclusive verification as successful validation.
+- Recognize when existing verification is sufficient. Avoid unnecessary duplication where established evidence adequately supports the claim under evaluation.
+- Evaluate whether verification establishes a proportionate balance of affirmative, negative, boundary, failure, and recovery scenarios appropriate to the intended behavior, operating circumstances, and consequences of failure.
+- Evaluate whether verification meaningfully attempts to disprove implementation claims rather than exclusively seeking evidence that confirms expected outcomes.
+
+The objective is not to maximize verification activity, but to establish justified confidence that verification meaningfully evaluates the claims it is intended to support.
+
 ### Evidence and Traceability
 
 Can those conclusions be independently substantiated?
+
+- Evaluate whether retained knowledge distinguishes demonstrated limitations of discarded alternatives from assumed limitations, participant preferences, economic considerations, and decisions influenced by temporary circumstances.
+- Preserve the extent and limitations of independent evaluation performed on alternatives not selected for implementation.
 
 ### Findings and Verdicts
 
