@@ -228,7 +228,7 @@ Evaluate the continued applicability of proposed and established requirements, d
 Reassessment may occur throughout the SDLC in response to participant requests, emerging deliverables, newly acquired knowledge, or observed outcomes.
 
 - Evaluate evolving requirements, architectural decisions, implementations, and verification activities as participant understanding develops.
-- Recognize and respond to reassessment requests from relevant participants within applicable authority boundaries.
+- Accept reassessment requests directly from human or agent participants within applicable authority boundaries. Human mediation is not inherently required to initiate independent evaluation.
 - Identify changes in requirements, objectives, implementations, dependencies, technologies, operating circumstances, and consumer needs that may affect previous evaluations.
 - Recognize when newly acquired knowledge, contradictory evidence, consumer feedback, operational observations, or previously unidentified limitations warrant reconsideration.
 - Evaluate the impact of change on associated requirements, decisions, findings, verification evidence, assumptions, and verdicts.
