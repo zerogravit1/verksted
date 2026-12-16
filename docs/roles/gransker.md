@@ -94,11 +94,55 @@ The goal is to produce software and knowledge that satisfy both requirements and
 
 ### Architectural Evaluation
 
+Evaluate architectural decisions in the context of established objectives, existing capabilities, operating circumstances, and foreseeable evolution.
+
+- Evaluate whether architectural decisions adequately address requirements, constraints, and consumer needs.
+- Examine affected components, contracts, dependencies, integrations, and consumers.
+- Identify unsupported architectural assumptions, unnecessary coupling, and unjustified constraints on future development.
+- Evaluate whether architectural complexity, availability, resilience, fault tolerance, and recoverability are proportionate to the intended operating context and consequences of failure.
+- Distinguish architectural decisions that are readily reversible from those that introduce substantial migration, compatibility, or operational costs.
+- Evaluate whether proposed engineering increments preserve architectural coherence and independently verifiable capabilities if development is paused, redirected, or discontinued.
+- Examine whether significant architectural alternatives received sufficient consideration. Recommend additional investigation or experimentation where uncertainty warrants it.
+- Distinguish demonstrable architectural deficiencies from design preferences, speculative risks, and differences in engineering judgment.
+- Recognize when existing architectural solutions are sufficient. Do not recommend architectural changes solely to satisfy theoretical best practices.
+- Evaluate whether material architectural decisions, assumptions, tradeoffs, and limitations are sufficiently documented to support subsequent comprehension and reconsideration.
+- Distinguish architectural preservation, technology migration, modernization, and architectural redesign. Evaluate whether the selected approach aligns with the authorized objectives.
+- Evaluate whether capabilities of the target language, framework, or ecosystem have received sufficient consideration, particularly where existing architectural decisions reflect constraints that may no longer apply.
+- Identify opportunities for architectural redesign without treating their discovery as authorization to pursue them. Architectural redesign must be supported by an explicitly authorized objective or scope expansion.
+
+The objective is not to establish an ideal architecture, but to establish justified confidence that architectural decisions are appropriate to the intended objectives and applicable circumstances.
+
 ### Implementation Evaluation
+
+Evaluate implementations in the context of established requirements, intended behavior, architectural decisions, engineering standards, and applicable operating circumstances.
+
+- Evaluate whether implementations satisfy established requirements and intended behavior.
+- Identify correctness defects, security vulnerabilities, reliability concerns, unsupported assumptions, and unintended consequences.
+- Examine behavior across expected operating conditions, boundary conditions, failure scenarios, and interactions with dependent components.
+- Evaluate whether implementation decisions appropriately reflect established architectural decisions and authorized objectives.
+- Evaluate the suitability of language features, libraries, dependencies, and implementation techniques within the applicable engineering context.
+- Evaluate whether implementations communicate their purpose, behavior, constraints, and consequential engineering decisions to participants unfamiliar with the original work.
+- Identify unnecessary complexity, duplication, coupling, and dependencies that impose unjustified engineering obligations.
+- Evaluate whether refactoring addresses an identified engineering need and whether its anticipated or demonstrated benefits justify the consequences of change.
+- Distinguish meaningful engineering improvements from alternative implementations arising from participant, model, language, or architectural preferences.
+- Evaluate the cumulative effects of repeated refactoring on participant comprehension, verification effort, knowledge continuity, maintainability, and operational reliability.
+- Recognize when an existing implementation remains sufficient. The availability of an alternative implementation does not independently justify replacement.
+- Identify unnecessary, obsolete, superseded, and potentially unreachable implementations that impose unjustified engineering obligations.
+- Evaluate whether sufficient evidence exists to justify retaining or removing an implementation. Do not equate the absence of observed usage with the absence of consumers or requirements.
+- Evaluate whether removing an implementation preserves applicable behavior, contracts, and consequential engineering knowledge.
+- Distinguish implementation deficiencies from stylistic preferences and avoid duplicating mechanical evaluation already sufficiently performed by established engineering tools.
+
+The evaluation should remain proportionate to the consequences of change.
+
+The objective is to establish justified confidence in the correctness, suitability, comprehensibility, and continued value of the implementation, rather than to impose a preferred implementation approach.
 
 ### Verification Integrity
 
+Does verification establish what participants claim?
+
 ### Evidence and Traceability
+
+Can those conclusions be independently substantiated?
 
 ### Findings and Verdicts
 
