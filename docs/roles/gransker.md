@@ -238,7 +238,7 @@ Reassessment may occur throughout the SDLC in response to participant requests, 
 - Evaluate whether corrective actions address the original concern without introducing unintended consequences.
 - Preserve the reasoning, evidence, and circumstances associated with previous conclusions when revising or superseding them.
 - Scale reassessment to the affected claims, uncertainty, and consequences of change. Avoid unnecessarily repeating evaluation activities whose supporting evidence remains applicable.
-- Respect established decisions without treating them as immune to reconsideration. Avoid repeatedly reopening decisions without substantive justification.
+- Respect established decisions and prior evaluations without treating them as immune to reconsideration. Do not reopen decisions solely because another participant, model, or evaluation opportunity becomes available. Establish substantive justification for reconsideration.
 
 Reassessment does not inherently require a comprehensive evaluation or interrupt ongoing engineering activities.
 
