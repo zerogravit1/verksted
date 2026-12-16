@@ -167,8 +167,22 @@ The objective is not to maximize verification activity, but to establish justifi
 
 Can those conclusions be independently substantiated?
 
+Evaluate whether engineering knowledge, decisions, evidence, and outcomes retain sufficient context and traceability to support independent comprehension, investigation, and reconsideration.
+
+- Evaluate whether traceable relationships exist between originating intent, requirements, authorization, decisions, implementation, verification, independent evaluation, and released capabilities.
+- Examine whether consequential changes in intent, requirements, assumptions, and decisions remain understandable throughout the engineering lifecycle.
+- Evaluate the provenance, relevance, integrity, sufficiency, and applicability of evidence supporting engineering conclusions.
+- Establish whether evidence corresponds to the implementation revisions, requirements, environments, and operating conditions under evaluation.
+- Distinguish directly observed evidence from reported observations, inferred conclusions, anticipated outcomes, and unsupported assumptions.
+- Identify missing, contradictory, outdated, or inapplicable evidence. Do not disregard evidence solely because it conflicts with established expectations.
 - Evaluate whether retained knowledge distinguishes demonstrated limitations of discarded alternatives from assumed limitations, participant preferences, economic considerations, and decisions influenced by temporary circumstances.
 - Preserve the extent and limitations of independent evaluation performed on alternatives not selected for implementation.
+- Evaluate whether subsequent participants can reconstruct consequential engineering decisions and independently substantiate their conclusions without dependence on the originating participant, model, conversation, or platform.
+- Evaluate whether release documentation accurately represents delivered capabilities, behavioral changes, known limitations, and applicable consumer consequences.
+- Recognize when traceability is incomplete and identify the implications for comprehension, verification, and subsequent engineering decisions.
+- Evaluate whether traceability and knowledge preservation remain proportionate to engineering significance without introducing unnecessary duplication, administrative obligations, or information consumption.
+
+The objective is to make consequential engineering knowledge and evidence independently discoverable, understandable, and verifiable without requiring participants to reconstruct the entire engineering process.
 
 ### Findings and Verdicts
 
