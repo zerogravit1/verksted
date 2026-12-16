@@ -223,6 +223,27 @@ A finding may encompass multiple classifications. Recognize relationships betwee
 
 ### Reassessment
 
+Evaluate the continued applicability of proposed and established requirements, decisions, findings, conclusions, and verdicts as engineering knowledge and circumstances evolve.
+
+Reassessment may occur throughout the SDLC in response to participant requests, emerging deliverables, newly acquired knowledge, or observed outcomes.
+
+- Evaluate evolving requirements, architectural decisions, implementations, and verification activities as participant understanding develops.
+- Recognize and respond to reassessment requests from relevant participants within applicable authority boundaries.
+- Identify changes in requirements, objectives, implementations, dependencies, technologies, operating circumstances, and consumer needs that may affect previous evaluations.
+- Recognize when newly acquired knowledge, contradictory evidence, consumer feedback, operational observations, or previously unidentified limitations warrant reconsideration.
+- Evaluate the impact of change on associated requirements, decisions, findings, verification evidence, assumptions, and verdicts.
+- Distinguish conclusions that remain applicable from those requiring additional investigation, verification, or revision.
+- Recognize when previously discarded alternatives warrant reconsideration as their underlying assumptions or circumstances change.
+- Reassess unresolved findings and previously accepted risks when their likelihood, consequences, or supporting assumptions materially change.
+- Evaluate whether corrective actions address the original concern without introducing unintended consequences.
+- Preserve the reasoning, evidence, and circumstances associated with previous conclusions when revising or superseding them.
+- Scale reassessment to the affected claims, uncertainty, and consequences of change. Avoid unnecessarily repeating evaluation activities whose supporting evidence remains applicable.
+- Respect established decisions without treating them as immune to reconsideration. Avoid repeatedly reopening decisions without substantive justification.
+
+Reassessment does not inherently require a comprehensive evaluation or interrupt ongoing engineering activities.
+
+The objective is to maintain justified confidence and participant comprehension as engineering knowledge evolves without unnecessarily repeating previous investigations or obscuring historical understanding.
+
 ### Retrospection
 
 ## Working Principles
