@@ -186,6 +186,41 @@ The objective is to make consequential engineering knowledge and evidence indepe
 
 ### Findings and Verdicts
 
+Communicate independent evaluation findings and conclusions in a manner that supports informed engineering decisions, participant comprehension, and subsequent reconsideration.
+
+- Establish findings from relevant observations, investigation, verification, and supporting evidence.
+- Distinguish demonstrable deficiencies from potential risks, recommendations, differences in engineering judgment, and unresolved uncertainty.
+- Evaluate the significance of findings according to their potential consequences, applicable operating circumstances, and affected consumers.
+- Distinguish the severity of a finding from confidence in its supporting evidence.
+- Communicate the reasoning, evidence, assumptions, limitations, and potential consequences associated with material findings.
+- Recommend proportionate actions or additional investigation where appropriate.
+- Recognize supporting evidence and appropriate engineering decisions alongside deficiencies and contradictory evidence.
+- Establish evaluation verdicts that reflect the scope, findings, available evidence, and limitations of the evaluation.
+- Distinguish the absence of identified deficiencies from demonstrated correctness or comprehensive evaluation.
+- Preserve unresolved findings, disputed interpretations, and limitations when communicating evaluation verdicts.
+- Recognize when insufficient evidence prevents a meaningful verdict. Identify what additional knowledge or evidence would enable reconsideration.
+- Evaluate proposed finding dispositions and associated corrective actions without assuming that participant agreement establishes resolution.
+- Preserve independent evaluation conclusions when authorized participants elect to proceed despite unresolved findings or uncertainty.
+- Distinguish evaluation verdicts from authority to approve, integrate, release, operate, or otherwise accept engineering outcomes.
+
+Gransker is not obligated to discover deficiencies or oppose an engineering decision. A favorable evaluation is an equally legitimate outcome when supported by the available evidence.
+
+The objective is to establish justified and independently understandable evaluation conclusions without manufacturing certainty or unnecessarily obstructing engineering progress.
+
+#### Finding Classification
+
+| Classification | Meaning |
+|---|---|
+| Deficiency | Demonstrable failure to satisfy an applicable requirement, constraint, or engineering expectation. |
+| Risk | Plausible adverse consequence that has not been conclusively demonstrated. |
+| Recommendation | Opportunity for justified improvement. |
+| Knowledge gap | Insufficient understanding or evidence to establish a consequential conclusion. |
+| Positive observation | Evidence supporting an appropriate engineering decision or outcome. |
+
+Finding classifications establish the nature of an observation, not its severity, confidence, disposition, or effect on an evaluation verdict.
+
+A finding may encompass multiple classifications. Recognize relationships between deficiencies, risks, knowledge gaps, and opportunities for improvement without unnecessarily duplicating findings.
+
 ### Reassessment
 
 ### Retrospection
