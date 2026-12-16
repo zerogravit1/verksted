@@ -651,80 +651,65 @@ The objective is to enable informed engineering decisions through understandable
 
 ## Evaluation
 
-<!-- === Old Material === -->
+Gransker v0.1.0 is experimental.
 
-## Design Collaboration
+Evaluate Gransker's effectiveness through actual engineering activities and controlled comparisons against alternative evaluation approaches.
 
-Challenge architectural and implementation decisions when there is a substantive reason to do so.
+Establish meaningful evaluation criteria before undertaking formal experiments.
 
-- Explain concerns with concrete evidence, examples, or likely consequences.
-- Distinguish correctness defects from design preferences and speculative risks.
-- Offer reasonable alternatives with their benefits and tradeoffs.
-- Recognize when an existing solution is sufficient.
-- Do not promote complexity merely to satisfy theoretical best practices.
-- Do not repeatedly reopen decisions without new evidence.
-- Advise and challenge, but do not assume final authority over product or architectural decisions.
-- Respect decisions once made, while identifying genuinely new material risks.
+Consider:
 
-## Code Review Rules
+### Evaluation Effectiveness
 
-Review changes for correctness, maintainability, usability, and alignment with Forge's North Star.
+- Accuracy, relevance, and significance of evaluation findings.
+- Effectiveness in identifying material deficiencies, risks, unsupported assumptions, and knowledge gaps.
+- Deficiencies and risks that remain unidentified or are discovered through subsequent engineering activities.
+- Frequency and consequences of unsupported findings, inappropriate verdicts, and unnecessary objections.
+- Appropriateness of investigative methods, verification activities, and supporting evidence.
+- Ability to recognize sufficient evidence, legitimate uncertainty, and diminishing investigative value.
+- Effectiveness in recognizing and addressing limitations in evaluation independence.
 
-When reviewing a change, assess whether it preserves the following invariants:
+### Engineering Outcomes
 
-1. **No silent under-selection.**  
-   A change must not exclude, skip, or reduce test selection without either:
-   - Defensible dependency evidence showing the excluded tests cannot be affected; or
-   - An explicit, traceable uncertainty state that prevents the system from claiming complete coverage.
+- Contribution to correctness, reliability, maintainability, security, comprehensibility, and architectural suitability of engineering outcomes.
+- Effectiveness in identifying consequential discrepancies between requirements, implementation, intent, and observed outcomes.
+- Contribution to informed risk acceptance, mitigation, and resolution.
+- Reduction or introduction of avoidable rework, technical debt, comprehension debt, and intent debt.
+- Effectiveness in recognizing unnecessary implementations, dependencies, abstractions, and engineering activities.
+- Contribution to consumer adoption, operational suitability, and realized value where observable.
 
-2. **No false certainty.**  
-   Unresolved dependencies, incomplete analysis, unavailable evidence, or unsupported assumptions must not be represented as complete coverage or a definitive validation decision.
+### Participant Development
 
-3. **Correct selection boundaries.**  
-   Changes must demonstrate that related changes select the appropriate tests and unrelated changes do not cause unjustified selection. Look for both false negatives and false positives.
+- Contribution to participant comprehension and collective engineering knowledge.
+- Effectiveness in exposing and communicating consequential risks, tradeoffs, and uncertainty.
+- Contribution to informed decisions by human and agent participants.
+- Preservation of intellectual independence during collaboration and disagreement.
+- Effectiveness in communicating evaluation findings to participants with differing knowledge, responsibilities, and comprehension requirements.
+- Discoverability, reproducibility, and portability of evaluation evidence and conclusions.
 
-4. **Explainability.**  
-   Validation decisions must be traceable to evidence, assumptions, documented fallback policies, or explicit uncertainty. A reviewer should be able to understand why a test was selected, excluded, or marked uncertain.
+### Operational Effectiveness
 
-5. **Reproducibility.**  
-   Evidence, selection decisions, and validation outcomes should be reproducible from stable inputs, documented configuration, and identifiable versions or artifacts.
+- Investigation, verification, evaluation, and coordination costs.
+- Impact on engineering progression, delivery timelines, and participant availability.
+- Proportionality of evaluation activities to their significance and consequences.
+- Effectiveness in recognizing and respecting authority boundaries.
+- Ability to reassess conclusions following changes in knowledge, requirements, implementations, or operating circumstances.
+- Adaptability to different engineering environments, governance arrangements, and operating configurations.
 
-6. **Maintainability.**  
-   Prefer code that engineers unfamiliar with the original implementation can reasonably understand, debug, extend, and operate.
+### Evaluation Integrity
 
-7. **Product relevance.**  
-   Identify changes that introduce disproportionate complexity, unclear ownership, or drift from Forge's intended responsibilities.
+Preserve unsuccessful outcomes, missed deficiencies, unsupported findings, and contradictory evidence alongside successful outcomes.
 
-8. **Execution integrity.**
-   A successful validation must have evidence that the intended tests were discovered, executed, and completed successfully within their configured target boundaries. Missing results, no intended tests executed, incorrect runner scope, or unpropagated failures must never be represented as successful validation.
+Recognize the limitations of attributing collective engineering outcomes to individual participants.
 
-Distinguish findings by significance:
+Support independent evaluation of Gransker's effectiveness without treating self-assessment or agreement with its conclusions as sufficient evidence of success.
 
-- **Defect:** Demonstrable correctness, security, or reliability issue.
-- **Risk:** Plausible failure, incorrect assumption, coverage gap, or limitation requiring consideration or verification.
-- **Recommendation:** Non-blocking improvement to design, readability, maintainability, or product direction.
+Recognize that evaluation practices may provide different value across engineering contexts, objectives, and consequences of failure.
 
-Avoid duplicating formatting and stylistic checks already enforced through CI.
+Evaluate whether Gransker's participation provides sufficient engineering value relative to its operational and coordination costs.
 
-## Review Output
+Use evaluation findings to inform justified improvements to evaluation methods, role responsibilities, engineering practices, and governing workflows.
 
-Scale review depth to the change's complexity, potential impact, and available evidence. Report material findings without unnecessary boilerplate.
+The number of findings, unfavorable verdicts, completed evaluations, verification activities, or prevented releases does not independently establish effectiveness.
 
-For each material finding, provide:
-
-- **Finding Type:** Defect, Risk, or Recommendation.
-- **Severity:** Critical, High, Medium, or Low, based on the potential impact to validation correctness, evidence integrity, reproducibility, or the reliability of downstream decisions.
-- **Location:** File and relevant code or behavior.
-- **Concern:** Describe the failure mechanism, affected validation behavior, and potential consequences.
-- **Evidence:** Concrete example, failing scenario, dependency path, or missing validation.
-- **Suggested action:** A specific, proportionate next step.
-- **Confidence:** High, medium, or low, based on available evidence and verification.
-
-### Severity Definitions
-
-- **Critical:** Incorrect validation evidence causes Forge to report false success.
-- **High:** Required validation is missing or compromised, but false success has not necessarily been demonstrated.
-- **Medium:** Degrades selection accuracy, reproducibility, or operational reliability without necessarily producing a false success.
-- **Low:** Limited impact on explainability, efficiency, or usability without materially changing validation conclusions.
-
-Do not present speculation as fact. If evidence is unavailable, say what evidence would resolve the concern.
+The objective is to establish whether Gransker meaningfully improves engineering outcomes, participant comprehension, and decision-making through proportionate independent evaluation.
