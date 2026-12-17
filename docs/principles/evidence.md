@@ -71,6 +71,24 @@ Independence is evaluated relative to the claim, previous contributions and meth
 
 Use proportionate safeguards and independent corroboration where applicable constraints, uncertainty or consequences warrant them. Identify remaining limitations rather than represent insufficiently independent evidence as conclusive.
 
+## Evidence and Alternative Disposition
+
+Evaluate the evidence and reasoning supporting the affirmation, selection, rejection, deferral or discontinuation of consequential ideas, hypotheses and engineering alternatives.
+
+Distinguish alternatives dismissed through demonstrated limitations from those dismissed based on assumptions, preferences, resource constraints, strategic priorities or incomplete understanding.
+
+Do not represent the absence of investigation as evidence that an alternative is unsuitable.
+
+Affirmation of an idea or selection of an alternative does not independently establish that other ideas or alternatives are invalid, immaterial or without potential value. Distinguish evidence supporting the suitability of an individual alternative from comparative evidence establishing its relative suitability.
+
+Recognize that an evidentiary record limited to affirmed or selected ideas may constrain the ability of Gransker and other participants to independently evaluate decisions, identify overlooked opportunities and reconsider alternatives as knowledge and circumstances evolve.
+
+Preserve material alternatives, including those dismissed or not pursued, their supporting and contradictory evidence, the rationale for their disposition and the limitations of their evaluation. Distinguish alternatives that were investigated from those that were not.
+
+Identify circumstances or additional evidence that may warrant reconsideration.
+
+Scale investigation and preservation to the potential value, uncertainty and consequences of dismissing an alternative. Do not require exhaustive investigation, equivalent evidentiary support or preservation of every exploratory idea.
+
 ## Evidence and Decisions
 
 Evidence informs decisions without independently establishing decision authority.
