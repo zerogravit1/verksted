@@ -99,6 +99,14 @@ Communicate consequential limitations and tradeoffs to the participants exercisi
 
 Do not require exhaustive investigation as a universal condition of progression. Preserve the basis for material decisions and conditions that warrant reconsideration.
 
+## Evidence in Human and Autonomous Workflows
+
+Produce and preserve consequential evidence and supporting artifacts whether engineering activities are human-directed, human-supervised or autonomously executed within established authority. The absence of immediate human consumption does not independently justify omitting material evidence.
+
+Artifacts support comprehension, independent evaluation and informed decisions. Their production does not inherently establish a mandatory approval stage, authority to proceed or a successful evaluation. Applicable governance determines when evidence is evaluated, who or what may exercise authority and whether progression requires approval.
+
+Where autonomous progression is authorized, preserve the evidence, applicable authority, consequential decisions, evaluation conclusions and limitations needed for subsequent participants to understand and evaluate the work. Do not infer permission to bypass independent evaluation or required approval from the absence of a human participant.
+
 ## Evidence Preservation and Communication
 
 Preserve evidence proportionately to the significance, uncertainty, obligations and consequences of the claims it supports. Prefer recoverable references to authoritative artifacts over unnecessary duplication.
