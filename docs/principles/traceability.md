@@ -87,6 +87,10 @@ Preserve restricted evidence through authorized references or representations wh
 
 Distinguish the preservation of a reference from the continued availability of the referenced material. Consider retention, migration, integrity and recovery in proportion to the importance of the knowledge.
 
+When material is consolidated, archived or retired, preserve consequential relationships, provenance and disposition context in accordance with applicable retention policies. Identify when referenced evidence or implementations are no longer directly available or independently verifiable; do not treat a historical reference or summary as equivalent to the underlying artifact.
+
+Configure the depth of historical traversal according to the operating context and significance of the claim. Where a limit or inaccessible source prevents material lineage from being established, disclose the resulting limitation and seek further investigation or authorization when warranted.
+
 ## Proportionality and Comprehension
 
 Traceability should improve comprehension, independent evaluation, recovery and change assessment rather than become an end in itself.
