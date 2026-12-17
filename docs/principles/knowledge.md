@@ -5,7 +5,7 @@ version: 0.1.0
 status: draft
 authority: engineering-owner
 prepared_at: 2026-12-10
-approved_at: null
+approved_at: 2026-12-17
 supersedes: null
 ---
 
@@ -64,6 +64,22 @@ Knowledge preservation should enable future participants to reconstruct understa
 Documentation should communicate why decisions were made, not merely describe their resulting implementation.
 
 Preservation should be proportionate to the significance and consequences of the knowledge. Excessive documentation, unnecessary duplication and outdated reasoning can undermine understanding.
+
+## Knowledge Retention, Archival and Retrieval
+
+Knowledge preservation does not inherently require indefinite retention of every source artifact, exploratory conversation or unselected implementation. Distinguish the enduring value of acquired knowledge from the continued value of retaining the artifacts through which it was acquired.
+
+Retention, archival and retrieval policies should be configurable according to applicable engineering, organizational, regulatory and operational contexts. Consider the significance and continued value of the material, dependencies, costs of preservation and retrieval, applicable obligations and consequences of losing its availability.
+
+Distinguish current knowledge from historical, archived, superseded and retired material. Archival should not imply invalidation, and historical availability should not imply current applicability. Retirement or deletion should occur within established authority and applicable retention obligations.
+
+Where justified, consolidate knowledge and preserve consequential intent, decisions, alternatives, rationale, provenance, uncertainty and limitations without retaining every underlying implementation or intermediate artifact. Preserve the distinction between a summary of evidence and independently inspectable evidence.
+
+Configure retrieval scope and depth, including default or bounded historical traversal where appropriate. Participants should recognize when available knowledge is insufficient and seek deeper investigation or authorization where warranted and permitted. Respect established access and retrieval constraints rather than silently circumvent them.
+
+Retrieval limits, archived material and unavailable sources must not be interpreted as evidence that additional knowledge does not exist. Communicate material limitations to conclusions arising from retention, archival, consolidation or retrieval policies.
+
+Evaluate whether knowledge accumulation, consolidation and archival affect comprehension, recoverability and decision quality. Adapt policies when justified by evidence and circumstances.
 
 ## Knowledge Portability
 
