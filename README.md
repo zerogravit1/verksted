@@ -5,7 +5,7 @@ version: 0.1.0
 status: draft
 authority: engineering-owner
 prepared_at: 2026-12-10
-approved_at: null
+approved_at: 2026-12-17
 supersedes: null
 ---
 
@@ -76,6 +76,8 @@ The repository currently provides versioned principles and role definitions. Pra
 ## Project status
 
 **Experimental — v0.1.0 draft.**
+
+The documented baseline is approved for continued development and evaluation. Document approval does not establish operational effectiveness, implementation completeness or production readiness.
 
 The foundational principles and initial participant charters are drafted. Governance, artifact contracts, practical adoption interfaces and independent framework evaluation remain under development.
 
