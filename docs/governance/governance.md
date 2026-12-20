@@ -1,0 +1,309 @@
+---
+document_id: GOV-003
+title: Governance
+version: 0.1.0
+status: draft
+authority: engineering-owner
+prepared_at: 2026-12-10
+approved_at: null
+supersedes: null
+---
+
+# Governance
+
+## Purpose
+
+Governance establishes the arrangements through which engineering activities are directed, coordinated, evaluated and held accountable throughout their lifecycles.
+
+Verksted seeks to establish and preserve the integrity of engineering activities, participation, artifacts, evidence, knowledge, decisions, relationships and outcomes without unnecessarily prescribing the methodologies, organizational structures or technologies through which they are realized.
+
+Governance should enable participants to exercise judgment, explore opportunities, establish direction and respond to changing circumstances while preserving applicable obligations, authority boundaries and engineering accountability.
+
+## Scope of Governance
+
+Governance encompasses the establishment, preservation and continued evaluation of:
+
+- Engineering objectives, requirements and authorized activities.
+- Participant responsibilities, authority and independence.
+- Engineering artifacts and their provenance, integrity and applicability.
+- Evidence and the claims, conclusions and decisions it supports.
+- Engineering knowledge, comprehension and continuity.
+- Decisions, alternatives, rationale and associated consequences.
+- Traceability among engineering activities, artifacts, evidence, knowledge and outcomes.
+- Risk, uncertainty, obligations and their disposition.
+- Delivered capabilities and their intended and observed outcomes.
+- Engineering practices and governance arrangements themselves.
+
+Governance extends beyond the completion of an individual activity or deliverable. Its responsibilities may persist throughout the operation, evolution, replacement and retirement of engineering capabilities and their associated knowledge.
+
+Governance establishes expectations and mechanisms for maintaining integrity. The existence or observance of a governance process does not independently establish that integrity has been achieved.
+
+## Operating Contexts
+
+Verksted recognizes distinct but related governance contexts.
+
+### Governance of Verksted
+
+Governance of Verksted concerns the direction, integrity, evaluation and evolution of the framework itself.
+
+This includes its principles, participant charters, governance arrangements, lifecycle expectations, contracts, supporting capabilities and representations.
+
+Verksted is subject to its own foundational principles. Changes to the framework should be supported by appropriate evidence, evaluation, traceability and authorization.
+
+The adoption of a principle, practice or capability does not independently establish its effectiveness or suitability across engineering environments.
+
+### Governance of Adopting Initiatives
+
+Governance of an initiative adopting Verksted concerns its objectives, participants, engineering activities, products, services and associated obligations.
+
+Adopting initiatives retain responsibility for establishing governance arrangements appropriate to their organizational, technical, operational and regulatory circumstances.
+
+Verksted does not independently establish authority over an adopting initiative, its participants or its consumers.
+
+Initiatives may adopt, extend and configure Verksted's practices in accordance with their circumstances while preserving the integrity of the foundational principles they adopt.
+
+### Relationships Between Operating Contexts
+
+Knowledge, evidence and experience may inform governance and engineering decisions across operating contexts.
+
+An adopting initiative may identify deficiencies, limitations or opportunities within Verksted. Verksted may introduce changes that warrant evaluation by adopting initiatives.
+
+Neither relationship independently establishes an authority hierarchy or an obligation to adopt a proposed change.
+
+Where governance arrangements intersect, preserve the applicable authority boundaries, obligations, dependencies and responsibilities.
+
+## Authority and Delegation
+
+Establish governance arrangements consistent with the [Authority](../principles/authority.md) principle.
+
+Participants should be able to determine:
+
+- The source, scope and effective context of applicable authority.
+- The responsibilities and decisions assigned or delegated to them.
+- Permitted activities and applicable limitations.
+- Conditions requiring additional authorization, consultation or independent evaluation.
+- Mechanisms for resolving uncertainty, conflict or insufficient authority.
+- Conditions under which authority expires, changes or may be withdrawn.
+
+Authority may be exercised by human or agent participants within established governance arrangements and applicable obligations.
+
+Delegation of an activity or decision does not inherently transfer all associated responsibility or accountability.
+
+Possession of technical capability, access, knowledge or resources must not be interpreted as authorization to exercise them.
+
+## Responsibility and Accountability
+
+Establish responsibility for consequential engineering activities, artifacts, decisions and outcomes.
+
+Distinguish responsibility for:
+
+- Establishing objectives and requirements.
+- Exercising decision authority.
+- Undertaking authorized engineering activities.
+- Producing and preserving artifacts, knowledge and evidence.
+- Independently evaluating claims and outcomes.
+- Authorizing progression, integration, delivery or operational change.
+- Monitoring consequences and reassessing continued applicability.
+- Resolving deficiencies, risks and outstanding obligations.
+
+Responsibilities may be distributed among multiple participants or established collectively through applicable governance arrangements.
+
+Participants remain accountable within their assigned responsibilities regardless of whether an activity was performed directly, collaboratively or through delegated execution.
+
+The assignment of responsibilities to agent participants does not independently transfer legal, professional, contractual or organizational accountability.
+
+Governance should prevent consequential responsibilities from becoming unassigned, ambiguous or dependent exclusively on informal participant relationships.
+
+## Continuity of Responsibility
+
+Engineering responsibilities may outlast the participants, relationships and circumstances through which they were established.
+
+Establish mechanisms for transferring, reassigning or otherwise maintaining consequential responsibilities when participants become unavailable, are replaced or cease to exercise applicable authority.
+
+The replacement of a participant does not independently resolve outstanding findings, invalidate established knowledge or eliminate previously accepted obligations.
+
+Preserve sufficient knowledge, evidence and authority context for subsequent participants to comprehend and exercise inherited responsibilities.
+
+Where continuity cannot be established, identify affected activities, decisions, risks and obligations. Resolve consequential responsibility gaps before undertaking activities that depend upon them.
+
+## Decision Governance
+
+Establish mechanisms through which consequential decisions are proposed, evaluated, authorized, communicated, preserved and reconsidered.
+
+Preserve, where material:
+
+- The objective and circumstances giving rise to the decision.
+- The applicable authority and scope of the decision.
+- Alternatives considered and their disposition.
+- Supporting and contradictory evidence.
+- Material assumptions, uncertainty and known limitations.
+- Anticipated benefits, costs, risks and consequences.
+- The authorized direction and associated responsibilities.
+- Conditions that may warrant reconsideration.
+
+Distinguish exploratory proposals, recommendations, evaluation conclusions and authorized decisions.
+
+A decision to affirm, reject, defer or discontinue an activity does not independently establish the correctness or continued applicability of its underlying rationale.
+
+Decisions should remain discoverable and understandable to participants who were not involved in their establishment.
+
+Decision records should be maintained at a level proportionate to their significance, consequences and anticipated value to subsequent engineering activities.
+
+## Risk, Uncertainty and Obligations
+
+Establish responsibility for identifying, evaluating, communicating and managing consequential risks, uncertainties and obligations.
+
+Distinguish the potential consequences of an engineering condition from the confidence with which those consequences can be established.
+
+Risk disposition may include mitigation, avoidance, transfer, acceptance, further investigation or deferral, subject to applicable authority and obligations.
+
+Acceptance of a risk does not independently resolve the underlying condition, invalidate supporting evidence or eliminate responsibility for subsequent reconsideration.
+
+Identify the scope, rationale, limitations and effective context of consequential risk dispositions.
+
+Governance must recognize applicable safety, security, privacy, legal, regulatory, contractual and organizational obligations. Internal authorization does not independently permit their disregard.
+
+The rigor of governance should reflect the consequences of engineering activities and outcomes rather than the perceived simplicity of the requested work.
+
+## Independence and Conflict
+
+Preserve the ability of participants to exercise independent judgment within their responsibilities.
+
+Establish proportionate safeguards against conflicts of interest, circular validation, self-certification, shared unsupported assumptions and inappropriate influence over independent conclusions.
+
+Independence should be evaluated relative to the activity, claim, evidence and participant's previous contributions. Separation of roles, participants, models or tools does not independently establish independence.
+
+Establish mechanisms through which participants may:
+
+- Challenge decisions, requirements, assumptions and evidence.
+- Communicate contradictory findings or unresolved concerns.
+- Identify conflicts of authority or responsibility.
+- Request additional investigation or reconsideration.
+- Decline or suspend activities for which sufficient authority has not been established.
+- Escalate consequential concerns through applicable governance arrangements.
+
+Distinguish disagreement concerning knowledge or evidence from disagreement concerning authorized direction.
+
+Governance may resolve competing directions without requiring participants to abandon independently justified conclusions.
+
+## Reassessment and Change
+
+Establish responsibility for reconsidering consequential decisions, evidence, assumptions, risks and obligations when their applicability may have changed.
+
+Circumstances warranting reassessment may originate within or outside the governed engineering environment.
+
+These may include:
+
+- Changes in objectives, requirements or consumer needs.
+- New, contradictory or previously unavailable evidence.
+- Changes in implementation, configuration or operating conditions.
+- Changes affecting direct or transitive dependencies.
+- Emerging security, safety or operational concerns.
+- Changes in technology, applicable obligations or organizational circumstances.
+- Observed deficiencies or unintended consequences.
+- Changes in participant authority or responsibility.
+
+The absence of a locally initiated engineering change does not independently establish the continued validity of previous decisions or evidence.
+
+Establish proportionate mechanisms for discovering consequential changes and identifying potentially affected responsibilities, decisions, artifacts and outcomes.
+
+Reassessment may affirm existing direction, establish a need for further investigation or justify a change. Reassessment does not inherently require modification.
+
+Preserve the distinction between previously established knowledge and subsequent observations, evaluations and decisions.
+
+## Governance and the Software Development Lifecycle
+
+Governance establishes the conditions under which engineering activities are authorized, coordinated and evaluated.
+
+The [Software Development Lifecycle](SDLC.md) establishes expectations for engineering activities, their intended outcomes, outputs and associated deliverables.
+
+Governance determines, according to the operating context:
+
+- Applicable authority and participant responsibilities.
+- Required evidence and independent evaluation.
+- Conditions for progression or authorization.
+- The disposition of unresolved findings, risks and obligations.
+- Responsibilities for preservation, oversight and reassessment.
+
+The existence of a deliverable, successful execution or favorable evaluation does not independently establish authorization to proceed.
+
+Governance should accommodate concurrent, iterative, exploratory and autonomous engineering activities where appropriately authorized.
+
+Neither governance nor lifecycle expectations should unnecessarily impose a particular sequence of activities, engineering methodology or organizational structure.
+
+## Exceptions and Deviations
+
+Establish mechanisms for identifying, evaluating and authorizing exceptions to applicable governance arrangements.
+
+Distinguish authorized exceptions from omissions, deficiencies and unauthorized deviations.
+
+Where consequential, preserve the rationale, applicable authority, scope, effective duration, risks and responsibilities associated with an exception.
+
+Exceptions should not conceal deficiencies, misrepresent evidence, manufacture certainty or invalidate applicable obligations.
+
+Repeated exceptions may warrant evaluation of the suitability, effectiveness or proportionality of the governing arrangement itself.
+
+## Governance Outputs and Deliverables
+
+Governance activities should produce and preserve identifiable knowledge sufficient to establish and reconstruct applicable governance arrangements and consequential decisions.
+
+Expected outputs may include:
+
+| Governance area | Expected output |
+|---|---|
+| Operating context | Established governance arrangements and applicable obligations. |
+| Authority | Identifiable authority, delegation, scope and limitations. |
+| Responsibility | Established accountability, ownership and continuity arrangements. |
+| Decisions | Authorized direction, rationale, alternatives and supporting evidence. |
+| Risk | Identified risks, dispositions, limitations and associated responsibilities. |
+| Independence | Applicable safeguards and recognized limitations. |
+| Exceptions | Authorized deviations and their effective conditions. |
+| Reassessment | Evaluations of continued applicability and resulting dispositions. |
+| Governance evolution | Changes to governance arrangements and their justification. |
+
+These outputs may be represented through individual or consolidated artifacts, executable policies, configurations, decision records, engineering systems or other suitable mechanisms.
+
+The representation, location and frequency of deliverables may vary according to operating context.
+
+The existence of a governance artifact does not independently establish the effectiveness or observance of the arrangement it represents.
+
+## Configurability and Proportionality
+
+Governance arrangements should be adaptable to the objectives, constraints, capabilities and obligations of the governed environment.
+
+Distinguish foundational integrity expectations from context-dependent safeguards and configurable engineering practices.
+
+Adopting initiatives may establish their own terminology, authority structures, review cadence, approval mechanisms, artifact representations, retention policies and engineering workflows.
+
+Configuration should remain identifiable and understandable where it materially affects engineering responsibilities, decisions or outcomes.
+
+Evaluate governance costs against their anticipated benefits, consequences of omission and effects on engineering sustainability.
+
+Additional controls, documentation, approvals or participant involvement do not independently establish improved governance.
+
+Governance should enable justified progression rather than introduce unnecessary administrative or procedural barriers.
+
+## Governance Evaluation and Evolution
+
+Governance arrangements should themselves remain subject to independent evaluation, retrospection and justified evolution.
+
+Evaluate whether governance:
+
+- Preserves engineering integrity, knowledge and comprehension.
+- Establishes sufficiently understood authority and responsibility.
+- Enables effective collaboration and independent judgment.
+- Supports informed and accountable decisions.
+- Maintains continuity across changing participants and circumstances.
+- Identifies and responds to consequential risks and obligations.
+- Improves engineering outcomes and sustainability proportionately to its costs.
+- Remains adaptable to the needs of its operating context.
+
+Distinguish evidence of procedural compliance from evidence of governance effectiveness.
+
+Changes to governance should be justified through available knowledge, evidence and experience rather than assumed beneficial because they introduce additional structure or control.
+
+Preserve the rationale, authority, effective context and anticipated consequences of consequential governance changes.
+
+## Guiding Principle
+
+Govern to establish and preserve engineering integrity, enable accountable action, sustain independent judgment and maintain the ability of future participants to comprehend, evaluate and evolve engineering outcomes.
