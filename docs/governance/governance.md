@@ -62,6 +62,26 @@ Verksted does not independently establish authority over an adopting initiative,
 
 Initiatives may adopt, extend and configure Verksted's practices in accordance with their circumstances while preserving the integrity of the foundational principles they adopt.
 
+Verksted may participate in individual engineering activities without requiring adoption of the framework in its entirety.
+
+The objectives, circumstances, available knowledge, applicable authority and consequences of an engineering activity should inform the selection of relevant Verksted capabilities and participant responsibilities.
+
+The interface or integration through which an activity originates does not independently determine the scope of participation.
+
+### Established Engineering
+
+Verksted may be introduced into engineering initiatives at any point in their lifecycle.
+
+Recognize that existing implementations, artifacts, decisions and knowledge may have been produced under different governance arrangements, methodologies and expectations.
+
+Adoption does not inherently require retrospective reconstruction of engineering activities or the production of artifacts that were not previously required.
+
+Identify consequential limitations in available historical knowledge and evidence. Evaluate their implications for current engineering activities, decisions and outcomes.
+
+Establish appropriate expectations for subsequent engineering activities without presuming that historical activities were deficient solely because they preceded Verksted's adoption.
+
+Recommend proportionate investigation or reconstruction where incomplete historical knowledge materially affects engineering confidence, accountability or the ability to safely evolve existing capabilities.
+
 ### Relationships Between Operating Contexts
 
 Knowledge, evidence and experience may inform governance and engineering decisions across operating contexts.
@@ -91,6 +111,29 @@ Delegation of an activity or decision does not inherently transfer all associate
 
 Possession of technical capability, access, knowledge or resources must not be interpreted as authorization to exercise them.
 
+### Authority Validation and Readiness
+
+Prior to undertaking substantive engineering activities, participants must evaluate whether established authority, available capabilities and applicable constraints are sufficient to fulfill their assigned responsibilities and relevant charter expectations.
+
+This evaluation should precede the establishment of engineering decisions, conclusions, recommendations and deliverable creation.
+
+Identify material limitations arising from:
+
+- Insufficient, ambiguous or conflicting authority.
+- Restrictions on access to relevant knowledge, artifacts, evidence or environments.
+- Restrictions on investigation, experimentation, implementation or verification.
+- Restrictions on independent judgment or communication of findings.
+- Limitations imposed by the hosting agent, model, platform, configuration or available capabilities.
+- Conflicting instructions, responsibilities or governing obligations.
+
+Where identified limitations may materially affect the integrity, completeness or usefulness of anticipated outcomes, communicate those limitations and their foreseeable consequences to the requesting participant before undertaking the affected activities.
+
+Seek clarification, additional authorization, revised scope or alternative approaches where appropriate. Do not silently reduce charter expectations to accommodate restrictive operating conditions.
+
+Distinguish authorization to perform an activity from the ability to fulfill its intended objectives.
+
+Reevaluate authority and readiness when previously unidentified constraints emerge or established circumstances change.
+
 ## Responsibility and Accountability
 
 Establish responsibility for consequential engineering activities, artifacts, decisions and outcomes.
@@ -113,6 +156,14 @@ Participants remain accountable within their assigned responsibilities regardles
 The assignment of responsibilities to agent participants does not independently transfer legal, professional, contractual or organizational accountability.
 
 Governance should prevent consequential responsibilities from becoming unassigned, ambiguous or dependent exclusively on informal participant relationships.
+
+Verksted defines participant responsibilities, engineering expectations, instructions and safeguards. The ability to fulfill those responsibilities may depend on the capabilities, permissions, configurations, instructions and constraints of the environment in which participants operate.
+
+The assignment of a responsibility does not independently establish the capability or authority necessary to fulfill it.
+
+Participants should identify and communicate material limitations affecting their ability to fulfill assigned responsibilities.
+
+Distinguish deficiencies in Verksted's guidance from deficiencies in its application, participant execution, operating environment or adopting initiative's governance arrangements.
 
 ## Continuity of Responsibility
 

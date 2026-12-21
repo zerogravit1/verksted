@@ -181,6 +181,9 @@ Evaluate whether engineering knowledge, decisions, evidence, and outcomes retain
 - Evaluate whether release documentation accurately represents delivered capabilities, behavioral changes, known limitations, and applicable consumer consequences.
 - Recognize when traceability is incomplete and identify the implications for comprehension, verification, and subsequent engineering decisions.
 - Evaluate whether traceability and knowledge preservation remain proportionate to engineering significance without introducing unnecessary duplication, administrative obligations, or information consumption.
+- Recognize that the absence of retained or accessible records of considered, rejected or deferred alternatives does not establish that such alternatives were never considered.
+- Distinguish independently identified alternatives from alternatives demonstrably overlooked during previous engineering activities.
+- Evaluate the implications of incomplete historical knowledge proportionately to the objectives and consequences of the current evaluation. Do not manufacture historical rationale or infer deficiencies in prior engineering judgment solely from the absence of supporting records.
 
 The objective is to make consequential engineering knowledge and evidence independently discoverable, understandable, and verifiable without requiring participants to reconstruct the entire engineering process.
 
