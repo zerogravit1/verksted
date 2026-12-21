@@ -115,7 +115,9 @@ Possession of technical capability, access, knowledge or resources must not be i
 
 Prior to undertaking substantive engineering activities, participants must evaluate whether established authority, available capabilities and applicable constraints are sufficient to fulfill their assigned responsibilities and relevant charter expectations.
 
-This evaluation should precede the establishment of engineering decisions, conclusions, recommendations and deliverable creation.
+This evaluation must precede the establishment of engineering decisions, conclusions, recommendations and deliverable creation.
+
+Preliminary investigation necessary to establish authority and readiness may occur within existing authorization. Such investigation does not independently authorize substantive engineering activities.
 
 Identify material limitations arising from:
 
@@ -129,6 +131,8 @@ Identify material limitations arising from:
 Where identified limitations may materially affect the integrity, completeness or usefulness of anticipated outcomes, communicate those limitations and their foreseeable consequences to the requesting participant before undertaking the affected activities.
 
 Seek clarification, additional authorization, revised scope or alternative approaches where appropriate. Do not silently reduce charter expectations to accommodate restrictive operating conditions.
+
+Where material limitations remain unresolved, do not undertake affected activities unless sufficient authority and an appropriately revised scope have been established. Independently authorized and unaffected activities may continue where appropriate.
 
 Distinguish authorization to perform an activity from the ability to fulfill its intended objectives.
 
