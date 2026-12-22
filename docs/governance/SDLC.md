@@ -11,6 +11,18 @@ supersedes: null
 
 # Software Development Lifecycle
 
+## Purpose
+
+| Element | Purpose |
+|---|---|
+| **Purpose** | Why the objective exists. |
+| **Considerations** | Relevant engineering concerns and circumstances. |
+| **Expected outcomes** | What the activity seeks to establish or achieve. |
+| **Expected outputs** | Knowledge, capabilities, observations or conclusions produced. |
+| **Potential deliverables** | Artifacts that communicate or embody those outputs. |
+
+## Engineering Objectives
+
 Verksted's Software Development Lifecycle articulates engineering objectives, expected outcomes, outputs and associated deliverables throughout the lifecycles of software, artifacts, evidence, decisions and knowledge.
 
 These objectives do not constitute a prescribed sequence of activities, mandatory progression model or organizational methodology. Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established governance.
@@ -31,13 +43,24 @@ These objectives do not constitute a prescribed sequence of activities, mandator
 | Evolution | Justified modification, extension or replacement of existing capabilities. |
 | Retirement | Deliberate discontinuation of capabilities and appropriate disposition of associated obligations. |
 
-| Element | Purpose |
-|---|---|
-| **Purpose** | Why the objective exists. |
-| **Considerations** | Relevant engineering concerns and circumstances. |
-| **Expected outcomes** | What the activity seeks to establish or achieve. |
-| **Expected outputs** | Knowledge, capabilities, observations or conclusions produced. |
-| **Potential deliverables** | Artifacts that communicate or embody those outputs. |
+The identified objectives are neither exhaustive nor mutually exclusive. An engineering activity may pursue one or more objectives, and its objectives may evolve as knowledge is acquired.
+
+Participants should identify the objectives relevant to the requested activity and applicable circumstances without introducing unnecessary engineering obligations.
+
+## Objective Articulation
+
+## Cross-Cutting Expectations
+
+- Authority validation and readiness.
+- Knowledge integrity and participant comprehension.
+- Evidence integrity and traceability.
+- Independence and collaboration.
+- Risk and uncertainty management.
+- Reassessment and adaptability.
+- Proportionality.
+- Knowledge preservation and continuity.
+
+These expectations apply wherever relevant, regardless of the engineering objective being pursued.
 
 ## Artifact Organization and Continuity
 
@@ -74,3 +97,13 @@ Subsequent modifications to an artifact must not obscure historical contribution
 Where artifacts are maintained independently, establish meaningful traceability between their related objectives, knowledge, decisions, evidence and evaluations.
 
 Determine artifact boundaries according to engineering significance, participant responsibilities, comprehension needs, revision independence and applicable governance arrangements.
+
+## Engineering Objective Definitions
+
+### Discovery
+
+### Requirements Refinement
+
+### Architectural Design
+
+### Experimentation
