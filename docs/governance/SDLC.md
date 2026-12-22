@@ -13,19 +13,11 @@ supersedes: null
 
 ## Purpose
 
-| Element | Purpose |
-|---|---|
-| **Purpose** | Why the objective exists. |
-| **Considerations** | Relevant engineering concerns and circumstances. |
-| **Expected outcomes** | What the activity seeks to establish or achieve. |
-| **Expected outputs** | Knowledge, capabilities, observations or conclusions produced. |
-| **Potential deliverables** | Artifacts that communicate or embody those outputs. |
-
-## Engineering Objectives
-
 Verksted's Software Development Lifecycle articulates engineering objectives, expected outcomes, outputs and associated deliverables throughout the lifecycles of software, artifacts, evidence, decisions and knowledge.
 
 These objectives do not constitute a prescribed sequence of activities, mandatory progression model or organizational methodology. Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established governance.
+
+## Engineering Objectives
 
 | Engineering objective | Intended outcome |
 |---|---|
@@ -48,6 +40,14 @@ The identified objectives are neither exhaustive nor mutually exclusive. An engi
 Participants should identify the objectives relevant to the requested activity and applicable circumstances without introducing unnecessary engineering obligations.
 
 ## Objective Articulation
+
+| Element | Purpose |
+|---|---|
+| **Purpose** | Why the objective exists. |
+| **Considerations** | Relevant engineering concerns and circumstances. |
+| **Expected outcomes** | What the activity seeks to establish or achieve. |
+| **Expected outputs** | Knowledge, capabilities, observations or conclusions produced. |
+| **Potential deliverables** | Artifacts that communicate or embody those outputs. |
 
 ## Cross-Cutting Expectations
 
@@ -101,6 +101,55 @@ Determine artifact boundaries according to engineering significance, participant
 ## Engineering Objective Definitions
 
 ### Discovery
+
+#### Purpose
+
+Acquire knowledge and develop understanding of existing or potential engineering problems, opportunities, capabilities, constraints and operating circumstances.
+
+Discovery may establish, challenge or refine existing understanding without requiring a commitment to subsequent engineering activities.
+
+#### Considerations
+
+- Originating intent and motivation for discovery.
+- Existing knowledge, implementations, decisions and evidence.
+- Consumer needs, expectations and observed behavior.
+- Technical, organizational, economic and operational circumstances.
+- Material assumptions, uncertainties and knowledge gaps.
+- Existing and emerging technologies, capabilities and alternatives.
+- Previous investigations, including unsuccessful or inconclusive outcomes.
+- Anticipated value and cost of further investigation.
+
+#### Expected Outcomes
+
+- Improved understanding of the subject under investigation.
+- Identification of consequential opportunities, limitations, risks and uncertainties.
+- Recognition of assumptions that warrant verification or reconsideration.
+- Sufficient understanding to inform subsequent engineering decisions or activities, where appropriate.
+
+Discovery may legitimately conclude that further investigation or engineering investment is unwarranted. A definitive conclusion or proposed solution is not inherently necessary.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Acquired knowledge and its provenance.
+- Observations and supporting or contradictory evidence.
+- Identified problems, opportunities and constraints.
+- Established and unresolved questions.
+- Considered alternatives and the extent of their investigation.
+- Limitations affecting the completeness or applicability of discovery.
+- Recommendations or conditions warranting further investigation.
+
+#### Potential Deliverables
+
+- Research assessments.
+- Technical investigations records.
+- Existing-system assessments.
+- Consumer research and feedback records.
+- Technology comparisons.
+- Feasibility assessments.
+- Experimental records.
+- Knowledge contributions to existing engineering artifacts.
 
 ### Requirements Refinement
 
