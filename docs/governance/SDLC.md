@@ -199,8 +199,6 @@ Refinement may establish, challenge, modify or reconsider existing requirements 
 - Sufficiently understood criteria for evaluating requirements satisfaction and intended outcomes.
 - Engineering direction supported by applicable knowledge, evidence and authority.
 - Applicable constraints and dependencies, including their rationale where consequential.
-- Material assumptions, their supporting knowledge and conditions affecting their applicability.
-- Unresolved ambiguities, contradictions, uncertainties and knowledge gaps
 - Justified confidence in the identification and characterization of consequential requirement contradictions.
 - Explicit recognition of limitations in historical knowledge and participant understanding.
 
