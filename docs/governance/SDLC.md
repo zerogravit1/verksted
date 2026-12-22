@@ -143,7 +143,7 @@ Where relevant, preserve:
 #### Potential Deliverables
 
 - Research assessments.
-- Technical investigations records.
+- Technical investigation records.
 - Existing-system assessments.
 - Consumer research and feedback records.
 - Technology comparisons.
@@ -152,6 +152,89 @@ Where relevant, preserve:
 - Knowledge contributions to existing engineering artifacts.
 
 ### Requirements Refinement
+
+#### Purpose
+
+Develop and maintain a sufficiently understood representation of engineering intent, consumer needs, requirements, constraints and intended outcomes.
+
+Requirements refinement seeks to establish what engineering activities should achieve without unnecessarily prescribing how those outcomes must be realized.
+
+Refinement may establish, challenge, modify or reconsider existing requirements as knowledge and circumstances evolve.
+
+#### Considerations
+
+- Originating objectives, intent and anticipated value.
+- Consumer needs, expectations and operating circumstances.
+- Existing capabilities, contracts and engineering obligations.
+- Functional and non-functional requirements.
+- Technical, regulatory, economic and organizational constraints.
+- Applicable constraints and limitations.
+- Established and inferred assumptions, their rationale and continued applicability.
+- Ambiguities, contradictions and knowledge gaps affecting requirement comprehension.
+- Relationships and dependencies among requirements.
+- Feasibility, prioritization and anticipated consequences.
+- Verifiability and suitability of acceptance criteria.
+- Differences in participant understanding.
+- Effects of requirement changes on existing decisions, implementations, verification and consumers.
+- Availability, provenance and completeness of historical requirements and their originating intent.
+- Continued applicability of established requirements under changed circumstances.
+- Apparent contradictions among established, proposed and inferred requirements.
+
+#### Expected Outcomes
+
+- Requirements that sufficiently represent originating intent and applicable consumer needs.
+- Shared comprehension of requirements, constraints and intended outcomes.
+- Identification of consequential ambiguities, contradictions and unresolved decisions.
+- Sufficiently understood criteria for evaluating requirements satisfaction and intended outcomes.
+- Engineering direction supported by applicable knowledge, evidence and authority.
+- Applicable constraints and dependencies, including their rationale where consequential.
+- Material assumptions, their supporting knowledge and conditions affecting their applicability.
+- Unresolved ambiguities, contradictions, uncertainties and knowledge gaps
+- Justified confidence in the identification and characterization of consequential requirement contradictions.
+- Explicit recognition of limitations in historical knowledge and participant understanding.
+
+Requirements need not be exhaustively established before engineering activities occur. Authorized exploration and experimentation may contribute to their refinement.
+
+Distinguish incomplete requirements from intentionally deferred decisions, authorized exploratory objectives and implementation discretion.
+
+Recognize that existing requirements may be incompletely documented or understood, particularly where originating participants, decisions and supporting evidence are no longer available.
+
+Investigate apparent contradictions before establishing them as deficiencies. Evaluate the underlying intent, applicable circumstances, scope, authority and historical context of the affected requirements.
+
+Distinguish demonstrated contradictions from differences in interpretation, scope, operating conditions, revision or participant comprehension.
+
+Do not assume that an established requirement accurately or completely represents its originating intent solely because it has been documented or implemented.
+
+Where originating intent cannot be sufficiently established, preserve the limitations of available knowledge and distinguish reconstructed or inferred intent from independently substantiated intent.
+
+Neither historical acceptance nor newly acquired knowledge independently authorizes modification or invalidation of established requirements.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Originating intent and applicable consumer needs.
+- Established, proposed, inferred and deferred requirements.
+- Functional and non-functional expectations.
+- Applicable constraints and dependencies.
+- Material assumptions, uncertainties and unresolved questions.
+- Acceptance criteria and their relationship to intended outcomes.
+- Considered, rejected and deferred requirements or alternatives, including their rationale.
+- Priorities and supporting considerations.
+- Consequential requirement changes and their anticipated effects.
+- Applicable authorization and decision context.
+
+#### Potential Deliverables
+
+- Requirements specifications.
+- Functional and non-functional requirements records.
+- User stories and use cases.
+- Acceptance criteria.
+- Behavioral specifications.
+- Consumer needs assessments.
+- Requirements traceability records.
+- Requirements impact assessments.
+- Knowledge contributions to existing engineering artifacts.
 
 ### Architectural Design
 
