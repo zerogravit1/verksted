@@ -10,3 +10,67 @@ supersedes: null
 ---
 
 # Software Development Lifecycle
+
+Verksted's Software Development Lifecycle articulates engineering objectives, expected outcomes, outputs and associated deliverables throughout the lifecycles of software, artifacts, evidence, decisions and knowledge.
+
+These objectives do not constitute a prescribed sequence of activities, mandatory progression model or organizational methodology. Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established governance.
+
+| Engineering objective | Intended outcome |
+|---|---|
+| Discovery | Improved understanding of problems, opportunities and consumer needs. |
+| Requirements refinement | Sufficiently understood intent, requirements, constraints and success criteria. |
+| Architectural design | Justified technical direction and understood tradeoffs. |
+| Experimentation | Acquired knowledge and reduced consequential uncertainty. |
+| Implementation | Realization of authorized engineering objectives. |
+| Verification | Evidence concerning the behavior and correctness of engineering artifacts. |
+| Independent evaluation | Justified confidence in claims, decisions and outcomes. |
+| Delivery | Availability of capabilities to intended consumers. |
+| Operational assessment | Understanding of actual behavior, reliability and realized value. |
+| Reassessment | Understanding of the continued applicability of existing knowledge, decisions and evidence. |
+| Retrospection | Improved understanding of engineering practices and their effectiveness. |
+| Evolution | Justified modification, extension or replacement of existing capabilities. |
+| Retirement | Deliberate discontinuation of capabilities and appropriate disposition of associated obligations. |
+
+| Element | Purpose |
+|---|---|
+| **Purpose** | Why the objective exists. |
+| **Considerations** | Relevant engineering concerns and circumstances. |
+| **Expected outcomes** | What the activity seeks to establish or achieve. |
+| **Expected outputs** | Knowledge, capabilities, observations or conclusions produced. |
+| **Potential deliverables** | Artifacts that communicate or embody those outputs. |
+
+## Artifact Organization and Continuity
+
+Engineering outputs do not inherently require separate artifacts for each objective, activity, observation or type of knowledge produced.
+
+Related and complementary knowledge may be consolidated within existing or shared artifacts where doing so improves comprehension, discoverability, maintainability and continuity.
+
+Artifacts may evolve through multiple engineering activities and participant contributions throughout their lifecycles.
+
+Consider the following when determining whether to create, extend, consolidate or separate artifacts:
+
+- Relationships between the knowledge, objectives, decisions and evidence being represented.
+- Intended audiences and their comprehension requirements.
+- Independent applicability and anticipated reuse.
+- Differences in ownership, authority, access and retention requirements.
+- Independent revision and evolution of the represented knowledge.
+- Preservation of provenance, participant contributions and independent conclusions.
+- Costs of maintaining, discovering and consuming the information.
+
+Consolidation must not obscure consequential distinctions between observations, interpretations, recommendations, authorized decisions and independent evaluations.
+
+Avoid creating artifacts solely to demonstrate that an engineering activity occurred or to satisfy an artificial correspondence between lifecycle objectives and deliverables.
+
+Engineering artifacts may contain contributions from multiple participants or be maintained independently with traceable relationships between them.
+
+Neither consolidated nor independent artifact organization inherently establishes greater engineering integrity.
+
+Where artifacts contain contributions from multiple participants, preserve identifiable authorship, revision history, the nature of individual contributions and the authority under which consequential modifications occur.
+
+Preserve independent findings and conclusions, including their relationship to the specific revisions, evidence and circumstances under evaluation.
+
+Subsequent modifications to an artifact must not obscure historical contributions or imply that previously established evaluations apply to modified content without an appropriate basis.
+
+Where artifacts are maintained independently, establish meaningful traceability between their related objectives, knowledge, decisions, evidence and evaluations.
+
+Determine artifact boundaries according to engineering significance, participant responsibilities, comprehension needs, revision independence and applicable governance arrangements.
