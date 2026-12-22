@@ -179,7 +179,7 @@ Refinement may establish, challenge, modify or reconsider existing requirements 
 - Consumer needs, expectations and operating circumstances.
 - Existing capabilities, contracts and engineering obligations.
 - Functional and non-functional requirements.
-- Technical, regulatory, economic, organizational and applicable constraints and limitations.
+- Applicable technical, regulatory, economic, organizational and other constraints and limitations.
 - Established and inferred assumptions, their rationale and continued applicability.
 - Ambiguities, contradictions and knowledge gaps affecting requirement comprehension.
 - Relationships and dependencies among requirements.
@@ -198,7 +198,6 @@ Refinement may establish, challenge, modify or reconsider existing requirements 
 - Identification of consequential ambiguities, contradictions and unresolved decisions.
 - Sufficiently understood criteria for evaluating requirements satisfaction and intended outcomes.
 - Engineering direction supported by applicable knowledge, evidence and authority.
-- Applicable constraints and dependencies, including their rationale where consequential.
 - Justified confidence in the identification and characterization of consequential requirement contradictions.
 - Explicit recognition of limitations in historical knowledge and participant understanding.
 
@@ -229,7 +228,6 @@ Where relevant, preserve:
 - Applicable constraints and dependencies, including their rationale where consequential.
 - Material assumptions, their supporting knowledge and conditions affecting their applicability.
 - Unresolved ambiguities, contradictions, uncertainties and knowledge gaps.
-- Material assumptions, uncertainties and unresolved questions.
 - Acceptance criteria and their relationship to intended outcomes.
 - Considered, rejected and deferred requirements or alternatives, including their rationale.
 - Priorities and supporting considerations.
