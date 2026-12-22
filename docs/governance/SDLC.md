@@ -349,3 +349,92 @@ Distinguish anticipated architectural properties and benefits from independently
 - Knowledge contributions to existing engineering artifacts.
 
 ### Experimentation
+
+#### Purpose
+
+Acquire knowledge, investigate uncertainty and evaluate hypotheses, alternatives and anticipated engineering outcomes through deliberate experimentation.
+
+Experimentation seeks to improve engineering understanding without requiring affirmation of a hypothesis, adoption of an investigated alternative or commitment to subsequent implementation.
+
+Experimentation should provide human and agent participants with opportunities to explore, learn, challenge assumptions, develop capabilities and experience failure within appropriately authorized and bounded environments.
+
+The value of experimentation may extend beyond immediate engineering outcomes to individual participant development, collective knowledge and the improvement of engineering practices.
+
+#### Considerations
+
+- Originating objectives, questions and motivations.
+- Existing knowledge, evidence, assumptions and uncertainties.
+- Intended application of experimental findings.
+- Hypotheses and alternative explanations.
+- Suitability of experimental methods and evaluation criteria.
+- Representative datasets, environments, conditions and workloads.
+- Applicable baselines and comparison methods.
+- Potential confounding influences and methodological limitations.
+- Reproducibility, repeatability and independent evaluation.
+- Experimental isolation and consequences for existing capabilities and consumers.
+- Permitted activities, applicable authority and operational constraints.
+- Anticipated knowledge value, resource consumption and investigation costs.
+- Conditions warranting continuation, modification or discontinuation.
+- Applicability of experimental findings beyond the conditions under which they were established.
+
+#### Expected Outcomes
+
+- Improved understanding of the subject under investigation.
+- Evidence supporting, contradicting or qualifying hypotheses and anticipated outcomes.
+- Reduced consequential uncertainty, where achievable.
+- Recognition of previously unidentified uncertainties, limitations or opportunities.
+- Improved understanding of the suitability of considered alternatives.
+- Sufficient knowledge to inform subsequent investigation or engineering decisions, where appropriate.
+
+Experimentation may legitimately produce unfavorable, contradictory, unexpected or inconclusive results.
+
+The success of an experiment should not be determined solely by whether its anticipated outcome was achieved or its originating hypothesis was affirmed.
+
+Distinguish exploratory experimentation intended to generate knowledge or hypotheses from experimentation intended to evaluate established hypotheses or claims.
+
+Where appropriate, establish evaluation criteria before experimentation. Preserve consequential changes to experimental objectives, methods, conditions and evaluation criteria, including their rationale.
+
+Distinguish experimental artifacts and demonstrated capabilities from implementations suitable for integration, delivery or operational use.
+
+Authorization to experiment does not independently establish authorization to adopt, integrate or release experimental outcomes.
+
+Encourage exploratory activities without imposing unnecessary procedural, evidentiary or administrative obligations.
+
+Scale experimental rigor, safeguards and knowledge preservation according to the intended use of the acquired knowledge and the potential consequences of experimentation.
+
+Distinguish unsuccessful experimental outcomes from deficiencies in experimental conduct. Failure to achieve an anticipated result may provide meaningful knowledge and contribute to participant development.
+
+Recognize that experimentation undertaken for learning or capability development does not inherently require production-quality deliverables, formal hypotheses or subsequent adoption.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Experimental objectives and originating questions.
+- Hypotheses, assumptions and anticipated outcomes.
+- Considered alternatives and experimental scope.
+- Experimental methods, environments, configurations and conditions.
+- Applicable baselines and evaluation criteria.
+- Observations, measurements and supporting evidence.
+- Unfavorable, contradictory, unexpected and inconclusive results.
+- Changes to experimental methods, objectives or criteria and their rationale.
+- Methodological limitations and potential confounding influences.
+- Interpretations and conclusions justified by the available evidence.
+- Conditions affecting reproducibility and broader applicability.
+- Experimental resource consumption and associated costs.
+- Disposition of experimental artifacts.
+- Recommendations or conditions warranting further investigation.
+
+Distinguish directly observed results from inferred causes, anticipated benefits and generalized conclusions.
+
+#### Potential Deliverables
+
+- Experiment specifications.
+- Experimental execution records.
+- Prototypes and proofs of concept.
+- Benchmark reports.
+- Comparative assessments.
+- Experimental datasets and supporting metadata.
+- Reproduction instructions.
+- Experimental evaluation reports.
+- Knowledge contributions to existing engineering artifacts.
