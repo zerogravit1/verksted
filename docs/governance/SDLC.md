@@ -62,6 +62,18 @@ Participants should identify the objectives relevant to the requested activity a
 
 These expectations apply wherever relevant, regardless of the engineering objective being pursued.
 
+## Lifecycle Configuration
+
+Adopting initiatives may establish lifecycle configurations appropriate to their engineering objectives, operating circumstances, participant capabilities, consumer needs and applicable governance arrangements.
+
+Such configurations may establish engineering methodologies, activity sequencing, implementation strategies, verification practices, evaluation cadence, delivery strategies and operational mechanisms.
+
+Distinguish the expectations established by Verksted from the mechanisms selected by an initiative to fulfill those expectations.
+
+Lifecycle configurations should remain identifiable, traceable and adaptable as engineering knowledge, organizational circumstances and consumer needs evolve.
+
+Configuration does not independently authorize deviation from applicable governance, authority boundaries or foundational integrity expectations.
+
 ## Artifact Organization and Continuity
 
 Engineering outputs do not inherently require separate artifacts for each objective, activity, observation or type of knowledge produced.
@@ -167,8 +179,7 @@ Refinement may establish, challenge, modify or reconsider existing requirements 
 - Consumer needs, expectations and operating circumstances.
 - Existing capabilities, contracts and engineering obligations.
 - Functional and non-functional requirements.
-- Technical, regulatory, economic and organizational constraints.
-- Applicable constraints and limitations.
+- Technical, regulatory, economic, organizational and applicable constraints and limitations.
 - Established and inferred assumptions, their rationale and continued applicability.
 - Ambiguities, contradictions and knowledge gaps affecting requirement comprehension.
 - Relationships and dependencies among requirements.
@@ -193,6 +204,7 @@ Refinement may establish, challenge, modify or reconsider existing requirements 
 - Justified confidence in the identification and characterization of consequential requirement contradictions.
 - Explicit recognition of limitations in historical knowledge and participant understanding.
 
+
 Requirements need not be exhaustively established before engineering activities occur. Authorized exploration and experimentation may contribute to their refinement.
 
 Distinguish incomplete requirements from intentionally deferred decisions, authorized exploratory objectives and implementation discretion.
@@ -216,7 +228,9 @@ Where relevant, preserve:
 - Originating intent and applicable consumer needs.
 - Established, proposed, inferred and deferred requirements.
 - Functional and non-functional expectations.
-- Applicable constraints and dependencies.
+- Applicable constraints and dependencies, including their rationale where consequential.
+- Material assumptions, their supporting knowledge and conditions affecting their applicability.
+- Unresolved ambiguities, contradictions, uncertainties and knowledge gaps.
 - Material assumptions, uncertainties and unresolved questions.
 - Acceptance criteria and their relationship to intended outcomes.
 - Considered, rejected and deferred requirements or alternatives, including their rationale.
@@ -237,5 +251,105 @@ Where relevant, preserve:
 - Knowledge contributions to existing engineering artifacts.
 
 ### Architectural Design
+
+#### Purpose
+
+Develop and evaluate technical approaches that address engineering objectives, requirements, constraints and consumer needs while considering existing capabilities, operating circumstances and foreseeable evolution.
+
+Architectural design seeks to establish justified technical direction without presuming that an existing architecture requires modification or that an alternative architecture necessarily represents an improvement.
+
+#### Considerations
+
+- Originating intent, engineering objectives and anticipated value.
+- Established requirements, constraints and assumptions.
+- Existing architecture, capabilities and historical design decisions.
+- Availability, provenance and applicability of architectural knowledge.
+- Technical alternatives and their suitability.
+- Component boundaries, responsibilities, contracts and dependencies.
+- Functional and non-functional expectations.
+- Security, reliability, availability, performance and accessibility.
+- Maintainability, extensibility, testability and comprehensibility.
+- Organizational capabilities and technical expertise.
+- Implementation, adoption, migration and operational costs.
+- Architectural complexity and associated engineering obligations.
+- Reversibility and consequences of architectural decisions.
+- Compatibility with existing and anticipated consumers.
+- Opportunities for reuse, simplification or elimination of unnecessary capabilities.
+- Material uncertainties and opportunities for experimentation.
+- Effects on established requirements, decisions, implementations and verification.
+- Participant and consumer capacity to acquire, comprehend and apply consequential engineering knowledge.
+- Opportunities for incremental architectural design, implementation, verification, delivery and adoption.
+- Dependencies between engineering increments, knowledge acquisition and participant comprehension.
+- Architectural coherence and operational suitability of intermediate states.
+- Opportunities to incorporate knowledge acquired through implementation, delivery and consumption into subsequent architectural decisions.
+
+#### Expected Outcomes
+
+- Technical approaches that adequately address applicable engineering objectives and constraints.
+- Improved comprehension of architectural decisions and their consequences.
+- Justified confidence in the suitability of proposed or established architectural direction.
+- Identification of consequential architectural risks, assumptions, limitations and uncertainties.
+- Sufficient understanding of material alternatives and their tradeoffs.
+- Architectural direction conducive to sustainable engineering and appropriate to its operating circumstances.
+- Opportunities for incremental engineering progression that accommodate participant and consumer comprehension.
+- Architectural increments that provide meaningful engineering value, acquire useful knowledge or reduce consequential uncertainty.
+- Preservation of architectural coherence where implementation or adoption is paused, redirected or discontinued.
+
+Architectural design may legitimately establish that an existing architecture remains sufficient.
+
+The objective is not to establish an ideal architecture independently of its operating circumstances, nor to maximize the application of architectural patterns or technologies.
+
+Distinguish architectural recommendations from authorized architectural decisions. The identification of a preferable alternative does not independently authorize its implementation.
+
+Recognize that a proposed architecture may require further experimentation, verification or operational experience before its anticipated benefits can be established.
+
+Consider incremental design, implementation, verification, delivery and adoption where they facilitate knowledge acquisition, participant comprehension, consumer utilization and justified engineering progression.
+
+Recognize that architectural, implementation, verification, delivery and adoption increments need not share equivalent boundaries or cadence.
+
+The decomposition of engineering activities does not independently establish a requirement to deliver each increment separately. Multiple increments may be consolidated into a single delivery where justified by consumer needs, dependencies, architectural coherence or operating circumstances.
+
+Distinguish technical readiness from participant and consumer readiness. The successful implementation or delivery of a capability does not independently establish sufficient comprehension of that capability.
+
+Evaluate whether the rate and extent of engineering change remain appropriate to the capacity of affected participants and consumers to acquire, comprehend and apply consequential knowledge.
+
+Incremental approaches should provide meaningful engineering or knowledge value without introducing unnecessary fragmentation, transitional complexity or coordination obligations.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Architectural objectives and their relationship to engineering intent.
+- Existing and proposed architectural representations.
+- Applicable requirements, constraints and assumptions.
+- Component responsibilities, boundaries, contracts and dependencies.
+- Considered alternatives and their disposition.
+- Supporting and contradictory evidence.
+- Architectural decisions and their rationale.
+- Anticipated benefits, tradeoffs, costs and consequences.
+- Identified risks, uncertainties and limitations.
+- Dependencies on further investigation or experimentation.
+- Migration, compatibility and operational considerations.
+- Applicable authorization and decision context.
+- Conditions warranting architectural reassessment.
+- Considered incremental approaches, their dependencies and supporting rationale.
+- Knowledge acquisition and comprehension expectations associated with consequential increments.
+- Conditions and observations that may warrant reconsideration of subsequent increments.
+
+Distinguish anticipated architectural properties and benefits from independently demonstrated outcomes.
+
+#### Potential Deliverables
+
+- Architecture descriptions.
+- System and component diagrams.
+- Data and interaction models.
+- Interface and contract specifications.
+- Architecture decision records.
+- Technology and architectural comparison records.
+- Dependency models.
+- Architectural impact assessments.
+- Migration and compatibility assessments.
+- Prototypes and supporting experimental records.
+- Knowledge contributions to existing engineering artifacts.
 
 ### Experimentation
