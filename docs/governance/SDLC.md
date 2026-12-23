@@ -828,6 +828,110 @@ Where relevant, preserve:
 
 ### Operational Assessment
 
+#### Purpose
+
+Develop an evidence-based understanding of the actual behavior, reliability, suitability, utilization and consequences of delivered engineering capabilities, artifacts and knowledge within their operating environments.
+
+Operational assessment seeks to establish whether intended outcomes are being realized and identify circumstances that warrant further investigation, reconsideration or engineering activity.
+
+#### Considerations
+
+- Originating objectives, requirements and anticipated outcomes.
+- Intended and actual consumers.
+- Applicable operating environments, configurations and conditions.
+- Availability, reliability, performance, security and recoverability.
+- Accessibility, usability and consumer experience.
+- Accessibility, usability and participant experience.
+- Effectiveness of engineering environments, tooling, integrations and supporting workflows.
+- Participant effort associated with knowledge acquisition, comprehension, coordination and engineering activities.
+- Opportunities to reduce unnecessary cognitive, procedural and operational burdens.
+- Adoption, utilization and patterns of consumption.
+- Participant and consumer comprehension of delivered capabilities and associated knowledge.
+- Operational dependencies and downstream consequences.
+- Resource consumption, operational costs and maintenance obligations.
+- Observed deficiencies, incidents, workarounds and unintended behavior.
+- Consumer feedback, support requests and reported experiences.
+- Differences between anticipated and observed operating conditions.
+- Changes in consumer needs, technology and external dependencies.
+- Reliability, representativeness and limitations of operational evidence.
+- Applicable privacy, confidentiality and information-sharing constraints.
+- Duration and frequency of observations necessary to establish meaningful conclusions.
+- Opportunities to identify emerging risks, improvements and previously unrecognized capabilities.
+
+#### Expected Outcomes
+
+- Improved understanding of actual operational behavior and suitability.
+- Justified confidence in the continued reliability and applicability of delivered capabilities.
+- Improved understanding of consumer adoption, utilization and realized value.
+- Identification of consequential differences between anticipated and observed outcomes.
+- Recognition of operational deficiencies, emerging risks and unintended consequences.
+- Improved understanding of ongoing operational, maintenance and support obligations.
+- Identification of circumstances warranting reassessment, experimentation, evolution or retirement.
+- Improved understanding of participant experience and its influence on engineering effectiveness, efficiency and sustainability.
+- Identification of opportunities to improve engineering environments, tooling, workflows and knowledge accessibility.
+
+Evaluate the experiences of human and agent participants within their respective engineering environments. Consider how tooling, interfaces, integrations, knowledge accessibility and established workflows facilitate or impede their responsibilities.
+
+Recognize that participants may independently identify opportunities to improve their own engineering environments or those of other participants.
+
+Evaluate proposed improvements according to their anticipated value, implementation and maintenance costs, affected participants and applicable authority.
+
+Distinguish availability, adoption, consumption, comprehension and realized value. Evidence establishing one does not independently establish the others.
+
+Recognize that consumer behavior may differ from anticipated usage. Investigate consequential differences without assuming that unexpected behavior represents misuse, implementation deficiencies or misunderstood requirements.
+
+Consider whether delivered capabilities impose unintended obligations, complexity or learning requirements upon participants and consumers.
+
+Evaluate whether engineering knowledge, documentation and associated artifacts remain discoverable, accurate, comprehensible and useful within their intended operating circumstances.
+
+Recognize that operational observations may reveal previously unidentified requirements, opportunities, dependencies or limitations.
+
+Distinguish directly observed behavior from reported experiences, inferred causes and anticipated consequences.
+
+The absence of reported deficiencies or observed usage does not independently establish operational correctness, consumer satisfaction or the absence of consumers.
+
+Evaluate the suitability of observation periods, instrumentation, sampling and available evidence before establishing consequential conclusions.
+
+Operational assessment may legitimately establish that existing capabilities remain sufficient or that further engineering investment is unwarranted.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Operational assessment objectives and applicable evaluation criteria.
+- Observed capabilities, revisions, configurations and operating conditions.
+- Intended and observed consumer populations.
+- Operational observations, measurements and supporting evidence.
+- Adoption, utilization and consumption observations.
+- Consumer feedback and reported experiences.
+- Differences between anticipated and realized outcomes.
+- Operational deficiencies, incidents and unintended consequences.
+- Observed workarounds and compensating activities.
+- Resource consumption and operational obligations.
+- Identified knowledge and comprehension limitations.
+- Limitations affecting the reliability and applicability of operational evidence.
+- Emerging risks, opportunities and unresolved questions.
+- Conditions warranting reassessment or subsequent engineering activities.
+- Participant feedback, observed difficulties and supporting evidence.
+- Identified opportunities for engineering environment, tooling and workflow improvements.
+
+#### Potential Deliverables
+
+- Operational assessment reports.
+- Monitoring dashboards and telemetry records.
+- Reliability and performance assessments.
+- Consumer adoption and utilization reports.
+- Consumer feedback assessments.
+- Incident and recovery records.
+- Operational cost assessments.
+- Accessibility and usability assessments.
+- Knowledge and documentation effectiveness assessments.
+- Operational improvement recommendations.
+- Knowledge contributions to existing engineering artifacts.
+- Participant experience assessments.
+- Engineering productivity and workflow assessments.
+- Tooling and integration proposals.
+
 ### Reassessment
 
 ### Retrospection
