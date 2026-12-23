@@ -1026,6 +1026,114 @@ Where relevant, preserve:
 
 ### Retrospection
 
+#### Purpose
+
+Evaluate engineering activities, decisions, practices, participation and outcomes to acquire knowledge and identify opportunities for justified improvement.
+
+Retrospection seeks to improve engineering effectiveness, efficiency, comprehension, collaboration and sustainability through the examination of accumulated experience and evidence.
+
+Retrospection may occur throughout the engineering lifecycle as meaningful observations, experiences and outcomes become available.
+
+#### Considerations
+
+- Originating objectives, expectations and anticipated outcomes.
+- Actual engineering activities, decisions and observed outcomes.
+- Knowledge and circumstances available when consequential decisions were made.
+- Differences between anticipated and realized value.
+- Participant and consumer experiences.
+- Effectiveness of communication, collaboration and knowledge transfer.
+- Participant comprehension, development and acquired capabilities.
+- Quality, accessibility and usefulness of engineering artifacts and evidence.
+- Effectiveness of verification and independent evaluation.
+- Effectiveness of governance arrangements and authority boundaries.
+- Engineering effort, resource consumption and coordination costs.
+- Delivery frequency, consumption, adoption and realized value.
+- Avoidable rework, technical debt, comprehension debt and intent debt.
+- Successful, unsuccessful and inconclusive activities.
+- Recurring observations, systemic limitations and exceptional circumstances.
+- Previously introduced improvements and their demonstrated effectiveness.
+- Opportunities for experimentation, simplification and elimination of unnecessary activities.
+- Limitations affecting the interpretation and attribution of observed outcomes.
+- Opportunities to experiment with alternative engineering practices, lifecycle configurations, participant responsibilities and collaboration arrangements.
+- Consequences of introducing, modifying or discontinuing established engineering practices.
+
+#### Expected Outcomes
+
+- Improved understanding of engineering effectiveness and its contributing circumstances.
+- Recognition of successful practices, decisions and participant contributions.
+- Identification of deficiencies, recurring difficulties and opportunities for improvement.
+- Improved understanding of the relationship between engineering investment and realized value.
+- Increased individual and collective engineering knowledge.
+- Improved understanding of participant and consumer comprehension.
+- Recognition of practices that warrant preservation, modification, additional investigation or discontinuation.
+- Justified recommendations for subsequent engineering activities and experiments.
+
+Encourage authorized experimentation with engineering practices, lifecycle configurations and supporting mechanisms to evaluate alternative approaches to achieving established objectives.
+
+Evaluate whether introduced changes demonstrate improvement, introduce additional impediments, produce no meaningful difference or remain inconclusive.
+
+Consider the consequences of change across affected participants, consumers and engineering objectives. Improvements within one area may introduce additional costs or limitations within another.
+
+Preserve the ability to retain, revise or restore previous practices where supported by available evidence and applicable authority.
+
+Retrospection may legitimately establish that existing practices remain appropriate and that additional changes are unwarranted.
+
+Evaluate consequential decisions in consideration of the knowledge, evidence, authority and circumstances available when they were established. Distinguish deficiencies in historical decision-making from limitations revealed through subsequent experience.
+
+Recognize that successful outcomes may result from deficient practices and that unsuccessful outcomes may occur despite appropriate engineering judgment.
+
+Distinguish observations available at delivery from knowledge acquired through subsequent consumption, operation and maintenance.
+
+Consider the relationship between engineering production and the ability of participants and consumers to comprehend, evaluate, adopt and maintain its outputs.
+
+The volume of implementations, artifacts, findings, verification activities or completed work does not independently establish engineering effectiveness or productivity.
+
+Recognize that individual observations may warrant immediate investigation while others may require accumulated experience before meaningful patterns can be established.
+
+Consider collective contributions and interacting circumstances when evaluating outcomes. Avoid attributing success or failure to individual participants, technologies or practices without sufficient supporting evidence.
+
+Preserve constructive disagreement, contradictory observations and independently established conclusions.
+
+Allow sufficient opportunity to evaluate the consequences of previously introduced improvements before undertaking further modification, unless consequential evidence warrants earlier intervention.
+
+Retrospection should facilitate learning, knowledge preservation and accountable improvement without discouraging experimentation, disclosure of unsuccessful outcomes or independent judgment.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Retrospective objectives, scope and applicable circumstances.
+- Anticipated and observed outcomes.
+- Supporting and contradictory observations and evidence.
+- Significant differences between expectations and realized outcomes.
+- Successful practices and opportunities for their preservation or reuse.
+- Identified deficiencies, recurring difficulties and contributing circumstances.
+- Participant and consumer feedback.
+- Acquired knowledge and changes in participant understanding.
+- Observed engineering costs, benefits and consequences.
+- Limitations affecting interpretation and attribution.
+- Effectiveness of previously introduced improvements.
+- Considered improvement opportunities and their disposition.
+- Recommendations for experimentation, reassessment or modification.
+- Authorized improvement decisions and associated responsibilities.
+- Conditions and criteria for evaluating subsequent improvements.
+- Comparative observations concerning established and experimental engineering practices.
+- Identified benefits, impediments, unintended consequences and limitations associated with experimental changes.
+
+#### Potential Deliverables
+
+- Retrospective assessments.
+- Lessons learned records.
+- Engineering effectiveness assessments.
+- Participant and consumer experience assessments.
+- Incident and post-implementation reviews.
+- Decision effectiveness assessments.
+- Governance and lifecycle evaluations.
+- Comparative engineering assessments.
+- Improvement proposals.
+- Experimental proposals.
+- Knowledge contributions to existing engineering artifacts.
+
 ### Evolution
 
 ### Retirement
