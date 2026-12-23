@@ -614,6 +614,108 @@ Where relevant, preserve:
 
 ### Independent Evaluation
 
+#### Purpose
+
+Establish justified confidence in engineering knowledge, claims, decisions, artifacts, activities and outcomes through independent investigation, examination and evaluation.
+
+Independent evaluation seeks to establish what the available evidence justifies, identify consequential limitations in understanding and challenge unsupported assumptions or conclusions.
+
+Independent evaluation may occur throughout engineering activities and is not dependent upon the completion of implementation or verification.
+
+#### Considerations
+
+- Originating intent, applicable objectives, requirements and constraints.
+- Claims, decisions, artifacts and outcomes under evaluation.
+- Availability, provenance, integrity and sufficiency of relevant knowledge and evidence.
+- Supporting, contradictory and previously unavailable evidence.
+- Suitability of evaluation methods and criteria.
+- Material assumptions and alternative interpretations.
+- Considered, rejected and deferred engineering alternatives.
+- Limitations in historical knowledge and participant comprehension.
+- Independence of participants, investigative methods and evidence sources.
+- Previous participant contributions and potential conflicts of interest.
+- Shared assumptions, correlated reasoning and common methodological limitations.
+- Applicability of previous evaluations to current circumstances.
+- Significance and potential consequences of identified findings.
+- Confidence in the evidence supporting individual findings.
+- Opportunities for additional investigation, verification or independent corroboration.
+- Evaluation costs relative to uncertainty, consequences and anticipated engineering value.
+- Opportunities for multiple participants to independently evaluate the same or complementary engineering claims.
+- Benefits and limitations of differing participant capabilities, models, investigative methods and knowledge sources.
+- Potential influence of shared context, instructions, prior conclusions and correlated reasoning.
+- Anticipated value and cost of additional independent evaluations.
+
+#### Expected Outcomes
+
+- Independently justified conclusions concerning the subjects under evaluation.
+- Improved comprehension of engineering knowledge, decisions and outcomes.
+- Identification of consequential deficiencies, risks, uncertainties and knowledge gaps.
+- Recognition of appropriate engineering decisions and supporting evidence.
+- Improved understanding of the suitability and sufficiency of verification.
+- Explicit recognition of evaluation scope, independence and limitations.
+- Sufficient knowledge to support informed engineering decisions, where appropriate.
+
+Independent evaluation may be undertaken by multiple participants operating within the same or different roles. Participants may evaluate identical, overlapping or complementary subjects according to the objectives and circumstances of the evaluation.
+
+Preserve independently established findings and conclusions before reconciliation where exposure to other participants' conclusions may materially influence investigative independence.
+
+Evaluate agreement, disagreement and differences in investigative coverage according to their supporting evidence. The number of participants reaching a conclusion does not independently establish its correctness.
+
+Recognize that differences in participant conclusions may identify deficiencies, alternative interpretations, complementary knowledge or limitations in the available evidence.
+
+Independent evaluation does not require disagreement, unfavorable findings or definitive conclusions. Favorable, unfavorable, conditional and undetermined conclusions are legitimate outcomes when supported by the available evidence.
+
+Distinguish intellectual independence from investigative and evaluative independence. Previous collaboration does not inherently compromise independent evaluation, but its consequences should be considered in relation to the claims under examination.
+
+Recognize that separate participants, models, sessions or tools do not independently establish independence.
+
+Evaluate the significance of findings separately from confidence in their supporting evidence. Consequential uncertainty may warrant attention even where a deficiency cannot be conclusively demonstrated.
+
+Do not infer that an alternative was overlooked, a requirement was disregarded or an engineering decision was unjustified solely because supporting historical knowledge is unavailable.
+
+Independent evaluation may incorporate existing verification evidence, additional verification or alternative investigative methods where appropriate. Avoid unnecessarily duplicating activities that have already established sufficient and applicable evidence.
+
+Distinguish the reconciliation of findings from the requirement to establish agreement among participants. Preserve consequential differences in interpretation and unresolved conclusions.
+
+Distinguish evaluation conclusions and verdicts from authorized decisions concerning acceptance, integration, delivery or risk disposition.
+
+Authorization to proceed despite an unresolved finding does not independently establish that the finding has been resolved or invalidated.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Evaluation objectives, scope and applicable criteria.
+- Claims, decisions, artifacts and revisions under evaluation.
+- Knowledge and evidence examined, including its provenance and applicability.
+- Investigative and evaluation methods.
+- Additional verification activities and resulting evidence.
+- Material assumptions, alternative interpretations and considered alternatives.
+- Findings, their classifications and supporting evidence.
+- Significance and evidentiary confidence associated with material findings.
+- Supporting and contradictory observations.
+- Limitations in historical knowledge, investigation and independence.
+- Evaluation conclusions and verdicts, including their rationale and applicability.
+- Unresolved findings and consequential differences in participant understanding.
+- Recommendations and opportunities for further investigation.
+- Associated authorized dispositions, where available.
+- Conditions warranting reconsideration or additional evaluation.
+
+#### Potential Deliverables
+
+- Independent evaluation reports.
+- Requirements and intent assessments.
+- Architectural reviews.
+- Implementation and code reviews.
+- Verification integrity assessments.
+- Evidence and traceability assessments.
+- Comparative evaluations.
+- Findings and verdict records.
+- Independently produced verification artifacts.
+- Experiment and research evaluations.
+- Governance and lifecycle assessments.
+- Knowledge contributions to existing engineering artifacts.
+
 ### Delivery
 
 ### Operational Assessment

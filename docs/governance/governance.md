@@ -155,6 +155,8 @@ Distinguish responsibility for:
 
 Responsibilities may be distributed among multiple participants or established collectively through applicable governance arrangements.
 
+Participant roles do not establish participant cardinality. Multiple human or agent participants may fulfill the same or complementary role responsibilities concurrently or independently, subject to applicable authority, coordination and independence expectations.
+
 Participants remain accountable within their assigned responsibilities regardless of whether an activity was performed directly, collaboratively or through delegated execution.
 
 The assignment of responsibilities to agent participants does not independently transfer legal, professional, contractual or organizational accountability.
