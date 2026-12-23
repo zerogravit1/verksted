@@ -1136,4 +1136,97 @@ Where relevant, preserve:
 
 ### Evolution
 
+#### Purpose
+
+Maintain and improve the continued suitability, effectiveness and sustainability of engineering capabilities, artifacts, knowledge and practices as objectives, requirements, technology and circumstances evolve.
+
+Evolution encompasses justified maintenance, modification, extension, modernization, migration, simplification and replacement of existing engineering capabilities.
+
+Evolution may also apply to Verksted's principles, participant responsibilities, governance arrangements, lifecycle configurations and supporting capabilities.
+
+#### Considerations
+
+- Originating objectives and continued applicability of existing requirements.
+- Existing capabilities, implementations and architectural decisions.
+- Acquired knowledge, operational observations and retrospective findings.
+- Changes in participant and consumer needs.
+- Emerging technologies, capabilities and previously considered alternatives.
+- Continued suitability of existing technologies and dependencies.
+- Technical debt, comprehension debt and intent debt.
+- Reliability, security, performance, accessibility and maintainability.
+- Compatibility with existing contracts, integrations and consumers.
+- Dependencies and consequences extending beyond the immediate scope of change.
+- Migration, coexistence, reversibility and recovery requirements.
+- Opportunities for incremental modification and adoption.
+- Participant and consumer capacity to comprehend and accommodate change.
+- Preservation of consequential engineering knowledge and historical context.
+- Anticipated benefits, costs and risks of retaining or changing existing capabilities.
+- Cumulative consequences of successive engineering changes.
+- Remaining operational lifetime and anticipated future value.
+- Opportunities for simplification, consolidation or retirement.
+
+#### Expected Outcomes
+
+- Engineering capabilities that remain appropriate to applicable objectives and operating circumstances.
+- Justified improvements in engineering effectiveness, suitability or sustainability.
+- Improved understanding of the consequences of retaining or modifying existing capabilities.
+- Preservation of applicable behavior, knowledge and engineering obligations.
+- Identification and management of consequential compatibility and migration concerns.
+- Continued comprehensibility and maintainability of evolving engineering capabilities.
+- Sufficient evidence to evaluate the effectiveness of introduced changes.
+
+Distinguish maintenance, corrective modification, refactoring, modernization, migration, extension and architectural redesign according to their intended objectives and consequences.
+
+Recognize that the availability of newer technologies, alternative implementations or additional engineering capacity does not independently justify modification or replacement.
+
+Evaluate the continued suitability of existing capabilities alongside proposed alternatives. Consider the costs, risks and consequences associated with both change and retention.
+
+Preserve applicable engineering knowledge while recognizing when historical assumptions, constraints and implementation decisions no longer apply.
+
+Where practical, consider incremental approaches that permit evaluation, knowledge acquisition and reconsideration throughout the evolution of a capability.
+
+Recognize that evolutionary changes may require the temporary coexistence of multiple implementations, interfaces, configurations or operating models. Consider the additional responsibilities and conditions necessary to conclude transitional arrangements.
+
+Evaluate the cumulative consequences of repeated modifications. Individually justified changes may collectively introduce architectural complexity, operational burdens or limitations in participant comprehension.
+
+Consider whether modification remains economically and technically justified in relation to replacement, continued operation or retirement.
+
+Distinguish anticipated improvements from demonstrated improvements. Preserve opportunities to evaluate actual consequences following implementation, delivery and consumption.
+
+Evolution may legitimately result in the preservation or restoration of an existing capability where available evidence supports its continued suitability.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Originating objectives and justification for change.
+- Existing capabilities and applicable historical context.
+- Established and revised requirements, constraints and assumptions.
+- Considered evolutionary approaches and their disposition.
+- Comparative evaluation of change and retention.
+- Affected implementations, dependencies, interfaces and consumers.
+- Anticipated benefits, costs, risks and consequences.
+- Compatibility, migration, coexistence and recovery considerations.
+- Consequential changes to established engineering decisions.
+- Preserved, revised and superseded engineering knowledge.
+- Applicable authorization and decision context.
+- Supporting verification and independent evaluation evidence.
+- Transitional responsibilities and outstanding obligations.
+- Observed consequences and limitations of introduced changes.
+- Conditions warranting further evolution, reconsideration or retirement.
+
+#### Potential Deliverables
+
+- Maintenance and enhancement specifications.
+- Modernization and migration assessments.
+- Refactoring and architectural revision records.
+- Technology and dependency evaluations.
+- Compatibility and change impact assessments.
+- Migration and transition plans.
+- Revised implementations and associated artifacts.
+- Updated architectural and engineering documentation.
+- Revised verification artifacts and supporting evidence.
+- Evolutionary roadmaps.
+- Knowledge contributions to existing engineering artifacts.
+
 ### Retirement
