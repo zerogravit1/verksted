@@ -934,6 +934,96 @@ Where relevant, preserve:
 
 ### Reassessment
 
+#### Purpose
+
+Evaluate the continued applicability of established engineering knowledge, requirements, assumptions, decisions, evidence, practices and outcomes as understanding and circumstances evolve.
+
+Reassessment seeks to identify consequential changes, preserve applicable knowledge and establish whether existing engineering direction remains justified.
+
+Reassessment may occur throughout the engineering lifecycle, independently of locally initiated engineering changes.
+
+#### Considerations
+
+- Originating objectives, requirements and intended outcomes.
+- Previously established decisions, alternatives and supporting rationale.
+- Changes in underlying assumptions, constraints and operating circumstances.
+- Newly acquired, contradictory or previously unavailable evidence.
+- Continued applicability of historical knowledge and verification evidence.
+- Changes affecting direct and transitive dependencies.
+- Changes in technology, engineering capabilities and available alternatives.
+- Changes in participant responsibilities, authority and capabilities.
+- Changes in consumer needs, behavior and operating environments.
+- Previously accepted risks, unresolved findings and deferred obligations.
+- Previously rejected, deferred or discontinued alternatives.
+- Consequential changes originating outside the governed engineering environment.
+- Availability and completeness of historical knowledge.
+- Relationships among potentially affected implementations, artifacts, decisions and consumers.
+- Consequences of retaining, modifying or discontinuing established direction.
+- Anticipated value and cost of additional investigation.
+
+#### Expected Outcomes
+
+- Improved understanding of the continued applicability of existing engineering knowledge and decisions.
+- Identification of assumptions, requirements, evidence and conclusions requiring reconsideration.
+- Recognition of previously established knowledge that remains applicable.
+- Identification of consequential changes and their potential effects.
+- Improved understanding of the continued suitability of previously accepted risks and compromises.
+- Recognition of previously discarded alternatives that may warrant renewed consideration.
+- Justified recommendations concerning the continuation, modification, suspension or discontinuation of established engineering direction.
+
+Reassessment may legitimately affirm existing decisions without requiring additional implementation, investigation or modification.
+
+Distinguish the historical justification of an engineering decision from its continued suitability under current circumstances.
+
+A decision may have been appropriate when established and subsequently become unsuitable. Conversely, an existing decision may remain appropriate despite changes in technology, participant preferences or available alternatives.
+
+Recognize that previously rejected alternatives may become viable as their underlying constraints, assumptions, costs or anticipated benefits change.
+
+Evaluate the consequences of change across related requirements, decisions, implementations, dependencies, verification evidence, operational expectations and consumers.
+
+Distinguish demonstrated effects from potential effects requiring further investigation. The existence of a relationship or dependency does not independently establish that modification is necessary.
+
+Preserve previously established findings, conclusions and rationale within their historical context when subsequent knowledge warrants revision or supersession.
+
+Consider the continued applicability of unresolved findings and accepted risks when their likelihood, consequences or underlying assumptions materially change.
+
+The replacement of an originating participant does not eliminate the responsibility to reassess consequential engineering decisions.
+
+Scale reassessment according to the significance of acquired knowledge, uncertainty, anticipated value and consequences of retaining existing direction.
+
+The discovery of a more suitable alternative does not independently authorize its adoption.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Originating circumstances and justification for reassessment.
+- Previously established knowledge, decisions and applicable revisions.
+- Newly acquired knowledge and supporting or contradictory evidence.
+- Changes in assumptions, requirements, constraints and circumstances.
+- Identified and potentially affected engineering relationships.
+- Knowledge, decisions and evidence that remain applicable.
+- Superseded, invalidated or potentially inapplicable conclusions.
+- Reconsidered alternatives and their disposition.
+- Reassessed risks, limitations and outstanding obligations.
+- Consequences of retaining or modifying existing direction.
+- Limitations affecting reassessment completeness.
+- Recommendations, authorized decisions and associated responsibilities.
+- Conditions warranting subsequent reassessment.
+
+#### Potential Deliverables
+
+- Change impact assessments.
+- Decision reassessment records.
+- Dependency impact assessments.
+- Requirements revision records.
+- Architectural reassessment reports.
+- Evidence applicability assessments.
+- Revised risk assessments.
+- Comparative technology assessments.
+- Updated decision records.
+- Knowledge contributions to existing engineering artifacts.
+
 ### Retrospection
 
 ### Evolution
