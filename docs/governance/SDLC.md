@@ -1258,7 +1258,11 @@ Establish the deliberate discontinuation, withdrawal or removal of engineering c
 
 Retirement seeks to preserve consequential engineering knowledge, operational continuity, consumer interests and applicable obligations throughout and following discontinuation.
 
-Retirement may apply to individual components, behaviors, interfaces, technologies, products, services, engineering practices and supporting infrastructure.
+Retirement may apply to individual components, behaviors, interfaces, technologies, products, services, engineering practices, knowledge, evidence, documentation, artifacts and supporting resources.
+
+Recognize that these may have independent lifecycles and may be retired without requiring retirement of the engineering capabilities with which they are associated.
+
+Retirement may occur throughout the lifecycle of an engineering initiative, including during active development, operation and evolution.
 
 #### Considerations
 
@@ -1279,8 +1283,15 @@ Retirement may apply to individual components, behaviors, interfaces, technologi
 - Reversibility, restoration and recovery considerations.
 - Responsibilities and obligations extending beyond retirement.
 - Costs and risks associated with continued operation and discontinuation.
+- Continued applicability and value of associated knowledge, documentation and evidence.
+- Relationships between retired, refactored, replaced and superseded implementations and artifacts.
+- Consequences of retaining obsolete, contradictory or misleading knowledge.
+- Continued discoverability and interpretation of historical information.
+- Ownership, utilization and disposition of associated resources.
+- Consequences of retirement on automated knowledge retrieval and participant comprehension.
 
-Retirement and Transition Planning
+#### Retirement and Transition Planning
+
 Recognize when proposed engineering changes introduce retirement obligations and proactively facilitate their consideration with affected participants.
 
 Establish an appropriate retirement strategy proportionate to the scope, dependencies, uncertainty and consequences of discontinuation.
@@ -1328,6 +1339,20 @@ Where underlying artifacts or evidence are removed, archived or otherwise render
 Determine retention, archival and disposal requirements according to applicable governance arrangements, engineering significance and continuing obligations.
 
 The preservation of engineering knowledge does not inherently require indefinite retention of every implementation, artifact or underlying resource.
+
+Distinguish retirement from refactoring, replacement, consolidation, migration and supersession according to their intended objectives and consequences.
+
+Refactoring may eliminate or restructure individual implementation elements while preserving established external behavior and responsibilities.
+
+Replacement may introduce a successor capability while requiring continued operation of an existing implementation during transition.
+
+Consolidation may eliminate individual artifacts or resources while preserving their consequential knowledge, behavior and responsibilities within another representation.
+
+Evaluate the disposition of affected implementations, knowledge, evidence, artifacts and resources independently where their continued applicability differs.
+
+The removal of an implementation element does not independently establish the retirement of its originating requirement, associated knowledge, verification obligations or consumer expectations.
+
+
 
 #### Expected Outputs
 
@@ -1424,18 +1449,60 @@ Distinguish the retirement of an implementation from the retirement of the requi
 Evaluate the consequences of both continued operation and discontinuation. Retirement may legitimately be deferred, modified or reconsidered as additional knowledge becomes available.
 
 Preserve the distinction between capabilities intentionally discontinued, capabilities replaced and capabilities whose continued applicability remains undetermined.
-Knowledge and Evidence Preservation
-Retirement of an engineering capability does not inherently eliminate the value of its associated knowledge, decisions, evidence or historical context.
+
+##### Knowledge and Evidence Disposition
+
+Recognize that engineering knowledge and evidence may have independent lifecycles extending beyond those of their originating activities, implementations, artifacts and participants.
+
+Evaluate the continued applicability, reliability, accessibility and anticipated value of retained knowledge and evidence.
+
+Distinguish knowledge that remains applicable from knowledge that has been superseded, invalidated, archived or retained for historical purposes.
+
+Recognize that historical knowledge and evidence may remain valid within their originating circumstances despite no longer supporting current engineering conclusions.
 
 Preserve consequential knowledge necessary to understand why a capability existed, how it evolved, why it was retired and the circumstances under which its reconsideration may be warranted.
 
-Consider the continued discoverability, accessibility and interpretability of retained knowledge following the retirement of associated technologies, repositories, platforms and participants.
+Where appropriate, remove superseded or inapplicable knowledge from active consideration while maintaining its discoverability for historical investigation, independent evaluation and reconsideration.
 
-Where underlying artifacts or evidence are removed, archived or otherwise rendered inaccessible, preserve appropriate disposition records and identify resulting limitations in historical comprehension and independent verification.
+Preserve the circumstances, rationale, applicable authority and effective context associated with consequential knowledge disposition decisions.
+
+Where underlying evidence becomes inaccessible or is disposed of, identify resulting limitations in historical comprehension, reproducibility and independent verification.
 
 Determine retention, archival and disposal requirements according to applicable governance arrangements, engineering significance and continuing obligations.
 
 The preservation of engineering knowledge does not inherently require indefinite retention of every implementation, artifact or underlying resource.
+
+##### Documentation and Artifact Disposition
+
+Evaluate the continued relevance, accuracy, accessibility and maintenance obligations of engineering documentation and associated artifacts.
+
+Identify obsolete, redundant, contradictory, incomplete or superseded artifacts and determine whether revision, consolidation, archival or disposal is appropriate.
+
+Recognize that documentation may require retirement independently of the implementation or capability it describes.
+
+Preserve meaningful relationships between retired artifacts, their replacements and the engineering knowledge they represent.
+
+Ensure that retained historical artifacts remain distinguishable from currently applicable guidance, requirements and authorized direction.
+
+Consider the consequences of artifact retirement on automated retrieval, participant comprehension, traceability and independent verification.
+
+Where documentation is consolidated, migrated or otherwise restructured, preserve consequential provenance, participant contributions, independent conclusions and revision history.
+
+##### Resource Disposition
+
+Identify resources associated with discontinued, completed, abandoned, replaced or superseded engineering activities.
+
+Evaluate continued utilization, dependencies, ownership, operational costs and applicable obligations before releasing, repurposing, disabling or disposing of resources.
+
+Recognize that resources may support activities, participants or consumers beyond those for which they were originally established.
+
+Establish responsibility for the disposition of temporary and experimental resources, including resources provisioned through autonomous engineering activities.
+
+Consider the disposition of associated infrastructure, execution environments, storage, credentials, permissions, integrations, licenses and recurring activities.
+
+Distinguish temporary suspension, reassignment, decommissioning and permanent disposal according to their consequences and reversibility.
+
+Verify consequential resource disposition activities and identify remaining dependencies, obligations and unintended consequences.
 
 #### Expected Outputs
 
@@ -1454,6 +1521,11 @@ Where relevant, preserve:
 - Unresolved risks, limitations and outstanding obligations.
 - Responsibilities extending beyond retirement.
 - Conditions warranting restoration or reconsideration.
+- Disposition of associated knowledge, documentation and verification evidence.
+- Relationships between retired, superseded and replacement artifacts.
+- Historical applicability and retention context of preserved knowledge.
+- Limitations resulting from archival, disposal or loss of accessibility.
+- Disposition of associated resources, permissions and recurring activities.
 
 #### Potential Deliverables
 
@@ -1468,3 +1540,8 @@ Where relevant, preserve:
 - Retirement decision records.
 - Outstanding obligation registers.
 - Knowledge contributions to existing engineering artifacts.
+- Knowledge and evidence disposition records.
+- Documentation archival and supersession records.
+- Resource inventories and disposition records.
+- Access and permission revocation records.
+- Historical knowledge indexes.
