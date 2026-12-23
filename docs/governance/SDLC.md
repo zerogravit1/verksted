@@ -491,6 +491,27 @@ Do not introduce modification, refactoring, abstraction or dependencies solely b
 
 The successful execution of an implementation does not independently establish requirements satisfaction, achievement of originating intent or readiness for delivery.
 
+##### Implementation Commentary and Knowledge Preservation
+
+Establish a baseline expectation for preserving consequential engineering knowledge within or alongside implementations where proximity facilitates participant comprehension, maintenance, verification and independent evaluation.
+
+Consider the inclusion of contextual commentary at:
+
+- Component, class, function and interface boundaries where responsibilities or intent warrant explanation.
+- Consequential or non-obvious implementation decisions.
+- Complex business logic and exceptional operating conditions.
+- Assumptions, constraints and dependencies that materially influence implementation behavior.
+- Defect resolutions where understanding the originating condition may prevent recurrence.
+- Changes in requirements or intent where existing implementation structures are retained.
+- Deliberate departures from established conventions or anticipated implementation approaches.
+- Locations where previously considered alternatives may reasonably warrant future reconsideration.
+
+Preserve references to supporting knowledge and decision records where additional context would improve comprehension.
+
+Evaluate the accuracy and continued applicability of associated commentary when implementations, requirements, decisions or underlying assumptions change.
+
+Exercise engineering judgment in determining the appropriate depth and placement of commentary. Avoid unnecessary duplication, excessive commentary and disproportionate maintenance obligations.
+
 #### Expected Outputs
 
 Where relevant, preserve:
@@ -644,6 +665,7 @@ Independent evaluation may occur throughout engineering activities and is not de
 - Benefits and limitations of differing participant capabilities, models, investigative methods and knowledge sources.
 - Potential influence of shared context, instructions, prior conclusions and correlated reasoning.
 - Anticipated value and cost of additional independent evaluations.
+- Accuracy, sufficiency and continued applicability of implementation commentary and its contribution to participant comprehension.
 
 #### Expected Outcomes
 
@@ -717,6 +739,92 @@ Where relevant, preserve:
 - Knowledge contributions to existing engineering artifacts.
 
 ### Delivery
+
+#### Purpose
+
+Make authorized engineering capabilities, artifacts and knowledge available to their intended consumers under appropriate circumstances.
+
+Delivery seeks to preserve the integrity, accessibility, comprehensibility and intended applicability of engineering outcomes while facilitating their consumption, adoption and continued evaluation.
+
+#### Considerations
+
+- Originating objectives, intended outcomes and affected consumers.
+- Applicable authority, delivery requirements and obligations.
+- Scope and composition of the intended delivery.
+- Available verification evidence and independent evaluation findings.
+- Unresolved deficiencies, accepted risks and known limitations.
+- Consumer expectations, capabilities and readiness.
+- Participant and consumer capacity to acquire, comprehend and apply associated knowledge.
+- Dependencies, compatibility and integration requirements.
+- Installation, configuration, migration and adoption requirements.
+- Operational readiness, reliability and recoverability.
+- Consequences of unsuccessful, incomplete or interrupted delivery.
+- Opportunities for incremental or consolidated delivery.
+- Communication of behavioral changes and associated consequences.
+- Mechanisms for observing delivery outcomes and subsequent consumption.
+- Responsibilities for continued support, maintenance and reassessment.
+- Applicable lifecycle configurations and delivery strategies.
+- Availability and discoverability of engineering knowledge at the point of consumption.
+
+#### Expected Outcomes
+
+- Authorized capabilities, artifacts and knowledge made available to intended consumers.
+- Sufficient understanding of delivered capabilities, changes and limitations.
+- Preservation of relationships between delivered capabilities, originating objectives, implementation revisions and supporting evidence.
+- Identifiable delivery status, affected consumers and outstanding obligations.
+- Sufficient knowledge to facilitate adoption, operation, maintenance and recovery where applicable.
+- Opportunities to acquire evidence concerning subsequent consumption and realized value.
+
+Distinguish implementation completion, integration, deployment, availability, adoption and realized value. These may occur independently or at different points throughout the engineering lifecycle.
+
+Delivery may encompass individual engineering increments, consolidated increments or previously implemented capabilities whose availability was intentionally deferred.
+
+Recognize that deployment does not independently establish availability to intended consumers. Availability may depend on configuration, authorization, activation or other operating circumstances.
+
+Evaluate delivery readiness in consideration of technical conditions, participant and consumer comprehension, applicable obligations and the consequences of delivery.
+
+The existence of unresolved findings does not inherently prohibit delivery where applicable governance permits informed acceptance of their consequences.
+
+Preserve the distinction between anticipated delivery outcomes and independently observed results.
+
+Recognize unsuccessful, incomplete, interrupted, withdrawn and reversed deliveries. Preserve their consequential circumstances, effects and resulting obligations.
+
+Successful delivery does not independently establish consumer adoption, satisfaction, operational suitability or achievement of originating intent.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Delivery objectives, scope and intended consumers.
+- Delivered capabilities, artifacts and associated revisions.
+- Applicable authorization and delivery decisions.
+- Supporting verification evidence and independent evaluation conclusions.
+- Known limitations, unresolved findings and accepted risks.
+- Behavioral changes and anticipated consumer consequences.
+- Applicable dependencies, configurations and compatibility requirements.
+- Installation, migration, activation and adoption considerations.
+- Delivery activities, observations and resulting status.
+- Differences between intended and actual availability.
+- Unsuccessful or incomplete delivery activities and their consequences.
+- Recovery, withdrawal and corrective actions.
+- Associated knowledge and consumer communications.
+- Outstanding operational, maintenance and support obligations.
+- Conditions warranting subsequent evaluation or reassessment.
+
+#### Potential Deliverables
+
+- Software releases and distributable packages.
+- Deployment and distribution artifacts.
+- Release notes and change records.
+- Installation and configuration documentation.
+- Migration and compatibility guidance.
+- Consumer documentation and instructional materials.
+- Operational and recovery procedures.
+- Delivery readiness assessments.
+- Delivery execution records.
+- Consumer communications.
+- Knowledge contributions to existing engineering artifacts.
+- Source-level documentation and implementation commentary.
 
 ### Operational Assessment
 
