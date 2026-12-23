@@ -438,3 +438,102 @@ Distinguish directly observed results from inferred causes, anticipated benefits
 - Reproduction instructions.
 - Experimental evaluation reports.
 - Knowledge contributions to existing engineering artifacts.
+
+### Implementation
+
+#### Purpose
+
+Realize authorized engineering objectives through the creation, modification, integration or removal of engineering capabilities and their associated artifacts.
+
+Implementation seeks to satisfy established requirements and originating intent while preserving correctness, comprehensibility, maintainability and architectural suitability.
+
+Implementation may also contribute to discovery, experimentation and the refinement of requirements and technical direction.
+
+#### Considerations
+
+- Originating intent, authorized objectives and intended outcomes.
+- Applicable requirements, constraints and assumptions.
+- Established architectural direction and engineering decisions.
+- Existing implementations, capabilities and technical conventions.
+- Component boundaries, contracts, dependencies and consumers.
+- Suitability of technologies, libraries and implementation approaches.
+- Correctness, security, reliability, performance and accessibility.
+- Maintainability, extensibility, testability and comprehensibility.
+- Implementation alternatives and associated tradeoffs.
+- Opportunities for reuse, simplification and elimination of unnecessary complexity.
+- Anticipated implementation, verification and maintenance costs.
+- Opportunities for incremental implementation and knowledge acquisition.
+- Participant capacity to comprehend, maintain and evolve the implementation.
+- Consequences for existing capabilities, consumers and engineering obligations.
+- Verification requirements and opportunities to establish supporting evidence.
+- Discoveries that may warrant reconsideration of requirements, architectural decisions or authorized scope.
+
+#### Expected Outcomes
+
+- Engineering capabilities that satisfy applicable requirements and intended outcomes.
+- Implementations consistent with established architectural direction and applicable constraints.
+- Improved or preserved correctness, reliability, maintainability and comprehensibility.
+- Sufficient understanding of consequential implementation decisions and their implications.
+- Identifiable implementation limitations, risks, deviations and unresolved concerns.
+- Engineering increments that remain coherent, comprehensible and independently verifiable where appropriate.
+
+Implementation may legitimately establish that modification is unnecessary, that an existing capability is sufficient or that the intended outcome can be achieved through a simpler approach.
+
+Exercise engineering discretion within established authority. Distinguish implementation choices from modifications to established requirements, architectural decisions or authorized objectives.
+
+Where implementation reveals previously unidentified constraints, requirements, opportunities or deficiencies, evaluate their implications and seek appropriate reconsideration or authorization before undertaking affected activities beyond established scope.
+
+Recognize that implementation progression may differ from architectural, verification, delivery and adoption progression.
+
+Consider the cumulative consequences of implementation changes on participant comprehension, architectural coherence, technical debt and engineering sustainability.
+
+Do not introduce modification, refactoring, abstraction or dependencies solely because an alternative implementation is available or preferred by a participant.
+
+The successful execution of an implementation does not independently establish requirements satisfaction, achievement of originating intent or readiness for delivery.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Implemented capabilities and their relationship to authorized objectives.
+- Consequential implementation decisions and their rationale.
+- Considered implementation alternatives and their disposition.
+- Applicable constraints, assumptions and dependencies.
+- Changes to component behavior, interfaces, contracts and configurations.
+- Supporting implementation and verification evidence.
+- Observed deficiencies, risks, limitations and unresolved concerns.
+- Discoveries affecting established requirements or architectural decisions.
+- Consequential deviations and their authorized disposition.
+- Compatibility, migration and operational implications.
+- Implementation revision and applicable execution context.
+- Knowledge necessary to understand, maintain, verify and evolve the implementation.
+- Remaining obligations and conditions warranting further investigation or reassessment.
+
+#### Potential Deliverables
+
+- Source code.
+- Configuration and infrastructure definitions.
+- Database schemas and migration artifacts.
+- Interface and contract definitions.
+- Verification artifacts.
+- Implementation documentation.
+- Implementation decision records.
+- Dependency and change records.
+- Migration mechanisms.
+- Knowledge contributions to existing engineering artifacts.
+
+### Verification
+
+### Independent Evaluation
+
+### Delivery
+
+### Operational Assessment
+
+### Reassessment
+
+### Retrospection
+
+### Evolution
+
+### Retirement
