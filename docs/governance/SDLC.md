@@ -524,6 +524,94 @@ Where relevant, preserve:
 
 ### Verification
 
+#### Purpose
+
+Establish evidence concerning the behavior, correctness, integrity and suitability of engineering artifacts, capabilities and outcomes in relation to applicable requirements, originating intent, established claims and operating circumstances.
+
+Verification seeks to establish what can be demonstrated, what remains undetermined and the conditions under which its conclusions are applicable.
+
+Verification may occur throughout engineering activities and is not dependent upon the completion of implementation.
+
+#### Considerations
+
+- Originating intent, applicable requirements and intended behavior.
+- Claims, assumptions and expectations under verification.
+- Suitability and sufficiency of verification methods.
+- Justification of expected outcomes and evaluation criteria.
+- Applicable implementation revisions, environments and configurations.
+- Representative datasets, workloads and operating conditions.
+- Functional and non-functional verification requirements.
+- Affirmative, negative, boundary, failure and recovery scenarios.
+- Interactions among components, dependencies and consumers.
+- Regression risks and unintended consequences.
+- Verification coverage, exclusions and limitations.
+- Reliability, accuracy and integrity of verification mechanisms.
+- Shared assumptions between implementations and verification artifacts.
+- Reproducibility and independent corroboration.
+- Continued applicability of previously established verification evidence.
+- Verification costs relative to uncertainty and consequences.
+- Opportunities for incremental, selective or automated verification.
+
+#### Expected Outcomes
+
+- Evidence supporting, contradicting or qualifying engineering claims.
+- Improved understanding of actual behavior relative to intended behavior.
+- Identification of deficiencies, regressions, unintended consequences and unresolved risks.
+- Justified confidence in the behavior and properties examined.
+- Sufficiently understood verification scope, conditions and limitations.
+- Recognition of claims or affected capabilities for which additional verification may be warranted.
+
+Verification may legitimately produce unsuccessful, contradictory, incomplete or inconclusive outcomes.
+
+Distinguish the existence of a verification artifact from its execution, and its execution from the validity of the conclusions derived from its results.
+
+Evaluate whether verification examines intended behavior rather than merely confirming the behavior of an existing implementation.
+
+Verification should meaningfully challenge engineering claims rather than exclusively seek observations that affirm anticipated outcomes.
+
+Recognize that verification mechanisms may themselves contain deficiencies, unsupported assumptions or limitations that affect the confidence justified by their results.
+
+Distinguish activities that were executed, partially executed, unsuccessful, interrupted, excluded or not executed. Do not represent unavailable or inconclusive verification results as successful outcomes.
+
+Previously established verification evidence may remain applicable to subsequent engineering activities. Evaluate its continued applicability rather than requiring unnecessary repetition or assuming its validity under changed circumstances.
+
+Successful verification does not independently establish comprehensive correctness, requirements satisfaction, achievement of originating intent or authorization to proceed.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Verification objectives, claims and applicable requirements.
+- Verification scope, methods and evaluation criteria.
+- Expected outcomes and their supporting rationale.
+- Implementation revisions, execution environments and configurations.
+- Applicable datasets, workloads and prerequisites.
+- Activities performed and their execution status.
+- Observations, measurements and supporting evidence.
+- Differences between expected and observed outcomes.
+- Verification coverage and consequential exclusions.
+- Deficiencies, regressions, risks and unintended consequences.
+- Incomplete, contradictory or inconclusive results.
+- Limitations affecting verification integrity and applicability.
+- Previously established evidence relied upon and its continued applicability.
+- Changes to verification methods, assertions or coverage and their rationale.
+- Conditions necessary for reproduction or independent corroboration.
+- Remaining verification obligations and recommendations.
+
+#### Potential Deliverables
+
+- Verification specifications and plans.
+- Executable test artifacts.
+- Test data and environment configurations.
+- Verification execution records.
+- Functional and non-functional assessment reports.
+- Performance measurements and benchmark records.
+- Static analysis and inspection results.
+- Coverage and traceability records.
+- Defect and regression records.
+- Reproduction instructions.
+- Knowledge contributions to existing engineering artifacts.
+
 ### Independent Evaluation
 
 ### Delivery
