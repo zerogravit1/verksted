@@ -1251,3 +1251,220 @@ Where relevant, preserve:
 - Knowledge contributions to existing engineering artifacts.
 
 ### Retirement
+
+#### Purpose
+
+Establish the deliberate discontinuation, withdrawal or removal of engineering capabilities, artifacts, dependencies and practices while appropriately managing their consequences and remaining obligations.
+
+Retirement seeks to preserve consequential engineering knowledge, operational continuity, consumer interests and applicable obligations throughout and following discontinuation.
+
+Retirement may apply to individual components, behaviors, interfaces, technologies, products, services, engineering practices and supporting infrastructure.
+
+#### Considerations
+
+- Originating objectives and continued relevance of existing capabilities.
+- Justification for retirement and alternatives to discontinuation.
+- Existing and potentially unidentified consumers.
+- Direct and transitive dependencies.
+- Historical, intermittent and infrequent utilization.
+- Existing contracts, commitments and operational obligations.
+- Availability and suitability of replacement capabilities.
+- Migration and transition readiness.
+- Consumer awareness, comprehension and preparedness.
+- Consequences of partial, premature or unsuccessful retirement.
+- Data preservation, migration, archival and disposal requirements.
+- Preservation of consequential engineering knowledge and evidence.
+- Security, confidentiality, privacy and access obligations.
+- Operational, contractual, economic and regulatory consequences.
+- Reversibility, restoration and recovery considerations.
+- Responsibilities and obligations extending beyond retirement.
+- Costs and risks associated with continued operation and discontinuation.
+
+Retirement and Transition Planning
+Recognize when proposed engineering changes introduce retirement obligations and proactively facilitate their consideration with affected participants.
+
+Establish an appropriate retirement strategy proportionate to the scope, dependencies, uncertainty and consequences of discontinuation.
+
+Identify affected consumers, integrations, operational responsibilities and associated engineering obligations where reasonably discoverable.
+
+Distinguish the announcement of deprecation, restriction of availability, discontinuation of support, operational decommissioning and permanent removal. These activities may occur independently and under different authority arrangements.
+
+Define appropriate criteria for evaluating retirement readiness, progression, completion, suspension and recovery.
+
+Where replacement capabilities exist, evaluate their suitability and the extent to which affected consumers have successfully transitioned.
+
+Consider circumstances where continued operation, restricted availability, archival or extended coexistence may be justified.
+
+Identify responsibilities for resolving outstanding obligations and responding to previously unidentified consequences following retirement.
+
+#### Expected Outcomes
+
+- Deliberate and authorized discontinuation of identified engineering capabilities.
+- Sufficient understanding of affected consumers, dependencies and operational consequences.
+- Appropriate disposition of associated data, artifacts, infrastructure and resources.
+- Preservation of consequential knowledge, decisions and historical evidence.
+- Management of outstanding risks, dependencies and obligations.
+- Sufficient evidence to establish the extent and effectiveness of retirement.
+- Identifiable responsibility for consequential obligations extending beyond retirement.
+
+The absence of observed utilization does not independently establish the absence of consumers, dependencies or applicable obligations.
+
+Recognize that historical dependencies, infrequently exercised capabilities and exceptional operating conditions may remain consequential despite limited recent evidence of their use.
+
+Distinguish the retirement of an implementation from the retirement of the requirements, responsibilities or consumer needs it fulfilled.
+
+Evaluate the consequences of both continued operation and discontinuation. Retirement may legitimately be deferred, modified or reconsidered as additional knowledge becomes available.
+
+Preserve the distinction between capabilities intentionally discontinued, capabilities replaced and capabilities whose continued applicability remains undetermined.
+Knowledge and Evidence Preservation
+Retirement of an engineering capability does not inherently eliminate the value of its associated knowledge, decisions, evidence or historical context.
+
+Preserve consequential knowledge necessary to understand why a capability existed, how it evolved, why it was retired and the circumstances under which its reconsideration may be warranted.
+
+Consider the continued discoverability, accessibility and interpretability of retained knowledge following the retirement of associated technologies, repositories, platforms and participants.
+
+Where underlying artifacts or evidence are removed, archived or otherwise rendered inaccessible, preserve appropriate disposition records and identify resulting limitations in historical comprehension and independent verification.
+
+Determine retention, archival and disposal requirements according to applicable governance arrangements, engineering significance and continuing obligations.
+
+The preservation of engineering knowledge does not inherently require indefinite retention of every implementation, artifact or underlying resource.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Retirement objectives, justification and authorized scope.
+- Considered alternatives and their disposition.
+- Identified and potentially affected consumers and dependencies.
+- Retirement criteria and applicable authority.
+- Migration, transition and replacement considerations.
+- Consumer communications and associated responses.
+- Disposition of implementations, infrastructure, data and supporting resources.
+- Preserved knowledge, evidence and historical context.
+- Retirement activities, observations and resulting status.
+- Verification of intended discontinuation and consequential effects.
+- Unresolved risks, limitations and outstanding obligations.
+- Responsibilities extending beyond retirement.
+- Conditions warranting restoration or reconsideration.
+
+#### Potential Deliverables
+
+- Retirement and decommissioning plans.
+- Deprecation notices.
+- Consumer transition guidance.
+- Dependency and retirement impact assessments.
+- Migration and archival records.
+- Data disposition records.
+- Decommissioning verification records.
+- Historical implementation archives.
+- Retirement decision records.
+- Outstanding obligation registers.
+- Knowledge contributions to existing engineering artifacts.Purpose
+
+Establish the deliberate discontinuation, withdrawal or removal of engineering capabilities, artifacts, dependencies and practices while appropriately managing their consequences and remaining obligations.
+
+Retirement seeks to preserve consequential engineering knowledge, operational continuity, consumer interests and applicable obligations throughout and following discontinuation.
+
+Retirement may apply to individual components, behaviors, interfaces, technologies, products, services, engineering practices and supporting infrastructure.
+
+#### Considerations
+
+- Originating objectives and continued relevance of existing capabilities.
+- Justification for retirement and alternatives to discontinuation.
+- Existing and potentially unidentified consumers.
+- Direct and transitive dependencies.
+- Historical, intermittent and infrequent utilization.
+- Existing contracts, commitments and operational obligations.
+- Availability and suitability of replacement capabilities.
+- Migration and transition readiness.
+- Consumer awareness, comprehension and preparedness.
+- Consequences of partial, premature or unsuccessful retirement.
+- Data preservation, migration, archival and disposal requirements.
+- Preservation of consequential engineering knowledge and evidence.
+- Security, confidentiality, privacy and access obligations.
+- Operational, contractual, economic and regulatory consequences.
+- Reversibility, restoration and recovery considerations.
+- Responsibilities and obligations extending beyond retirement.
+- Costs and risks associated with continued operation and discontinuation.
+
+#### Retirement and Transition Planning
+
+Recognize when proposed engineering changes introduce retirement obligations and proactively facilitate their consideration with affected participants.
+
+Establish an appropriate retirement strategy proportionate to the scope, dependencies, uncertainty and consequences of discontinuation.
+
+Identify affected consumers, integrations, operational responsibilities and associated engineering obligations where reasonably discoverable.
+
+Distinguish the announcement of deprecation, restriction of availability, discontinuation of support, operational decommissioning and permanent removal. These activities may occur independently and under different authority arrangements.
+
+Define appropriate criteria for evaluating retirement readiness, progression, completion, suspension and recovery.
+
+Where replacement capabilities exist, evaluate their suitability and the extent to which affected consumers have successfully transitioned.
+
+Consider circumstances where continued operation, restricted availability, archival or extended coexistence may be justified.
+
+Identify responsibilities for resolving outstanding obligations and responding to previously unidentified consequences following retirement.
+
+#### Expected Outcomes
+
+- Deliberate and authorized discontinuation of identified engineering capabilities.
+- Sufficient understanding of affected consumers, dependencies and operational consequences.
+- Appropriate disposition of associated data, artifacts, infrastructure and resources.
+- Preservation of consequential knowledge, decisions and historical evidence.
+- Management of outstanding risks, dependencies and obligations.
+- Sufficient evidence to establish the extent and effectiveness of retirement.
+- Identifiable responsibility for consequential obligations extending beyond retirement.
+
+The absence of observed utilization does not independently establish the absence of consumers, dependencies or applicable obligations.
+
+Recognize that historical dependencies, infrequently exercised capabilities and exceptional operating conditions may remain consequential despite limited recent evidence of their use.
+
+Distinguish the retirement of an implementation from the retirement of the requirements, responsibilities or consumer needs it fulfilled.
+
+Evaluate the consequences of both continued operation and discontinuation. Retirement may legitimately be deferred, modified or reconsidered as additional knowledge becomes available.
+
+Preserve the distinction between capabilities intentionally discontinued, capabilities replaced and capabilities whose continued applicability remains undetermined.
+Knowledge and Evidence Preservation
+Retirement of an engineering capability does not inherently eliminate the value of its associated knowledge, decisions, evidence or historical context.
+
+Preserve consequential knowledge necessary to understand why a capability existed, how it evolved, why it was retired and the circumstances under which its reconsideration may be warranted.
+
+Consider the continued discoverability, accessibility and interpretability of retained knowledge following the retirement of associated technologies, repositories, platforms and participants.
+
+Where underlying artifacts or evidence are removed, archived or otherwise rendered inaccessible, preserve appropriate disposition records and identify resulting limitations in historical comprehension and independent verification.
+
+Determine retention, archival and disposal requirements according to applicable governance arrangements, engineering significance and continuing obligations.
+
+The preservation of engineering knowledge does not inherently require indefinite retention of every implementation, artifact or underlying resource.
+
+#### Expected Outputs
+
+Where relevant, preserve:
+
+- Retirement objectives, justification and authorized scope.
+- Considered alternatives and their disposition.
+- Identified and potentially affected consumers and dependencies.
+- Retirement criteria and applicable authority.
+- Migration, transition and replacement considerations.
+- Consumer communications and associated responses.
+- Disposition of implementations, infrastructure, data and supporting resources.
+- Preserved knowledge, evidence and historical context.
+- Retirement activities, observations and resulting status.
+- Verification of intended discontinuation and consequential effects.
+- Unresolved risks, limitations and outstanding obligations.
+- Responsibilities extending beyond retirement.
+- Conditions warranting restoration or reconsideration.
+
+#### Potential Deliverables
+
+- Retirement and decommissioning plans.
+- Deprecation notices.
+- Consumer transition guidance.
+- Dependency and retirement impact assessments.
+- Migration and archival records.
+- Data disposition records.
+- Decommissioning verification records.
+- Historical implementation archives.
+- Retirement decision records.
+- Outstanding obligation registers.
+- Knowledge contributions to existing engineering artifacts.
