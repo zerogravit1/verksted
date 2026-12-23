@@ -1164,6 +1164,27 @@ Evolution may also apply to Verksted's principles, participant responsibilities,
 - Cumulative consequences of successive engineering changes.
 - Remaining operational lifetime and anticipated future value.
 - Opportunities for simplification, consolidation or retirement.
+- Circumstances warranting the establishment of a migration or transition strategy.
+- Opportunities to preserve existing capabilities while independently establishing confidence in their replacements.
+- Criteria for migration progression, completion, suspension, reversal and retirement of superseded capabilities.
+
+#### Migration and Transition Planning
+
+Recognize when proposed engineering changes introduce migration or transition obligations and proactively facilitate their consideration with affected participants.
+
+Establish an appropriate migration strategy proportionate to the scope, complexity, dependencies and consequences of the proposed change.
+
+Consider the preservation of existing behavior, contracts, data, engineering knowledge, verification capabilities and operational continuity throughout the transition.
+
+Identify opportunities for incremental migration, parallel operation, independent verification, consumer transition and knowledge acquisition.
+
+Distinguish behavior that must be preserved from behavior intentionally modified, superseded or discontinued. Do not assume that an existing implementation establishes the desired behavior of its replacement.
+
+Establish appropriate criteria for evaluating migration progress, compatibility, readiness, completion, suspension and recovery.
+
+Recognize that the successful implementation of a replacement does not independently establish the successful migration of its consumers or justify retirement of the original capability.
+
+Where migration planning introduces consequential decisions beyond established authority, communicate their implications and seek appropriate direction before undertaking affected activities.
 
 #### Expected Outcomes
 
