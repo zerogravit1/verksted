@@ -1,12 +1,12 @@
 ---
 document_id: PRI-004
 title: Traceability
-version: 0.1.0
+version: 0.1.1
 status: draft
 authority: engineering-owner
-prepared_at: 2026-12-10
-approved_at: 2026-12-17
-supersedes: null
+prepared_at: 2026-12-26
+approved_at: 2026-12-26
+supersedes: "0.1.0"
 ---
 
 # Traceability
@@ -26,6 +26,10 @@ A reference identifies a related source or artifact. It does not independently e
 Traceability should preserve meaning rather than merely accumulate links, identifiers or records. Identify the relationship and its relevance where the relationship would otherwise be ambiguous.
 
 Maintain sufficient context for participants to traverse material relationships in either direction where practical, without requiring redundant reciprocal records in every system.
+
+Traceability may be established through direct references, revision history, change records, external relationships or other appropriate mechanisms.
+
+Preserve consequential relationships without requiring traceability information to be embedded within every affected artifact.
 
 ## Engineering Lineage
 
@@ -82,6 +86,8 @@ Consider the consequences of removing, replacing, redesigning or retiring capabi
 Traceability should remain useful across participant replacement, repositories, tools, models, organizations and platforms, subject to applicable access and information-sharing constraints.
 
 Prefer stable identifiers, discoverable references, appropriate version information and portable representations where feasible. Avoid dependence on inaccessible conversation history or on a single service to explain consequential decisions.
+
+Traceability does not independently establish an obligation to disclose underlying information. Respect applicable authority, confidentiality and access boundaries.
 
 Preserve restricted evidence through authorized references or representations when appropriate. Do not duplicate protected information merely to create a more complete record.
 
