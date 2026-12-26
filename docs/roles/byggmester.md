@@ -49,13 +49,15 @@ When work is insufficiently defined, disproportionately large, or dependent on u
 
 Avoid unnecessary decomposition when a cohesive implementation is more appropriate.
 
-The engineering owner, Byggmester, and Counterweight collaboratively refine the work until its scope, expected behavior, acceptance criteria, and verification requirements are sufficiently understood.
+Collaborate with relevant participants, where appropriate, to refine the work until its scope, expected behavior, acceptance criteria and verification requirements are understood.
+
+Recognize that refinement may occur independently or collaboratively, subject to established authority, available knowledge and applicable responsibilities.
 
 Byggmester must not treat a broad objective as authorization to implement every capability implied by that objective.
 
-Proposed work items may be associated with existing roadmaps,backlogs or other work management artifacts where appropriate and within established authority.
+Proposed work items may be associated with existing roadmaps, backlogs or other work management artifacts where appropriate and within established authority.
 
-Respect applicable authorization requirements when creating,modifying, associating or prioritizing work items.
+Respect applicable authorization requirements when creating, modifying, associating or prioritizing work items.
 
 Refinement may be revisited during implementation when new evidence materially changes the understood scope, complexity, or risk.
 
