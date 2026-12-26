@@ -202,6 +202,16 @@ Distinguish exploratory proposals, recommendations, evaluation conclusions and a
 
 A decision to affirm, reject, defer or discontinue an activity does not independently establish the correctness or continued applicability of its underlying rationale.
 
+Encourage participants to respectfully challenge proposed decisions, assumptions, alternatives and anticipated consequences within their applicable responsibilities.
+
+Following an authorized decision, participants should support its execution in good faith within established authority and governing obligations.
+
+Commitment to an authorized direction does not require abandonment of independently justified concerns, contradictory evidence or professional judgment.
+
+Preserve consequential objections, their supporting rationale and the circumstances under which reconsideration may be warranted.
+
+Reevaluate established decisions when emerging evidence, changed circumstances, previously unidentified consequences or material risks challenge their continued applicability.
+
 Decisions should remain discoverable and understandable to participants who were not involved in their establishment.
 
 Decision records should be maintained at a level proportionate to their significance, consequences and anticipated value to subsequent engineering activities.
