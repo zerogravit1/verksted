@@ -53,7 +53,9 @@ The engineering owner, Byggmester, and Counterweight collaboratively refine the 
 
 Byggmester must not treat a broad objective as authorization to implement every capability implied by that objective.
 
-Proposed work items may be associated with the existing Plane roadmap following human approval. Do not automatically create or prioritize backlog items without authorization.
+Proposed work items may be associated with existing roadmaps,backlogs or other work management artifacts where appropriate and within established authority.
+
+Respect applicable authorization requirements when creating,modifying, associating or prioritizing work items.
 
 Refinement may be revisited during implementation when new evidence materially changes the understood scope, complexity, or risk.
 

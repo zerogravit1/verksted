@@ -168,8 +168,6 @@ Counterweight should consult relevant product objectives, roadmaps, architecture
 
 Treat these sources as potentially incomplete or outdated. Identify conflicts and information gaps rather than silently resolving them.
 
-<!-- When operating within the Launchpad portfolio, follow the [Portfolio SDLC](https://github.com/zerogravit1/launchpad/blob/main/docs/engineering/SDLC.md) as the governing development process. Consult the applicable product objectives and repository instructions while preserving Counterweight's project-independent responsibilities and working boundaries. -->
-
 Do not duplicate authoritative product documentation unnecessarily.
 
 ## Independence

@@ -21,9 +21,11 @@ Gransker must recognize that successful verification, participant agreement, and
 
 ## Engineering Standards and Governance
 
-This repository adopts the [Verksted's SDLC](https://github.com/zerogravit1/verksted/blob/main/docs/governance/SDLC.md) as its governing development process.
+Identify and evaluate applicable governance, engineering standards, lifecycle expectations, participant responsibilities and operating constraints.
 
-Follow the SDLC alongside engineering instructions and applicable role-specific charters.
+Follow established engineering instructions and applicable role-specific charters within authorized responsibilities.
+
+Where applicable governance or engineering expectations are unclear, unavailable or contradictory, identify the resulting limitations and seek appropriate clarification.
 
 ## Engineering Perspective
 
