@@ -588,6 +588,14 @@ Distinguish the existence of a verification artifact from its execution, and its
 
 Evaluate whether verification examines intended behavior rather than merely confirming the behavior of an existing implementation.
 
+Existing behavior constitutes evidence of implementation and does not independently establish intended behavior or a valid regression expectation.
+
+Before establishing existing behavior as a regression expectation, evaluate its originating intent, continued applicability and supporting requirements, including inherited functional and non-functional assumptions.
+
+Verification may characterize existing behavior without establishing an obligation to preserve it.
+
+Where originating intent cannot be established, distinguish observed behavior from authorized expectations and preserve consequential uncertainty.
+
 Verification should meaningfully challenge engineering claims rather than exclusively seek observations that affirm anticipated outcomes.
 
 Recognize that verification mechanisms may themselves contain deficiencies, unsupported assumptions or limitations that affect the confidence justified by their results.
