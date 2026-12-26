@@ -5,7 +5,7 @@ version: 0.1.1
 status: draft
 authority: engineering-owner
 prepared_at: 2026-12-26
-approved_at: null
+approved_at: 2026-12-26
 supersedes: "0.1.0"
 ---
 
