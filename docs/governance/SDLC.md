@@ -971,7 +971,11 @@ Reassessment may occur throughout the engineering lifecycle, independently of lo
 - Recognition of previously discarded alternatives that may warrant renewed consideration.
 - Justified recommendations concerning the continuation, modification, suspension or discontinuation of established engineering direction.
 
-Reassessment may legitimately affirm existing decisions without requiring additional implementation, investigation or modification.
+Reassessment may legitimately establish that an existing engineering direction remains appropriate and that further investigation or modification is unwarranted.
+
+Where previous evaluations remain applicable, preserve and reuse their conclusions and supporting evidence, identifying any material differences that warrant additional evaluation.
+
+Avoid repeatedly investigating previously considered alternatives without material grounds for reconsideration.
 
 Distinguish the historical justification of an engineering decision from its continued suitability under current circumstances.
 
