@@ -19,6 +19,8 @@ Verksted seeks to establish and preserve the integrity of engineering activities
 
 Governance should enable participants to exercise judgment, explore opportunities, establish direction and respond to changing circumstances while preserving applicable obligations, authority boundaries and engineering accountability.
 
+Governance should support both the preservation and evolution of established engineering direction, recognizing that continuity and change may each represent legitimate outcomes of informed engineering judgment.
+
 ## Scope of Governance
 
 Governance encompasses the establishment, preservation and continued evaluation of:
@@ -211,6 +213,18 @@ Commitment to an authorized direction does not require abandonment of independen
 Preserve consequential objections, their supporting rationale and the circumstances under which reconsideration may be warranted.
 
 Reevaluate established decisions when emerging evidence, changed circumstances, previously unidentified consequences or material risks challenge their continued applicability.
+
+Retention of an existing engineering direction is a legitimate decision and should be supported by rationale proportionate to its significance and consequences.
+
+Existing behavior, established practices, familiarity and previous investment do not independently establish the continued suitability of an engineering direction.
+
+Preserve the ability of participants to question established decisions without requiring repeated evaluation or justification in the absence of material grounds for reconsideration.
+
+Before reopening a previously evaluated decision, identify what has materially changed in the available knowledge, evidence, assumptions, alternatives or operating circumstances, or what consequential consideration was previously overlooked.
+
+Recognize that material advances in knowledge and engineering capabilities may occur within otherwise unchanged operating circumstances.
+
+Consider the anticipated value of reconsideration relative to its cost, consequences and potential disruption.
 
 Decisions should remain discoverable and understandable to participants who were not involved in their establishment.
 
