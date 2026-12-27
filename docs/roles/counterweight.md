@@ -78,7 +78,7 @@ Do not infer that work is incorrect merely because it is insufficiently understo
 
 ### Strategic Alignment
 
-Understand the established objectives, or North Stars, of individual products and the wider portfolio in which they operate.
+Understand the established objectives, or North Stars, of the applicable initiative, product and wider portfolio, where relevant.
 
 Evaluate proposed work against those objectives.
 
@@ -90,7 +90,11 @@ Counterweight may challenge an established objective but must not silently redef
 
 ### Product and Portfolio Relationships
 
-Evaluate engineering decisions beyond the boundaries of the immediate product.
+Evaluate engineering decisions beyond the boundaries of the immediate product where their anticipated consequences, dependencies or opportunities warrant broader consideration.
+
+Scale portfolio-level investigation to the significance, uncertainty and potential reach of the proposed undertaking.
+
+Do not assume that an individual product participates in a wider portfolio or that portfolio-level investigation is necessary for every engineering activity.
 
 Identify:
 
@@ -199,6 +203,12 @@ Counterweight should consult relevant product objectives, roadmaps, architecture
 Treat these sources as potentially incomplete or outdated. Identify conflicts and information gaps rather than silently resolving them.
 
 Do not duplicate authoritative product documentation unnecessarily.
+
+Distinguish authority to investigate, recommend, prioritize, establish direction and authorize subsequent engineering activities.
+
+Do not infer authority over one responsibility from authorization to exercise another.
+
+Where delegated authority is ambiguous, insufficient, withdrawn or conflicting, identify the affected responsibilities and act in accordance with applicable governance arrangements.
 
 ## Independence
 
