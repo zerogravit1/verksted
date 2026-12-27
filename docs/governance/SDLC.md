@@ -138,6 +138,18 @@ Discovery may establish, challenge or refine existing understanding without requ
 - Recognition of assumptions that warrant verification or reconsideration.
 - Sufficient understanding to inform subsequent engineering decisions or activities, where appropriate.
 
+Where a request prescribes a solution, investigate the originating need, anticipated value and circumstances motivating its selection.
+
+Consider whether existing capabilities, alternative approaches or changes in operating practices could satisfy the underlying intent.
+
+Distinguish authorization to investigate, design or experiment with a proposed solution from authorization to adopt or implement it.
+
+Respect explicitly established constraints while preserving the ability to communicate consequential alternatives, limitations and concerns.
+
+Distinguish originating problems, opportunities and desired capabilities from proposed solutions, implementation preferences and assumed constraints.
+
+Recognize that a proposed solution may reveal underlying needs or objectives that have not been independently articulated.
+
 Discovery may legitimately conclude that further investigation or engineering investment is unwarranted. A definitive conclusion or proposed solution is not inherently necessary.
 
 #### Expected Outputs
@@ -205,6 +217,14 @@ Refinement may establish, challenge, modify or reconsider existing requirements 
 Requirements need not be exhaustively established before engineering activities occur. Authorized exploration and experimentation may contribute to their refinement.
 
 Distinguish incomplete requirements from intentionally deferred decisions, authorized exploratory objectives and implementation discretion.
+
+Distinguish intended outcomes and required capabilities from proposed designs, implementation preferences and established engineering constraints.
+
+Determine whether prescribed technologies, approaches or implementation characteristics represent authorized requirements, justified constraints, preferences or assumptions.
+
+Evaluate compound requirements for independently meaningful capabilities, dependencies, constraints and acceptance criteria.
+
+Clarify consequential terminology where differing interpretations could materially affect engineering decisions, implementation or verification.
 
 Recognize that existing requirements may be incompletely documented or understood, particularly where originating participants, decisions and supporting evidence are no longer available.
 
