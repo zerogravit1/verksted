@@ -21,6 +21,8 @@ Governance should enable participants to exercise judgment, explore opportunitie
 
 Governance should support both the preservation and evolution of established engineering direction, recognizing that continuity and change may each represent legitimate outcomes of informed engineering judgment.
 
+The pace of engineering activity should remain commensurate with the collective ability of participants to recognize, understand, evaluate and manage its individual and cumulative consequences.
+
 ## Scope of Governance
 
 Governance encompasses the establishment, preservation and continued evaluation of:
