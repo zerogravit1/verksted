@@ -1,12 +1,12 @@
 ---
 document_id: VRK-000
 title: Verksted
-version: 0.1.0
+version: 0.1.1
 status: draft
 authority: engineering-owner
 prepared_at: 2026-12-10
-approved_at: 2026-12-17
-supersedes: null
+approved_at: 2026-12-27
+supersedes: 0.1.0
 ---
 
 # Verksted
