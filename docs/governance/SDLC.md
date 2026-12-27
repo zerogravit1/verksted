@@ -529,6 +529,12 @@ Recognize that implementation progression may differ from architectural, verific
 
 Consider the cumulative consequences of implementation changes on participant comprehension, architectural coherence, technical debt and engineering sustainability.
 
+Recognize that the most appropriate available engineering alternative may introduce or preserve technical debt, including circumstances where all practicable alternatives involve consequential compromises.
+
+Evaluate the rate at which engineering debt is introduced relative to the ability of participants to recognize, comprehend, evaluate and address its consequences.
+
+Consider whether successive implementation activities are accumulating obligations or limitations faster than their collective consequences can reasonably be understood.
+
 Do not introduce modification, refactoring, abstraction or dependencies solely because an alternative implementation is available or preferred by a participant.
 
 The successful execution of an implementation does not independently establish requirements satisfaction, achievement of originating intent or readiness for delivery.
@@ -1051,6 +1057,18 @@ Preserve previously established findings, conclusions and rationale within their
 
 Consider the continued applicability of unresolved findings and accepted risks when their likelihood, consequences or underlying assumptions materially change.
 
+Evaluate the anticipated costs and consequences of retaining, accommodating and remediating engineering debt over its reasonably anticipated lifecycle.
+
+Consider direct and indirect costs, recurring engineering effort, verification obligations, operational consequences, participant comprehension, constrained capabilities and foregone opportunities.
+
+Recognize that reductions in implementation effort may diminish the apparent cost of accommodating engineering debt while its cumulative consequences continue to increase.
+
+Do not independently infer low maintenance obligations, limited engineering debt or inexpensive remediation from the ease, speed or cost of producing an implementation.
+
+Where meaningful cost estimates cannot reasonably be established, preserve the uncertainty and consider observable indicators, emerging trends and potential consequences.
+
+Evaluate whether continued deferral may diminish the ability to determine when, how or under what circumstances remediation can occur.
+
 The replacement of an originating participant does not eliminate the responsibility to reassess consequential engineering decisions.
 
 Scale reassessment according to the significance of acquired knowledge, uncertainty, anticipated value and consequences of retaining existing direction.
@@ -1074,6 +1092,9 @@ Where relevant, preserve:
 - Limitations affecting reassessment completeness.
 - Recommendations, authorized decisions and associated responsibilities.
 - Conditions warranting subsequent reassessment.
+- Recognized engineering debt and its cumulative consequences.
+- Recurring costs, constrained capabilities and remediation limitations.
+- Conditions that may materially restrict future remediation options.
 
 #### Potential Deliverables
 
