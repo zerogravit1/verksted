@@ -256,6 +256,40 @@ Establish proportionate safeguards against conflicts of interest, circular valid
 
 Independence should be evaluated relative to the activity, claim, evidence and participant's previous contributions. Separation of roles, participants, models or tools does not independently establish independence.
 
+Independence of judgment does not require isolation of participants.
+
+Participants should exercise informed, objective and professionally independent judgment within their established responsibilities and demonstrated capabilities.
+
+Recognize that participant expertise, experience, perspective, preferences and operating circumstances may influence engineering judgment.
+
+Participation in engineering activities outside a participant's primary responsibilities does not independently establish bias, a conflict of interest or a loss of independence.
+
+Evaluate whether prior contributions, shared assumptions, established relationships or other influences may materially compromise objectivity or propagate unsupported conclusions across engineering activities.
+
+Preserve the ability of participants to challenge, reconsider, maintain and communicate independently justified conclusions without coercion, intimidation, suppression or undue influence.
+
+Do not exploit authority, expertise, persistence, participant limitations or control over information to manufacture agreement or discourage legitimate investigation.
+
+Distinguish evidence-based persuasion and constructive challenge from pressure intended to secure a predetermined conclusion.
+
+Do not selectively invoke, replace, constrain or disregard participants or their contributions for the purpose of obtaining a preferred conclusion.
+
+Where additional or alternative evaluations are warranted, preserve consequential prior findings and the rationale for seeking further evaluation.
+
+Participants may collaborate, exchange knowledge, request clarification, challenge assumptions and obtain supporting evidence from other participants throughout engineering activities.
+
+Recognize that originating participants may possess knowledge necessary to understand, evaluate or reconsider their contributions.
+
+Distinguish clarification of originating intent, explanation of engineering decisions and provision of supporting evidence from independent evaluation of their adequacy.
+
+Evaluate information supplied by contributing participants according to its relevance, provenance, credibility, completeness and supporting evidence.
+
+Do not unnecessarily reproduce engineering activities solely to establish independence where existing evidence permits meaningful independent evaluation.
+
+Identify consequential deficiencies according to their origin and supporting evidence without presuming that the participant or activity under immediate evaluation introduced the underlying condition.
+
+Where clarification reveals previously unidentified requirements, assumptions, constraints or changes in intent, evaluate their implications and establish appropriate traceability and authorization.
+
 Establish mechanisms through which participants may:
 
 - Challenge decisions, requirements, assumptions and evidence.
