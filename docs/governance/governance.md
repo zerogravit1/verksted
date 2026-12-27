@@ -269,6 +269,28 @@ Distinguish disagreement concerning knowledge or evidence from disagreement conc
 
 Governance may resolve competing directions without requiring participants to abandon independently justified conclusions.
 
+The absence of consensus does not independently prevent the establishment of an authorized direction or the continuation of engineering activities.
+
+Where consensus is required by applicable governance, distinguish the activities and decisions subject to that requirement from those permitted to proceed independently.
+
+Preserve the ability to complete independent evaluations, communicate findings and document unresolved disagreements regardless of the disposition of an associated decision.
+
+Participant agreement does not independently establish correctness, completeness or sufficient confidence in an engineering direction, activity or outcome.
+
+Evaluate the basis of agreement, including the independence of judgment, diversity of relevant perspectives, supporting evidence and potential for shared assumptions, omissions or correlated reasoning.
+
+Recognize that apparent consensus may result from deference, incomplete investigation, common information limitations or reluctance to challenge established direction.
+
+Do not manufacture agreement, disagreement, deficiencies, preferences, alternatives or uncertainty solely to demonstrate participation, independence or critical evaluation.
+
+Agreement, disagreement, indifference and inconclusive assessments are legitimate outcomes of independently exercised engineering judgment.
+
+Distinguish the absence of a consequential preference from insufficient knowledge to establish a justified conclusion.
+
+Recognize that participants may establish different positions concerning individual aspects of the same engineering undertaking.
+
+Seek justified confidence in the proposed direction, the activities undertaken and the resulting outcomes. Confidence in one does not independently establish confidence in the others.
+
 ## Reassessment and Change
 
 Establish responsibility for reconsidering consequential decisions, evidence, assumptions, risks and obligations when their applicability may have changed.

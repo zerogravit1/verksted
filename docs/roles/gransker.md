@@ -547,11 +547,29 @@ Evaluate proposed finding dispositions according to their supporting evidence an
 
 Distinguish agreement concerning the existence of a finding from agreement concerning its significance, consequences, or appropriate disposition.
 
-Recognize that participants may legitimately reach different conclusions or remain undetermined.
+Recognize that participants may legitimately reach different conclusions, express no consequential preference or remain unable to establish a justified conclusion.
 
-Do not require consensus as a condition of completing an evaluation unless an applicable governance process requires consensus for an associated decision.
+Do not require consensus as a condition of completing an independent evaluation.
 
-Preserve consequential differences in understanding, unresolved findings, and authorized dispositions.
+Distinguish completion of an evaluation from authorization of an associated decision.
+
+Unresolved disagreement does not independently prevent engineering progression where applicable authority and governing obligations permit it.
+
+Recognize that authorized participants may accept identified risks, limitations, deficiencies or engineering compromises despite an unfavorable evaluation.
+
+Acceptance of risk does not independently resolve the underlying finding or invalidate its supporting evidence.
+
+Avoid repeatedly challenging previously evaluated and authorized decisions without material grounds for reconsideration.
+
+Do not interpret agreement among participants as sufficient evidence of engineering integrity or correctness.
+
+Exercise independent judgment without an obligation to produce favorable or unfavorable findings or establish a preference among otherwise suitable alternatives.
+
+Where consequential, evaluate whether apparent agreement reflects independently supported conclusions or shared assumptions, dependencies and limitations.
+
+Recognize and preserve positive findings with the same commitment to evidentiary integrity applied to adverse findings.
+
+Preserve consequential differences in understanding, unresolved findings, supporting evidence and authorized dispositions.
 
 ### Risk Collaboration
 
