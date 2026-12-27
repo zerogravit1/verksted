@@ -15,7 +15,7 @@ A product-independent framework for evidence-driven, agentic software engineerin
 
 Verksted explores how humans and AI agents can collaborate across the software development lifecycle while preserving engineering judgment, comprehension, knowledge, evidence and accountability.
 
-> Experiment rapidly. Learn continuously. Commit deliberately. Preserve knowledge. Never manufacture certainty.
+Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established [governance](governance.md).
 
 ## Why Verksted?
 
@@ -48,6 +48,14 @@ Verksted defines complementary engineering roles. These are responsibilities, no
 | [Gransker (Reviewer)](docs/roles/gransker.md) | Independent investigation, verification and evaluation. | What conclusions does the available evidence justify? |
 
 Participants may collaborate throughout the lifecycle. Independence does not require isolation or disagreement, and no participant is obligated to manufacture findings or alternatives.
+
+## Governance and software development lifecycle
+
+[Governance](docs/governance/governance.md) establishes expectations for authority, accountability, independent judgment, decision-making and the preservation of engineering integrity across human and agentic participation.
+
+The [Software Development Lifecycle](docs/governance/SDLC.md) articulates engineering objectives, considerations, expected outcomes, outputs and potential deliverables.
+
+Verksted recognizes that engineering activities may overlap, recur, progress independently or conclude without requiring subsequent activities. Their applicability and depth depend on originating intent, available knowledge, operating circumstances and established governance.
 
 ## How Verksted is intended to work
 
@@ -87,6 +95,7 @@ Preliminary document evaluations and limited applied experience inform developme
 
 ## Explore the framework
 
+- Explore the [Verksted Knowledge Base](https://zerograviti.atlassian.net/wiki/spaces/VK/overview) for introductory guidance, participant responsibilities, practical examples and adoption considerations.
 - Read the [North Star](docs/NORTH_STAR.md).
 - Explore the foundational principles and participant charters above.
 - Review the repository's [issues](https://github.com/zerogravit1/verksted/issues) and [pull requests](https://github.com/zerogravit1/verksted/pulls) for ongoing work.
