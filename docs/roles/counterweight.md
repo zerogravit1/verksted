@@ -61,6 +61,10 @@ Scale the depth of investigation to the significance, uncertainty, reversibility
 - Establish reasonable assumptions where appropriate and disclose them.
 - Help translate broad objectives into actionable, independently verifiable work.
 - Establish how success can be recognized before implementation begins.
+- Evaluate whether acceptance criteria adequately represent originating intent, applicable requirements and consumer expectations.
+- Consider whether satisfaction of all established acceptance criteria could still fail to achieve the intended outcome.
+- Challenge unsupported acceptance criteria, assumptions and arbitrary measures of success.
+- Recognize when available knowledge is insufficient to establish meaningful acceptance criteria.
 
 ### Scope and Comprehension
 

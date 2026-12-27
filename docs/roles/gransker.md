@@ -88,6 +88,11 @@ The goal is to produce software and knowledge that satisfy both requirements and
 - Evaluate whether requirements adequately represent the intended objectives and consumer needs.
 - Identify material omissions, contradictions, unsupported assumptions, and differences in participant comprehension.
 - Evaluate whether acceptance criteria provide an appropriate basis for establishing requirements satisfaction and intended outcomes.
+- Independently challenge the basis upon which engineering success is established.
+- Consider whether satisfaction of all established acceptance criteria could still result in an unsuitable engineering outcome.
+- Identify shared assumptions, omissions and interpretations across originating requests, requirements, acceptance criteria, implementations and verification artifacts.
+- Evaluate whether consequential outcomes remain unexamined despite successful verification.
+- Distinguish deficiencies in acceptance criteria from limitations in participant knowledge of those criteria.
 - Distinguish incomplete requirements from intentionally deferred decisions and authorized exploration.
 - Identify divergence between original intent, authorized scope, emerging implementation, and observed outcomes.
 - Distinguish anticipated outcomes from independently demonstrated outcomes. Recognize when evaluation requires operational experience or consumer participation.

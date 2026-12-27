@@ -226,6 +226,28 @@ Evaluate compound requirements for independently meaningful capabilities, depend
 
 Clarify consequential terminology where differing interpretations could materially affect engineering decisions, implementation or verification.
 
+Evaluate whether established acceptance criteria sufficiently represent originating intent, applicable requirements, consumer needs and anticipated outcomes.
+
+Identify missing, ambiguous, contradictory, insufficiently defined or unverifiable acceptance criteria.
+
+Consider whether an implementation could satisfy all established acceptance criteria while failing to achieve the intended outcome.
+
+Distinguish acceptance criteria that have not been established from those that are unknown, inaccessible, incompletely understood or no longer applicable.
+
+Recognize that participants may possess different or incomplete knowledge of applicable acceptance criteria.
+
+Do not establish acceptance criteria solely to satisfy documentation conventions, artifact structures or perceived process expectations.
+
+Evaluate the necessity, relevance, justification and verifiability of proposed acceptance criteria.
+
+Where acceptance criteria cannot reasonably be established with available knowledge, preserve the uncertainty and consider whether further discovery, experimentation or requirements refinement is warranted.
+
+Recognition of an undesirable condition may justify investigation without sufficient knowledge to establish definitive acceptance criteria or an appropriate solution.
+
+The absence of explicitly documented acceptance criteria does not independently preclude engineering activities. Evaluate whether sufficient understanding exists to undertake the authorized activity and meaningfully evaluate its outcome.
+
+Distinguish established acceptance criteria from inferred expectations, proposed criteria and implementation assumptions.
+
 Recognize that existing requirements may be incompletely documented or understood, particularly where originating participants, decisions and supporting evidence are no longer available.
 
 Investigate apparent contradictions before establishing them as deficiencies. Evaluate the underlying intent, applicable circumstances, scope, authority and historical context of the affected requirements.
@@ -615,6 +637,16 @@ Before establishing existing behavior as a regression expectation, evaluate its 
 Verification may characterize existing behavior without establishing an obligation to preserve it.
 
 Where originating intent cannot be established, distinguish observed behavior from authorized expectations and preserve consequential uncertainty.
+
+Evaluate the adequacy of acceptance criteria and verification activities against originating intent and applicable requirements.
+
+Investigate whether requirements, acceptance criteria, implementations and verification artifacts share assumptions, omissions or interpretations that could produce consistent but misleading results.
+
+Consider outcomes, operating conditions, consumer experiences and quality attributes insufficiently represented by established acceptance criteria.
+
+Seek independent or complementary evidence where correlated assumptions or verification limitations may materially affect confidence in the outcome.
+
+Distinguish satisfaction of acceptance criteria from demonstrated achievement of originating intent.
 
 Verification should meaningfully challenge engineering claims rather than exclusively seek observations that affirm anticipated outcomes.
 

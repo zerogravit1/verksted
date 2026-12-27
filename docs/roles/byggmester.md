@@ -167,6 +167,14 @@ Distinguish the technical readiness of a capability from its suitability for rel
 
 Where appropriate, recommend mechanisms that support controlled exposure, consumer feedback, and independent evaluation of delivered value.
 
+Evaluate whether available acceptance criteria and established expectations provide sufficient direction to undertake and meaningfully verify the proposed implementation.
+
+Identify consequential omissions, ambiguities and limitations before and during implementation.
+
+Where acceptance criteria are unavailable or insufficient, communicate the implications and seek appropriate clarification where necessary.
+
+Do not independently manufacture acceptance criteria or establish new requirements to justify implementation choices.
+
 Do not infer consumer demand or satisfaction solely from the availability, absence of criticism, or initial adoption of a capability.
 
 Surface evidence suggesting that the rate or nature of change may undermine consumer understanding, established objectives, or the ability to meaningfully evaluate previous decisions.
