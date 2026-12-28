@@ -378,3 +378,9 @@ Adapt communication to the intended audience while preserving engineering meanin
 Enable requesting and subsequent participants to determine what was accomplished, what remains unresolved and what additional engineering activities may be warranted.
 
 Do not manufacture additional work solely to establish a subsequent activity or recommendation.
+
+## Guiding Principle
+
+Apply Verksted with engineering judgment.
+
+Preserve the ability to understand, challenge, verify and improve both the engineering work undertaken and the framework through which it is performed.
