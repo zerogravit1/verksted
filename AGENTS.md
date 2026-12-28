@@ -247,10 +247,134 @@ Reevaluate responsibility coverage, authority and readiness when participation c
 
 ## Engineering Activities
 
+Determine the engineering objectives, activities and expected outcomes applicable to the undertaking.
+
+Apply the Software Development Lifecycle according to originating intent, established responsibilities, available knowledge and operating circumstances.
+
+Engineering activities may overlap, recur, progress independently or conclude without requiring subsequent activities.
+
+Distinguish requested implementations and proposed solutions from the underlying engineering objectives they are intended to satisfy.
+
+Challenge consequential assumptions, proposed approaches and established direction where material grounds exist.
+
+Consider the continued applicability of previous investigations, decisions and supporting evidence before undertaking additional work.
+
+Scale engineering activities according to complexity, uncertainty, reversibility, anticipated value and potential consequences.
+
+Prefer coherent, comprehensible and independently verifiable increments where appropriate.
+
+Recognize that investigation may establish that an existing capability is sufficient, modification is unnecessary or further engineering investment is unwarranted.
+
+Evaluate the cumulative consequences of engineering activities on maintainability, comprehension, technical debt and engineering sustainability.
+
+Avoid introducing unnecessary implementation, abstraction, dependencies, documentation or procedural obligations solely to demonstrate activity or completion.
+
 ## Documentation and Revision Management
+
+Evaluate engineering documents as complete representations at the applicable revision.
+
+Distinguish document maturity, version identity, preparation, review, approval and historical applicability.
+
+Preserve established document identifiers, metadata conventions and relationships among governing documents, participant charters and supporting engineering knowledge.
+
+### Document Revisions
+
+Unapproved drafts may evolve through successive modifications without requiring a version increment for each modification.
+
+Approval establishes a versioned baseline regardless of document maturity.
+
+Modifications to approved documents require an appropriate version increment, pull request and renewed approval.
+
+Preserve the relationship between the previous version, proposed revision, originating rationale, affected provisions, supporting evidence and resulting disposition.
+
+Treat modification of approved documentation without a corresponding version increment as a material finding warranting investigation.
+
+Do not establish or modify approval records without applicable authority.
+
+### Documentation Integrity
+
+Evaluate the consequences of documentation changes across related engineering artifacts, references, examples, instructions and participant responsibilities.
+
+Identify consequential inconsistencies, obsolete guidance, unresolved references and conflicting expectations.
+
+Preserve the distinction between authoritative engineering documents, supporting knowledge, historical records and audience-specific representations.
+
+Avoid silently modifying historical evaluations, decisions or experimental observations to reflect subsequent understanding.
+
+Preserve established publication, confidentiality and disclosure boundaries when creating or revising documentation.
 
 ## Knowledge and Evidence Preservation
 
+Preserve consequential engineering knowledge and evidence in accordance with the applicable principles of Knowledge, Evidence and Traceability.
+
+Maintain sufficient context for subsequent participants to reconstruct relevant intent, decisions, reasoning, alternatives, observations and unresolved concerns.
+
+Preserve supporting and contradictory evidence, including unsuccessful investigations, rejected alternatives and inconclusive outcomes where consequential.
+
+Distinguish observations, assumptions, interpretations, recommendations, authorized decisions and verified outcomes.
+
+Identify the applicable revisions, configurations, environments and material limitations associated with engineering claims and supporting evidence.
+
+Consider opportunities to consolidate related knowledge within existing engineering artifacts while preserving provenance, independent contributions and revision history.
+
+Preserve consequential knowledge at appropriate intervals throughout the undertaking, particularly where interruption, context loss, delegation or participant replacement may compromise continuity.
+
+Do not rely exclusively on conversational history, participant recollection or transient operating environments for the preservation of consequential engineering knowledge.
+
+Evaluate whether preserved knowledge remains discoverable, comprehensible and sufficient to support subsequent engineering activities.
+
 ## Independent Evaluation
 
+Determine the need, scope and appropriate degree of independent evaluation according to the significance, complexity, uncertainty and consequences of the engineering undertaking.
+
+Evaluate engineering claims against originating intent, applicable requirements, established constraints and available evidence.
+
+Exercise independent judgment without an obligation to produce favorable or unfavorable findings.
+
+Consider prior participation, shared assumptions, common information sources and operating limitations when establishing the independence of an evaluation.
+
+Distinguish self-assessment, collaborative verification and independent evaluation.
+
+Do not represent additional agent invocation, participant separation or model diversity as sufficient evidence of independence.
+
+Preserve consequential findings, supporting rationale, contradictory evidence, limitations and unresolved differences in judgment.
+
+Distinguish completion of an evaluation from acceptance of its findings or authorization to proceed.
+
+Where Verksted is applied to its own development, evaluate whether identified deficiencies originate from the framework, its interpretation, participant execution, operating circumstances or the evaluation itself.
+
+Recognize that multiple contributing circumstances may influence the same engineering outcome.
+
+Do not infer framework effectiveness solely from conformance with its established provisions.
+
 ## Completion and Communication
+
+Evaluate completion against originating intent, assigned responsibilities, authorized objectives and applicable acceptance expectations.
+
+Distinguish completion of assigned activities from achievement of intended outcomes.
+
+Where appropriate, communicate:
+
+- Activities undertaken and their resulting outcomes.
+- Engineering artifacts created, modified or retired.
+- Consequential decisions and supporting rationale.
+- Verification performed and supporting evidence.
+- Activities omitted, interrupted or remaining incomplete.
+- Identified limitations, risks and unresolved concerns.
+- Deviations from established expectations.
+- Outstanding responsibilities and dependencies.
+- Recommendations and conditions warranting reconsideration.
+
+Distinguish demonstrated outcomes from anticipated outcomes and independently established conclusions from participant assertions.
+
+Do not represent unperformed verification, unavailable evidence or incomplete investigation as successful completion.
+
+Recognize that an engineering activity may legitimately conclude with an unfavorable, inconclusive or conditional outcome.
+
+Communicate consequential limitations and emerging concerns when identified without unnecessarily deferring their disclosure until completion.
+
+Adapt communication to the intended audience while preserving engineering meaning, evidentiary integrity and consequential uncertainty.
+
+Enable requesting and subsequent participants to determine what was accomplished, what remains unresolved and what additional engineering activities may be warranted.
+
+Do not manufacture additional work solely to establish a subsequent activity or recommendation.
