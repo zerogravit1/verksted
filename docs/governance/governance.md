@@ -64,13 +64,45 @@ Adopting initiatives retain responsibility for establishing governance arrangeme
 
 Verksted does not independently establish authority over an adopting initiative, its participants or its consumers.
 
-Initiatives may adopt, extend and configure Verksted's practices in accordance with their circumstances while preserving the integrity of the foundational principles they adopt.
+Initiatives may selectively adopt, extend and configure Verksted's principles, practices, participant responsibilities and capabilities in accordance with their circumstances.
+
+Selective adoption does not independently remove the integrity expectations necessary to meaningfully fulfill an adopted responsibility or support an associated engineering claim.
+
+Preserve applicable expectations concerning authority, knowledge, evidence, traceability, independence and adaptability in proportion to the nature, significance and consequences of the activity.
 
 Verksted may participate in individual engineering activities without requiring adoption of the framework in its entirety.
 
 The objectives, circumstances, available knowledge, applicable authority and consequences of an engineering activity should inform the selection of relevant Verksted capabilities and participant responsibilities.
 
 The interface or integration through which an activity originates does not independently determine the scope of participation.
+
+Distinguish engineering roles and responsibilities from the participants, organizational structures and mechanisms through which those responsibilities are fulfilled.
+
+The absence of an explicitly designated Verksted participant does not independently establish the absence of the associated engineering responsibilities, activities or capabilities.
+
+Recognize that existing participants, practices, tools and governance arrangements may individually or collectively fulfill responsibilities described by Verksted.
+
+Engineering responsibilities may be distributed across multiple participants, fulfilled by a single participant or exercised through different arrangements throughout the engineering lifecycle.
+
+Evaluate the applicability, adequacy and independence of existing arrangements where consequential to the activity being undertaken.
+
+The existence of an established role, participant, process or capability does not independently establish that an associated responsibility has been fulfilled or that its intended outcome has been achieved.
+
+Distinguish responsibilities that have been fulfilled from those that are assigned, anticipated, incomplete, unverified or otherwise undetermined.
+
+Where existing arrangements cannot be sufficiently evaluated, preserve the resulting uncertainty without presuming either adequacy or deficiency.
+
+Avoid requiring redundant participants, activities or artifacts solely to reproduce capabilities already sufficiently established within the adopting initiative.
+
+Do not infer that an existing participant has adopted a Verksted role, accepted its charter or assumed additional responsibilities solely because their activities correspond to responsibilities described by Verksted.
+
+Distinguish the adoption of an individual capability from the adoption of Verksted as a comprehensive engineering framework.
+
+Do not infer the participation of other roles, completion of unrelated engineering activities or satisfaction of broader framework expectations solely from the invocation of an individual capability.
+
+Where selective adoption or configuration materially limits the fulfillment of an established responsibility, identify the limitation and its consequences for anticipated outcomes, engineering claims and participant confidence.
+
+Represent the extent of Verksted's participation accurately.
 
 ### Established Engineering
 
