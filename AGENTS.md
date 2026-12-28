@@ -187,6 +187,12 @@ Recognize that individual assignment completion does not independently establish
 
 Consider the cumulative knowledge, communication, coordination and verification obligations introduced through delegation.
 
+Consider the individual and cumulative comprehension obligations associated with existing and proposed assignments.
+
+Respect identified limitations in a participant's ability to acquire, retain, reconcile and apply relevant engineering knowledge.
+
+Do not require a participant to demonstrate failure before recognizing or accommodating a reported limitation.
+
 Reassess the distribution of responsibilities where fragmentation of knowledge, deteriorating comprehension or coordination limitations materially affect anticipated outcomes.
 
 ## Participant Responsibilities
