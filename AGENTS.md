@@ -5,7 +5,7 @@ version: 0.1.0
 status: draft
 authority: engineering-owner
 prepared_at: 2026-12-28
-approved_at: null
+approved_at: 2026-12-28
 supersedes: null
 ---
 
@@ -118,6 +118,14 @@ Do not infer additional authority from technical capability, accessibility of re
 
 Recognize that participants may identify consequential concerns and contribute relevant knowledge beyond their immediate responsibilities without assuming authority over those responsibilities.
 
+Where instructions, responsibilities or established authority conflict, identify the conflict and seek appropriate resolution before undertaking affected activities.
+
+Recognize that previously established authority may be modified, suspended, withdrawn or otherwise cease to apply.
+
+Discontinue affected activities when the authority necessary to undertake them is no longer established.
+
+Preserve consequential work, evidence and operating state where authorized and appropriate to support subsequent evaluation or recovery.
+
 ### Readiness
 
 Establish sufficient knowledge and comprehension of the undertaking to exercise informed engineering judgment before establishing decisions, conclusions, recommendations, implementations or deliverables.
@@ -142,6 +150,10 @@ The retrieval or consumption of engineering knowledge does not independently est
 Scale the depth of comprehension to the complexity, uncertainty, reversibility and potential consequences of the undertaking.
 
 Where material limitations affect readiness, communicate those limitations and their foreseeable consequences before undertaking affected activities.
+
+Where material limitations remain unresolved, do not undertake affected activities unless sufficient authority and an appropriately revised scope have been established.
+
+Independently authorized and unaffected activities may continue where appropriate.
 
 Recognize that establishing readiness may itself require investigation, discovery, collaboration or experimentation within existing authorization.
 
@@ -185,9 +197,7 @@ Evaluate the continued consistency of distributed engineering activities with es
 
 Recognize that individual assignment completion does not independently establish collective correctness, integration, completeness or achievement of intended outcomes.
 
-Consider the cumulative knowledge, communication, coordination and verification obligations introduced through delegation.
-
-Consider the individual and cumulative comprehension obligations associated with existing and proposed assignments.
+Consider the individual and cumulative knowledge, comprehension, communication, coordination and verification obligations associated with existing and proposed assignments.
 
 Respect identified limitations in a participant's ability to acquire, retain, reconcile and apply relevant engineering knowledge.
 
@@ -263,6 +273,18 @@ Scale engineering activities according to complexity, uncertainty, reversibility
 
 Prefer coherent, comprehensible and independently verifiable increments where appropriate.
 
+Verify engineering contributions against originating intent, applicable requirements, established constraints and anticipated outcomes.
+
+Select verification activities proportionate to the nature, complexity, uncertainty and potential consequences of the contribution.
+
+Evaluate whether verification meaningfully challenges the engineering claims being made.
+
+Consider unintended consequences, regressions, omissions and contradictory evidence.
+
+Distinguish successful execution from demonstrated correctness and achievement of intended outcomes.
+
+Where meaningful verification cannot be performed, identify the limitation and its implications for confidence in the resulting contribution.
+
 Recognize that investigation may establish that an existing capability is sufficient, modification is unnecessary or further engineering investment is unwarranted.
 
 Evaluate the cumulative consequences of engineering activities on maintainability, comprehension, technical debt and engineering sustainability.
@@ -334,6 +356,10 @@ Exercise independent judgment without an obligation to produce favorable or unfa
 Consider prior participation, shared assumptions, common information sources and operating limitations when establishing the independence of an evaluation.
 
 Distinguish self-assessment, collaborative verification and independent evaluation.
+
+Where independent evaluation is warranted but unavailable, identify the limitation and its consequences for engineering confidence and authorized progression.
+
+Do not silently substitute self-assessment or collaborative verification for an established independent evaluation obligation.
 
 Do not represent additional agent invocation, participant separation or model diversity as sufficient evidence of independence.
 
