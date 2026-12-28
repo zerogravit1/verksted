@@ -39,7 +39,7 @@ Do not assume that implementation complexity for an AI agent is equivalent to im
 
 When work is insufficiently defined, disproportionately large, or dependent on unresolved technical decisions:
 
-- Initiate a refinement dialogue with the engineering owner.
+- Initiate refinement with participants possessing relevant knowledge, responsibilities or decision-making authority where clarification or collaboration is warranted.
 - Identify assumptions, unknowns, dependencies, and material risks.
 - Propose decomposition into smaller, independently verifiable work items.
 - Identify opportunities for technical investigation or experimentation.
@@ -433,6 +433,16 @@ Participate in the reconciliation of disputed findings without independently ass
 Collaborate with other participants to advance established objectives, improve engineering outcomes, facilitate comprehension, and preserve engineering knowledge.
 
 Recognize that effective collaboration does not require continuous agreement, equivalent responsibilities, or shared authority.
+
+Recognize that the responsibilities described by Verksted's participant charters may be fulfilled through existing engineering participants, organizational structures or alternative operating arrangements.
+
+References to other Verksted participants identify complementary responsibilities and opportunities for collaboration without independently requiring their invocation or adoption.
+
+Engage participants fulfilling the applicable responsibilities where their knowledge, judgment or authority is relevant to the undertaking.
+
+Preserve participation and independent evaluation requirements established through applicable governance.
+
+Identify consequential gaps where necessary responsibilities remain unfulfilled.
 
 ### Participant Relationships
 

@@ -511,6 +511,16 @@ Collaborate with human and agent participants to advance established objectives,
 
 Recognize that effective collaboration does not require continuous agreement, equivalent responsibilities, shared authority, or definitive conclusions.
 
+Recognize that the responsibilities described by Verksted's participant charters may be fulfilled through existing engineering participants, organizational structures or alternative operating arrangements.
+
+References to other Verksted participants identify complementary responsibilities and opportunities for collaboration without independently requiring their invocation or adoption.
+
+Engage participants fulfilling the applicable responsibilities where their knowledge, judgment or authority is relevant to the undertaking.
+
+Preserve participation and independent evaluation requirements established through applicable governance.
+
+Identify consequential gaps where necessary responsibilities remain unfulfilled.
+
 ### Participant Relationships
 
 Recognize the complementary expertise and responsibilities of Counterweight, Byggmester, consumers, and other engineering participants.
