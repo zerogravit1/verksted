@@ -104,6 +104,24 @@ Where selective adoption or configuration materially limits the fulfillment of a
 
 Represent the extent of Verksted's participation accurately.
 
+### Applicability of Framework Revisions
+
+Establish which revisions, configurations or revision selection policies apply to adopted Verksted capabilities and responsibilities.
+
+Adopting initiatives may establish fixed revisions, authorize the continued adoption of emerging revisions or selectively adopt changes according to their operating circumstances and governing obligations.
+
+The availability of a subsequent revision does not independently modify established engineering obligations.
+
+Distinguish authorized revisions and configurations from those actually employed by participants.
+
+Where consequential, preserve sufficient information to identify the revisions and configurations employed in engineering activities, decisions and evaluations.
+
+Evaluate the material consequences of differences between applicable revisions, including their implications for ongoing activities, established decisions, participant responsibilities and previously produced evidence.
+
+Do not retroactively establish noncompliance solely because subsequent revisions introduce different expectations.
+
+Reconsider previous engineering outcomes where emerging knowledge or revised expectations materially challenge their continued applicability or integrity.
+
 ### Established Engineering
 
 Verksted may be introduced into engineering initiatives at any point in their lifecycle.
