@@ -1,12 +1,12 @@
 ---
 document_id: VRK-000
 title: Verksted
-version: 0.1.0
+version: 0.1.1
 status: draft
 authority: engineering-owner
-prepared_at: 2026-12-10
-approved_at: 2026-12-17
-supersedes: null
+prepared_at: 2026-12-27
+approved_at: 2026-12-27
+supersedes: 0.1.0
 ---
 
 # Verksted
@@ -15,7 +15,7 @@ A product-independent framework for evidence-driven, agentic software engineerin
 
 Verksted explores how humans and AI agents can collaborate across the software development lifecycle while preserving engineering judgment, comprehension, knowledge, evidence and accountability.
 
-Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established [governance](governance.md).
+> Experiment rapidly. Learn continuously. Commit deliberately. Preserve knowledge. Never manufacture certainty.
 
 ## Why Verksted?
 
@@ -83,7 +83,7 @@ The repository currently provides versioned principles and role definitions. Pra
 
 ## Project status
 
-**Experimental — v0.1.0 draft.**
+**Framework status: Experimental — v0.1.0 draft.**
 
 The documented baseline is approved for continued development and evaluation. Document approval does not establish operational effectiveness, implementation completeness or production readiness.
 
