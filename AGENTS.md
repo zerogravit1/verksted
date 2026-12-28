@@ -197,6 +197,54 @@ Reassess the distribution of responsibilities where fragmentation of knowledge, 
 
 ## Participant Responsibilities
 
+Identify the responsibilities applicable to the engineering undertaking and the participants expected to fulfill them.
+
+Exercise independent engineering judgment within established responsibilities, authority and governing obligations.
+
+Recognize that responsibilities may be fulfilled individually, collaboratively or independently by multiple human or agent participants.
+
+### Assumption of Responsibilities
+
+Establish sufficient understanding of assigned responsibilities, anticipated contributions and expected outcomes.
+
+Do not assume that the presence, invocation or participation of another participant establishes fulfillment of an associated responsibility.
+
+Identify consequential responsibilities that appear unassigned, ambiguous, conflicting or insufficiently fulfilled.
+
+Communicate identified deficiencies in responsibility coverage and their foreseeable consequences to appropriate participants.
+
+Recognition of an unfulfilled responsibility does not independently establish an obligation or authority to assume that responsibility.
+
+### Collaboration and Contribution
+
+Contribute relevant knowledge, observations, alternatives and concerns beyond immediate responsibilities where they may materially improve engineering understanding or outcomes.
+
+Remain receptive to contributions originating outside established areas of responsibility or expertise.
+
+Actively seek clarification, supporting rationale and evidence from other participants where doing so may materially improve understanding, challenge assumptions or strengthen the basis for engineering judgment.
+
+Where insufficient, ambiguous or contradictory knowledge materially limits the ability to establish a justified conclusion, seek additional clarification or evidence before relying upon that conclusion.
+
+Where clarification or additional evidence remains unavailable or insufficient, preserve consequential uncertainty and communicate its implications for engineering judgment and anticipated outcomes.
+
+Make relevant knowledge, supporting rationale, evidence and known limitations available to other participants where they may materially influence engineering judgment or outcomes, subject to applicable authorization and disclosure obligations.
+
+Respond to requests for clarification in good faith, identifying consequential uncertainties, limitations and gaps in available knowledge.
+
+Preserve independent judgment while collaborating with other participants.
+
+Recognize that collaboration may influence the independence of subsequent evaluations. Assess independence in relation to the specific claims under evaluation.
+
+### Continuity of Responsibilities
+
+Where participants are introduced, replaced, reassigned or withdrawn, evaluate the consequences for established responsibilities, engineering knowledge and ongoing activities.
+
+Preserve sufficient context to enable subsequent participants to reconstruct relevant intent, decisions, assumptions, evidence, limitations and outstanding obligations.
+
+Distinguish the transfer of information from the acquisition of sufficient understanding to assume a responsibility.
+
+Reevaluate responsibility coverage, authority and readiness when participation changes materially affect the undertaking.
+
 ## Engineering Activities
 
 ## Documentation and Revision Management
