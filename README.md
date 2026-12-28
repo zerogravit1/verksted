@@ -83,7 +83,7 @@ The repository currently provides versioned principles and role definitions. Pra
 
 ## Project status
 
-**Experimental — v0.1.0 draft.**
+**Framework status: Experimental — v0.1.0 draft.**
 
 The documented baseline is approved for continued development and evaluation. Document approval does not establish operational effectiveness, implementation completeness or production readiness.
 
