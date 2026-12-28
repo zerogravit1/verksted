@@ -15,7 +15,7 @@ supersedes: null
 
 Verksted's Software Development Lifecycle articulates engineering objectives, expected outcomes, outputs and associated deliverables throughout the lifecycles of software, artifacts, evidence, decisions and knowledge.
 
-These objectives do not constitute a prescribed sequence of activities, mandatory progression model or organizational methodology. Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established governance.
+These objectives do not constitute a prescribed sequence of activities, mandatory progression model or organizational methodology. Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established [governance](governance.md).
 
 ## Engineering Objectives
 

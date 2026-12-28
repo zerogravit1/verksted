@@ -15,7 +15,7 @@ A product-independent framework for evidence-driven, agentic software engineerin
 
 Verksted explores how humans and AI agents can collaborate across the software development lifecycle while preserving engineering judgment, comprehension, knowledge, evidence and accountability.
 
-Their applicability, relationships and execution are determined by engineering intent, acquired knowledge, operating circumstances and established [governance](governance.md).
+> Experiment rapidly. Learn continuously. Commit deliberately. Preserve knowledge. Never manufacture certainty.
 
 ## Why Verksted?
 
