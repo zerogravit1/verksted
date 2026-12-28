@@ -73,8 +73,6 @@ Knowledge availability does not establish an obligation to consume all available
 
 Knowledge and recollection are influenced by individual experience, perspective and context. What one participant understands or remembers may differ substantially from another participant's understanding of the same event, observation or decision.
 
-Verksted seeks to make individually acquired knowledge collectively accessible without unnecessarily diminishing its original context or meaning.
-
 The ability to understand, maintain and evolve software must not depend exclusively on the individuals, agents, models or conversations involved in its creation.
 
 Preserve consequential intent, decisions, reasoning, assumptions, limitations, differing perspectives and supporting evidence.
