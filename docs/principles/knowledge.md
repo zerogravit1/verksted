@@ -1,12 +1,12 @@
 ---
 document_id: PRI-001
 title: Knowledge
-version: 0.1.0
+version: 0.1.1
 status: draft
 authority: engineering-owner
-prepared_at: 2026-12-10
-approved_at: 2026-12-17
-supersedes: null
+prepared_at: 2026-12-28
+approved_at: 2026-12-28
+supersedes: 0.1.0
 ---
 
 # Knowledge
@@ -48,6 +48,26 @@ Participants must distinguish what is known from what is believed, inferred, pro
 Material knowledge should retain sufficient context, provenance and supporting evidence to enable independent evaluation.
 
 Uncertainty must be acknowledged rather than concealed or represented as established understanding.
+
+## Knowledge Accessibility and Discovery
+
+Engineering knowledge should be discoverable and accessible to all participants, subject to applicable authorization, security, privacy and confidentiality obligations.
+
+Participant responsibilities, assigned activities and areas of expertise should inform the relevance and depth of knowledge consumption without unnecessarily restricting knowledge availability.
+
+Enable participants to discover and investigate relationships among engineering knowledge in any direction, regardless of where investigation originates.
+
+Recognize that knowledge acquired within one engineering discipline, responsibility or activity may materially influence understanding and decisions elsewhere.
+
+Preserve relationships among originating intent, requirements, decisions, alternatives, architecture, implementation, verification, evidence and observed outcomes where they facilitate discovery and understanding.
+
+Participants should be able to independently investigate the knowledge supporting another participant's conclusions, recommendations and decisions.
+
+Distinguish access to knowledge from authority to modify artifacts, establish direction or undertake associated engineering activities.
+
+Where access restrictions materially affect understanding, independent judgment or anticipated outcomes, communicate those limitations and their foreseeable consequences.
+
+Knowledge availability does not establish an obligation to consume all available knowledge. Scale investigation and consumption according to relevance, uncertainty, complexity and potential consequences.
 
 ## Knowledge Continuity
 
