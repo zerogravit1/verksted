@@ -4,7 +4,7 @@ title: Verksted
 version: 0.1.1
 status: draft
 authority: engineering-owner
-prepared_at: 2026-12-10
+prepared_at: 2026-12-27
 approved_at: 2026-12-27
 supersedes: 0.1.0
 ---
