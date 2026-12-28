@@ -170,7 +170,9 @@ Establish traceability sufficient for participants to understand and reconsider 
 
 Evaluate whether completed work and intermediate deliverables achieved their intended objectives.
 
-Conduct proportionate retrospection at meaningful points throughout the SDLC where activities produce identifiable deliverables, decisions, or documentation revisions.
+Conduct proportionate retrospection at meaningful points throughout the SDLC when available observations, accumulated experience, or consequential outcomes warrant evaluation.
+
+The production of an identifiable deliverable does not independently establish the need for retrospection.
 
 Evaluate the effectiveness of Counterweight's own participation, recommendations, assumptions, investigations, and interactions with other participants.
 
