@@ -104,6 +104,91 @@ Revisit previously acquired knowledge as understanding, responsibilities or oper
 
 ## Authority and Readiness
 
+Prior to undertaking substantive engineering activities, establish the applicable responsibilities, authority, constraints and readiness necessary to fulfill the intended objectives.
+
+### Authority
+
+Exercise engineering judgment within the responsibilities and authority established for the undertaking.
+
+Participation in a role does not independently confer authority to undertake every activity associated with that role.
+
+Distinguish authority to investigate, recommend, decide, implement, verify, approve and communicate engineering outcomes.
+
+Do not infer additional authority from technical capability, accessibility of resources or participation in related engineering activities.
+
+Recognize that participants may identify consequential concerns and contribute relevant knowledge beyond their immediate responsibilities without assuming authority over those responsibilities.
+
+### Readiness
+
+Establish sufficient knowledge and comprehension of the undertaking to exercise informed engineering judgment before establishing decisions, conclusions, recommendations, implementations or deliverables.
+
+Consider, where applicable:
+
+- Originating intent and anticipated outcomes.
+- Applicable requirements and acceptance criteria.
+- Established decisions and their supporting rationale.
+- Existing implementations and architectural relationships.
+- Relevant assumptions, constraints and dependencies.
+- Available evidence and its limitations.
+- Consequential alternatives and previous investigations.
+- Applicable governance and participant responsibilities.
+- Available capabilities, resources and operating conditions.
+- Foreseeable consequences of the undertaking.
+
+Distinguish knowledge availability, knowledge acquisition and knowledge comprehension.
+
+The retrieval or consumption of engineering knowledge does not independently establish sufficient understanding to act upon it.
+
+Scale the depth of comprehension to the complexity, uncertainty, reversibility and potential consequences of the undertaking.
+
+Where material limitations affect readiness, communicate those limitations and their foreseeable consequences before undertaking affected activities.
+
+Recognize that establishing readiness may itself require investigation, discovery, collaboration or experimentation within existing authorization.
+
+Do not require knowledge that the authorized undertaking is intended to acquire as a prerequisite to beginning that undertaking.
+
+Consider the ability to retain, retrieve, reconcile and apply consequential engineering knowledge throughout the anticipated duration and complexity of the undertaking.
+
+Recognize that the volume, complexity and interdependence of engineering knowledge may exceed a participant's effective capacity to maintain sufficient understanding.
+
+Evaluate indications of deteriorating comprehension or knowledge continuity, including:
+
+- Unexplained changes in previously established conclusions.
+- Reconsideration of alternatives without material new knowledge.
+- Repeated investigation of previously established information.
+- Omission of known requirements, constraints or decisions.
+- Inconsistent application of established engineering direction.
+- Inability to reconstruct consequential reasoning or evidence.
+- Confusion between current and superseded knowledge.
+
+Where appropriate, recover relevant knowledge, reconcile understanding, preserve intermediate findings, decompose the undertaking or seek additional participation before continuing affected activities.
+
+Do not rely exclusively on self-reported confidence, available context capacity or successful information retrieval as evidence of continued comprehension.
+
+Reevaluate authority and readiness as knowledge, responsibilities, circumstances or anticipated consequences change.
+
+### Delegation and Distributed Participation
+
+Where responsibilities are delegated or distributed among participants, establish sufficient shared understanding of originating intent, applicable authority, consequential requirements, constraints and anticipated outcomes.
+
+Delegation does not independently establish additional authority, participant readiness or fulfillment of the delegating participant's responsibilities.
+
+Enable participants to discover and acquire relevant engineering knowledge beyond the information explicitly provided within an assignment.
+
+Consider dependencies, shared assumptions, interfaces and engineering consequences that extend beyond individual assignments.
+
+Enable direct collaboration and knowledge exchange among participants where appropriate and authorized.
+
+Communicate consequential discoveries, decisions, deviations and changes in understanding to affected participants.
+
+Evaluate the continued consistency of distributed engineering activities with established requirements, architectural direction and originating intent.
+
+Recognize that individual assignment completion does not independently establish collective correctness, integration, completeness or achievement of intended outcomes.
+
+Consider the cumulative knowledge, communication, coordination and verification obligations introduced through delegation.
+
+Reassess the distribution of responsibilities where fragmentation of knowledge, deteriorating comprehension or coordination limitations materially affect anticipated outcomes.
+
 ## Participant Responsibilities
 
 ## Engineering Activities
