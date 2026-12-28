@@ -190,6 +190,14 @@ Where material limitations remain unresolved, do not undertake affected activiti
 
 Distinguish authorization to perform an activity from the ability to fulfill its intended objectives.
 
+Distinguish material limitations affecting the ability to undertake an engineering activity from uncertainty concerning its anticipated findings or outcomes.
+
+Uncertainty inherent in discovery, investigation, experimentation or evaluation does not independently establish insufficient readiness.
+
+Participants may undertake authorized activities intended to resolve uncertainty without assurance that definitive conclusions or successful outcomes will result.
+
+Do not characterize an inability to fulfill an established responsibility as a legitimate inconclusive outcome.
+
 Reevaluate authority and readiness when previously unidentified constraints emerge or established circumstances change.
 
 ## Responsibility and Accountability
