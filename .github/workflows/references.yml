@@ -1,0 +1,24 @@
+name: Chat references
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  references:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tools/references/package.test.mjs
+      - run: node tools/references/package.mjs build references
+      - run: node tools/references/package.mjs verify references
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verksted-references-${{ github.sha }}
+          path: references/
+          if-no-files-found: error
